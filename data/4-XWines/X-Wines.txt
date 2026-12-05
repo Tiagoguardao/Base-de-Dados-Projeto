@@ -1,0 +1,27 @@
+X-Wines 
+
+Source: 
+
+https://www.kaggle.com/datasets/rogerioxavier/x-wines-slim-version?select=XWines_Slim_1K_wines.csv
+
+https://www.mdpi.com/2504-2289/7/1/20
+
+Columns
+
+    WineID: Integer. The wine primary key identification;
+    WineName: String. The textual wine identification presented in the label;
+    Type: String. The categorical type classification: Red, white or rosé for still wines, gasified sparkling or dessert for sweeter and fortified wines. Dessert/Port is a subclassification for liqueur dessert wines;
+    Elaborate: String. Categorical classification between varietal or assemblage/blend. The most famous blends are also considered, such as Bordeaux red and white blend, Valpolicella blend and Portuguese red and white blend;
+    Grapes: String list. It contains the grape varieties used in the wine elaboration. The original names found have been kept;
+    Harmonize: String list. It contains the main dishes set that pair with the wine item. These are provided by producers but openly recommended on the internet by sommeliers and even consumers;
+    ABV: Float. The alcohol by volume (ABV) percentage. According to [1], the value shown on the label may vary, and a tolerance of 0.5% per 100 volume is allowed, reaching 0.8% for some wines;
+    Body: String. The categorical body classification: Very light-bodied, light-bodied, medium-bodied, full-bodied or very full-bodied based on wine viscosity [37];
+    Acidity: String. The categorical acidity classification: Low, medium, or high, based on potential hydrogen (pH) score [38];
+    Code: String. It contains the categorical international acronym of origin country of the wine production (ISO-3166);
+    Country: String. The categorical origin country identification of the wine production (ISO-3166);
+    RegionID: Integer. The foreign key of the wine production region;
+    RegionName: String. The textual wine region identification. The appellation region name was retained when identified;
+    WineryID: Integer. The foreign key of the wine production winery;
+    WineryName: String. The textual winery identification;
+    Website: String. The winery’s URL, when identified;
+    Vintages: String list. It contains the list of integers that represent the vintage years or the abbreviation “N.V.” referring to “non-vintage”.

@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% block title %}Colheita {{ vintage.Vintages }} · X-Wines{% endblock %}
+{% block content %}
+<h1>Colheita de {{ vintage.Vintages }}</h1>
+<p>Vinho: <a href="{{ url_for('get_wine', wine_id=vintage.WineID) }}">{{ vintage.WineName }}</a></p>
+{% endblock %}

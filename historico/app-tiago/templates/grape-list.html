@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block title %}Castas · X-Wines{% endblock %}
+{% block content %}
+<h1>Castas</h1>
+
+<p>Número de castas: {{ grapes|length }}</p>
+
+<table>
+  <tr>
+    <th>Casta</th>
+    <th>Vinhos</th>
+  </tr>
+  {% for g in grapes %}
+  <tr>
+    <td><a href="{{ url_for('get_grape', name=g.Grapes) }}">{{ g.Grapes }}</a></td>
+    <td>{{ g.n }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

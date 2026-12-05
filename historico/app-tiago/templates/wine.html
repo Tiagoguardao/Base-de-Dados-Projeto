@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% block title %}{{ wine.WineName }} · X-Wines{% endblock %}
+{% block content %}
+<h1>{{ wine.WineName }}</h1>
+<dl class="facts">
+  <dt>Identificador</dt><dd>{{ wine.WineID }}</dd>
+  <dt>Tipo</dt><dd>{{ wine.Type or '—' }}</dd>
+  <dt>Elaboração</dt><dd>{{ wine.Elaborate or '—' }}</dd>
+  <dt>Álcool</dt><dd>{{ (wine.ABV|string ~ '%') if wine.ABV is not none else '—' }}</dd>
+  <dt>Corpo</dt><dd>{{ wine.Body or '—' }}</dd>
+  <dt>Acidez</dt><dd>{{ wine.Acidity or '—' }}</dd>
+  <dt>Produtor</dt>
+  <dd>{% if wine.WineryID is not none %}<a href="{{ url_for('get_winery', winery_id=wine.WineryID) }}">{{ wine.WineryName }}</a>{% else %}—{% endif %}</dd>
+  <dt>Região</dt>
+  <dd>{% if wine.RegionID is not none %}<a href="{{ url_for('get_region', region_id=wine.RegionID) }}">{{ wine.RegionName }}</a>{% else %}—{% endif %}</dd>
+</dl>
+<h2>Castas</h2>
+{% if grapes %}
+<ul class="links">
+  {% for grape in grapes %}
+  <li><a href="{{ url_for('get_grape', name=grape.Grapes) }}">{{ grape.Grapes }}</a></li>
+  {% endfor %}
+</ul>
+{% else %}<p>Sem castas registadas.</p>{% endif %}
+<h2>Pratos</h2>
+{% if dishes %}
+<ul class="links">
+  {% for dish in dishes %}
+  <li><a href="{{ url_for('get_dish', name=dish.Harmonizes) }}">{{ dish.Harmonizes }}</a></li>
+  {% endfor %}
+</ul>
+{% else %}<p>Sem pratos registados.</p>{% endif %}
+<h2>Colheitas</h2>
+{% if vintages %}
+<ul class="links">
+  {% for vintage in vintages %}
+  <li><a href="{{ url_for('get_vintage', wine_id=wine.WineID, year=vintage.Vintages) }}">{{ vintage.Vintages }}</a></li>
+  {% endfor %}
+</ul>
+{% else %}<p>Sem anos de colheita registados.</p>{% endif %}
+{% endblock %}

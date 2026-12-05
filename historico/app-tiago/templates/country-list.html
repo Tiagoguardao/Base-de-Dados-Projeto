@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %}Países · X-Wines{% endblock %}
+{% block content %}
+<h1>Países</h1>
+<ul>
+  {% for country in countries %}
+  <li><a href="{{ url_for('get_country', code=country.Code) }}">{{ country.Country }}</a></li>
+  {% endfor %}
+</ul>
+{% endblock %}

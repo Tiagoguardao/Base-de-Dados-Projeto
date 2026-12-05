@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Casta: {{ grape.Grapes }}</h1>
+
+<h2>Pratos que combinam</h2>
+<ul>
+  {% for d in dishes %}
+  <li><a href="/HARMONIZATION/{{ d.Harmonizes|urlencode }}">{{ d.Harmonizes }}</a></li>
+  {% endfor %}
+</ul>
+
+<h2>Vinhos ({{ wines|length }})</h2>
+<table>
+  <tr>
+    <th>Vinho</th>
+    <th>Tipo</th>
+    <th>Álcool</th>
+    <th>Região</th>
+    <th>Produtor</th>
+  </tr>
+  {% for w in wines %}
+  <tr>
+    <td><a href="/WINE/{{ w.WineID }}">{{ w.WineName }}</a></td>
+    <td>{{ w.Type }}</td>
+    <td>{{ w.ABV }}%</td>
+    <td><a href="/REGION/{{ w.RegionID }}">{{ w.RegionName }}</a></td>
+    <td><a href="/WINERY/{{ w.Winery }}">{{ w.WineryName }}</a></td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

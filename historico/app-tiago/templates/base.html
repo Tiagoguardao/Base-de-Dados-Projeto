@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}X-Wines{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ url_for('index') }}">X-Wines</a>
+    <nav aria-label="Navegação principal">
+      <a href="{{ url_for('list_wines') }}">Vinhos</a>
+      <a href="{{ url_for('list_wineries') }}">Produtores</a>
+      <a href="{{ url_for('list_regions') }}">Regiões</a>
+      <a href="{{ url_for('list_countries') }}">Países</a>
+      <a href="{{ url_for('list_grapes') }}">Castas</a>
+      <a href="{{ url_for('list_dishes') }}">Pratos</a>
+      <a href="{{ url_for('list_vintages') }}">Colheitas</a>
+      <a href="{{ url_for('index') }}#interrogacoes">Interrogações</a>
+    </nav>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+</body>
+</html>

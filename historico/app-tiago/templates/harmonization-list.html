@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block title %}Pratos · X-Wines{% endblock %}
+{% block content %}
+<h1>Pratos</h1>
+
+<p>Número de pratos: {{ dishes|length }}</p>
+
+<table>
+  <tr>
+    <th>Prato</th>
+    <th>Vinhos</th>
+  </tr>
+  {% for d in dishes %}
+  <tr>
+    <td><a href="{{ url_for('get_dish', name=d.Harmonizes) }}">{{ d.Harmonizes }}</a></td>
+    <td>{{ d.n }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

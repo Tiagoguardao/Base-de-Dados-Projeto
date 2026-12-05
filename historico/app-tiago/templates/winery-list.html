@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %}Produtores · X-Wines{% endblock %}
+{% block content %}
+<h1>Produtores</h1>
+<ul>
+  {% for winery in wineries %}
+  <li><a href="{{ url_for('get_winery', winery_id=winery.Winery) }}">{{ winery.WineryName }}</a></li>
+  {% endfor %}
+</ul>
+{% endblock %}

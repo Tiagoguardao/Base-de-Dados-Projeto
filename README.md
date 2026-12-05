@@ -10,7 +10,14 @@ base de dados SQLite e disponibiliza os dados através de uma aplicação Flask.
   soluções SQL de referência.
 - [`data/`](data/): dataset original, pipeline de normalização, esquema SQL,
   CSVs normalizados e base de dados SQLite.
-- [`Modelos/`](Modelos/): diagramas do modelo relacional.
+- [`Modelos/`](Modelos/): diagramas ER e relacional, fontes draw.io
+  (`fontes/`) e versões anteriores (`historico/`).
+- [`docs/`](docs/): material do professor (modelo do relatório, esqueleto
+  da app) e plano de trabalho do grupo.
+- [`relatorio/`](relatorio/): secções do relatório já escritas.
+- [`historico/`](historico/): versões anteriores da app e do esquema.
+- [`MATERIAL.md`](MATERIAL.md): origem de cada ficheiro;
+  [`ESTADO.md`](ESTADO.md): estado face ao enunciado e tarefas em falta.
 
 ## Executar o site
 

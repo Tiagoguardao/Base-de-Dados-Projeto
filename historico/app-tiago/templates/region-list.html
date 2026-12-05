@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block title %}Regiões · X-Wines{% endblock %}
+{% block content %}
+<h1>Regiões</h1>
+<ul>
+  {% for region in regions %}
+  <li>
+    <a href="{{ url_for('get_region', region_id=region.RegionID) }}">{{ region.RegionName }}</a> ·
+    <a href="{{ url_for('get_country', code=region.Code) }}">{{ region.Country }}</a>
+  </li>
+  {% endfor %}
+</ul>
+{% endblock %}
