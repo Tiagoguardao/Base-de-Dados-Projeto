@@ -1,0 +1,325 @@
+RegionID,Code,RegionName
+1000,BR,Rio Grande do Sul
+1001,BR,Serra Gaúcha
+1002,BR,Vale dos Vinhedos
+1004,BR,Campanha Gaúcha
+1010,BR,Vale do São Francisco
+1023,BR,Minas Gerais
+1027,BR,Serra Negra
+1031,PT,Porto
+1032,PT,Douro
+1034,PT,Vinho Verde
+1035,PT,Lisboa
+1038,PT,Alentejano
+1039,PT,Alentejo
+1040,PT,Minho
+1046,PT,Bairrada
+1048,PT,Beiras
+1052,PT,Duriense
+1057,PT,Madeirense
+1073,PT,Vinho de Portugal
+1080,DE,Baden
+1081,DE,Mosel
+1084,DE,Ahr
+1086,DE,Brauneberg
+1091,DE,Franken
+1098,DE,Mayschoss
+1100,DE,Nahe
+1102,DE,Pfalz
+1104,DE,Rheingau
+1105,DE,Rheinhessen
+1111,DE,Württemberg
+1125,FR,Alsace
+1133,FR,Bandol
+1136,FR,Beaujolais
+1138,FR,Beaujolais-Villages
+1149,FR,Bordeaux
+1151,FR,Bordeaux Supérieur
+1153,FR,Bourgogne
+1154,FR,Bourgogne Aligoté
+1165,FR,Cabardès
+1169,FR,Cahors
+1175,FR,Chablis
+1178,FR,Chablis 1er Cru 'Montmains'
+1184,FR,Chambolle-Musigny
+1188,FR,Champagne
+1190,FR,Champagne Grand Cru 'Ambonnay'
+1193,FR,Champagne Grand Cru 'Bouzy'
+1196,FR,Champagne Grand Cru 'Le Mesnil-sur-Oger'
+1216,FR,Châteauneuf-du-Pape
+1228,FR,Corbières
+1233,FR,Corton-Charlemagne Grand Cru
+1248,FR,Crémant d'Alsace
+1250,FR,Crémant de Bourgogne
+1252,FR,Crémant de Loire
+1262,FR,Côtes de Bordeaux
+1263,FR,Côtes de Bourg
+1265,FR,Côtes de Gascogne
+1266,FR,Côtes de Provence
+1276,FR,Côtes-du-Rhône
+1289,FR,Fleurie
+1291,FR,Francs-Côtes de Bordeaux
+1292,FR,Fronsac
+1298,FR,Gevrey-Chambertin
+1302,FR,Gigondas
+1306,FR,Graves
+1311,FR,Haut-Médoc
+1322,FR,Jurançon
+1328,FR,Languedoc-Roussillon
+1334,FR,Listrac-Médoc
+1342,FR,Margaux
+1347,FR,Mercurey
+1349,FR,Meursault
+1351,FR,Meursault 1er Cru 'La pièce sous le Bois'
+1366,FR,Morgon
+1368,FR,Moulis-en-Médoc
+1389,FR,Méditerranée
+1392,FR,Nuits-Saint-Georges
+1396,FR,Pauillac
+1400,FR,Pessac-Léognan
+1401,FR,Petit Chablis
+1404,FR,Pomerol
+1405,FR,Pommard
+1407,FR,Pouilly-Fuissé
+1408,FR,Pouilly-Fumé
+1411,FR,Provence
+1421,FR,Rhone Valley
+1433,FR,Saint-Estèphe
+1437,FR,Saint-Julien
+1446,FR,Saint-Émilion Grand Cru
+1448,FR,Sancerre
+1449,FR,Santenay
+1455,FR,Sauternes
+1467,FR,Upper Loire
+1468,FR,Vacqueyras
+1474,FR,Vin de France
+1501,IT,Abruzzo
+1505,IT,Amarone della Valpolicella
+1506,IT,Amarone della Valpolicella Classico
+1508,IT,Asti
+1510,IT,Barbaresco
+1511,IT,Barbera d'Alba
+1512,IT,Barbera d'Asti
+1518,IT,Bardolino Classico
+1519,IT,Barolo
+1528,IT,Brachetto d'Acqui
+1531,IT,Brunello di Montalcino
+1536,IT,Carignano del Sulcis
+1542,IT,Chianti
+1543,IT,Chianti Classico
+1545,IT,Chianti Colli Senesi
+1567,IT,Collio
+1568,IT,Conegliano-Valdobbiadene Prosecco
+1574,IT,Costa Toscana
+1579,IT,Dolcetto d'Alba
+1582,IT,Emilia-Romagna
+1584,IT,Etna
+1589,IT,Fiano di Avellino
+1598,IT,Friuli-Venezia Giulia
+1602,IT,Gavi
+1606,IT,Greco di Tufo
+1618,IT,Langhe
+1627,IT,Marche
+1628,IT,Maremma Toscana
+1639,IT,Montepulciano d'Abruzzo
+1641,IT,Moscato d'Asti
+1651,IT,Orvieto
+1655,IT,Piemonte
+1658,IT,Primitivo di Manduria
+1659,IT,Prosecco
+1662,IT,Puglia
+1674,IT,Rosso di Montalcino
+1676,IT,Rubicone
+1678,IT,Salento
+1690,IT,Südtirol-Alto Adige
+1699,IT,Toscana
+1701,IT,Trentino
+1703,IT,Trento
+1708,IT,Valdadige
+1710,IT,Valle d'Aosta
+1713,IT,Valpolicella
+1714,IT,Valpolicella Classico
+1715,IT,Valpolicella Ripasso
+1718,IT,Valtellina
+1721,IT,Veneto
+1734,IT,Vino d'Italia
+1736,IT,Delle Venezie
+1751,US,Alexander Valley
+1753,US,Amador County
+1754,US,Anderson Valley
+1758,US,Arroyo Seco
+1763,US,California
+1768,US,Central Coast
+1777,US,Columbia Gorge Washington
+1778,US,Columbia Valley
+1782,US,Cucamonga Valley
+1787,US,Dry Creek Valley
+1788,US,Dundee Hills
+1793,US,Eola-Amity Hills
+1794,US,Finger Lakes
+1802,US,Happy Canyon of Santa Barbara
+1805,US,Horse Heaven Hills
+1814,US,Knights Valley
+1823,US,Lodi
+1826,US,Los Carneros
+1842,US,Monterey County
+1846,US,Mount Veeder
+1848,US,Napa Valley
+1852,US,New Mexico
+1855,US,North Coast
+1859,US,Oakville
+1868,US,Paso Robles
+1875,US,Red Mountain
+1879,US,Russian River Valley
+1880,US,Rutherford
+1885,US,Santa Barbara County
+1898,US,Sonoma Coast
+1899,US,Sonoma County
+1901,US,Sonoma Valley
+1910,US,Stags Leap District
+1912,US,Temecula Valley
+1914,US,Texas
+1921,US,Virginia
+1924,US,Washington
+1925,US,Willamette Valley
+1927,US,Wisconsin
+1934,US,Yountville
+1959,ES,Bierzo
+1963,ES,Campo de Borja
+1966,ES,Cariñena
+1967,ES,Castilla
+1969,ES,Cava
+1984,ES,Jerez-Xérès-Sherry
+1985,ES,Jumilla
+1994,ES,Montilla-Moriles
+1999,ES,Navarra
+2005,ES,Penedès
+2006,ES,Priorat
+2010,ES,Ribera del Duero
+2014,ES,Rioja
+2017,ES,Rueda
+2018,ES,Rías Baixas
+2033,ES,Valdepeñas
+2037,ES,Vino de España
+2047,AR,Cafayate Valley
+2056,AR,Lujan de Cuyo
+2058,AR,Mendoza
+2060,AR,Patagonia
+2066,AR,San Juan
+2067,AR,San Rafael
+2070,AR,Tupungato
+2071,AR,Uco Valley
+2074,AT,Burgenland
+2077,AT,Kamptal
+2079,AT,Mittelburgenland
+2080,AT,Neusiedlersee
+2082,AT,Niederösterreich
+2083,AT,Steiermark
+2086,AT,Südsteiermark
+2089,AT,Wachau
+2090,AT,Wagram
+2094,AU,Adelaide Hills
+2097,AU,Barossa Valley
+2104,AU,Central Victoria
+2105,AU,Clare Valley
+2107,AU,Coonawarra
+2112,AU,Frankland River
+2122,AU,Heathcote
+2126,AU,Hunter Valley
+2132,AU,Margaret River
+2133,AU,McLaren Vale
+2134,AU,Mornington Peninsula
+2140,AU,New South Wales
+2145,AU,Pemberton
+2156,AU,South Australia
+2158,AU,South Eastern Australia
+2159,AU,South West Australia
+2174,AU,Yarra Valley
+2203,CA,Niagara Lakeshore
+2204,CA,Niagara Peninsula
+2208,CA,Okanagan Valley
+2209,CA,Ontario
+2219,CH,Bielersee
+2238,CH,Neuchâtel
+2251,CH,Valais
+2265,CL,Cachapoal Valley
+2266,CL,Casablanca Valley
+2267,CL,Central Valley (CL)
+2268,CL,Colchagua Valley
+2269,CL,Curico Valley
+2270,CL,Elqui Valley
+2272,CL,Leyda Valley
+2273,CL,Limarí Valley
+2276,CL,Maipo Valley
+2278,CL,Maule Valley
+2282,CL,Puente Alto
+2283,CL,Rapel Valley
+2285,CL,Santiago
+2295,CZ,Morava
+2304,UK,Kent
+2328,GR,Chalkidiki
+2330,GR,Continental Greece
+2332,GR,Crete
+2344,GR,Ilia
+2352,GR,Krania
+2355,GR,Macedonia
+2366,GR,Peloponnesos
+2371,GR,Santorini
+2374,GR,Slopes of Meliton
+2387,HR,Dalmatian Coast
+2400,HU,Eger
+2413,HU,Tokaj
+2415,HU,Villány
+2416,IL,Galilee
+2434,LB,Bekaa Valley
+2449,MD,Moldova Viniculture
+2457,MT,Malta
+2463,MX,Ensenada
+2465,MX,Querétaro
+2466,MX,Valle de Guadalupe
+2475,NZ,Auckland
+2477,NZ,Canterbury
+2478,NZ,Central Otago
+2480,NZ,Gimblett Gravels
+2481,NZ,Gisborne
+2483,NZ,Hawke's Bay
+2485,NZ,Marlborough
+2486,NZ,Martinborough
+2490,NZ,North Island
+2492,NZ,Waiheke Island
+2508,RO,Murfatlar
+2517,RO,Transylvania
+2525,RU,Anapa (Анапа)
+2527,RU,Don Valley (Долина Дона)
+2536,RU,Taman Peninsula (Таманский полуостров)
+2539,SI,Goriška Brda
+2564,TR,Southeastern Anatolia
+2567,UA,Crimeia (Крим)
+2568,UA,Odessa (Одеса)
+2570,UY,Canelones
+2571,UY,Carmelo
+2574,UY,Juanico
+2576,UY,Maldonado
+2581,UY,San José
+2586,ZA,Breede River Valley
+2588,ZA,Calitzdorp
+2589,ZA,Cape Agulhas
+2600,ZA,Elgin
+2602,ZA,Franschhoek
+2613,ZA,Paarl
+2616,ZA,Robertson
+2619,ZA,Stellenbosch
+2620,ZA,Swartland
+2627,ZA,Western Cape
+2630,UA,Zakarpattia (Закарпатська)
+2713,AU,Swan Hill
+3005,IT,Vin Santo del Chianti Classico
+3081,CA,Beamsville Bench
+3086,CA,Vinemount Ridge
+3173,IT,Recioto della Valpolicella Classico
+3212,ES,Amontillado Sherry
+3213,ES,Fino Sherry
+3214,IT,Grappa di Barbaresco
+3659,ZA,Slanghoek
+3707,ES,Cream Sherry
+3721,IT,Conegliano-Valdobbiadene Prosecco Superiore Rive

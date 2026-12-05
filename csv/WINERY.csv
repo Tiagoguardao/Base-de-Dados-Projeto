@@ -1,0 +1,793 @@
+WineryID,Website,WineryName
+10000,http://www.vinicolaaurora.com.br,Aurora
+10001,http://www.vinicolaperini.com.br,Casa Perini
+10002,https://www.emporiocastellamare.com.br,Castellamare
+10010,http://www.vinicolagaribaldi.com.br,Garibaldi
+10011,http://www.salton.com.br,Salton
+10012,http://www.dalpizzol.com.br,Dal Pizzol
+10013,http://www.miolo.com.br,Miolo
+10014,http://www.casavalduga.com.br,Casa Valduga
+10020,http://www.lidiocarraro.com,Lidio Carraro
+10022,http://www.donguerino.com.br,Don Guerino
+10025,http://www.luizargenta.com.br,Luiz Argenta
+10029,http://buenowines.com.br,Bueno
+10051,www.chandon.com.br,CHANDON Brazil
+10152,https://www.redvin.com.br,Routhier & Darricarrère
+10153,https://zanlorenzi.com.br,Zanlorenzi
+10215,https://www.facebook.com/ClubDesSommeliers,Club des Sommeliers (Associados)
+10329,www.sinuelovirtual.com.br,Pietro Felice
+10412,http://www.cavegeisse.com.br,Cave Geisse
+10426,http://pizzato.net,Pizzato
+10559,https://loja.vinicolaguaspari.com.br,Guaspari
+10569,http://www.primeiraestrada.com.br,Vinicola Estrada Real
+10665,http://www.grahams-port.com,W. & J. Graham's
+10671,http://quintadoinfantado.pai.pt,Quinta do Infantado
+10674,https://sogrape.com/pt/brand/porto-ferreira,Porto Ferreira
+10684,http://www.krohn.pt,Krohn
+10693,http://www.warre.com,Warre's
+10697,http://www.burmester.pt,Burmester
+10699,http://www.kopkeport.com,Kopke
+10703,http://www.sandeman.com,Sandeman
+10710,,Quinta das Carvalhas
+10724,http://www.cdasilva.pt,C. da Silva
+10726,http://www.churchills-port.com,Churchill's
+10728,http://www.fonseca.pt,Fonseca
+10734,http://www.quintadonoval.com,Quinta do Noval
+10736,http://www.cockburns.com,Cockburn's
+10737,http://www.casalgarcia.com,Casal Garcia
+10800,,Calços do Tanha
+10813,http://bulas.eu,Bulas
+10819,,Quinta Dona Mafalda
+10892,http://realcompanhiavelha.pt,Porca de Murca
+10901,https://www.niepoort-vinhos.com,Niepoort
+10983,http://www.quintamariaizabel.pt,Quinta Maria Izabel
+10997,http://www.quintadocrasto.pt,Quinta do Crasto
+11004,http://www.secretspotwines.com,Secret Spot Wines
+11006,http://www.valedonamaria.com,Quinta Vale D. Maria
+11036,,Passadouro
+11074,http://www.quintadovalemeao.pt,Quinta do Vale Meão
+11093,,Luis Seabra
+11321,http://www.quintadovallado.com,Quinta do Vallado
+11353,https://www.mateusrose.com,Mateus
+11366,https://vintageportsite.com/port-houses/quarles-harris,Quarles Harris
+11424,http://www.quintadoportal.com,Quinta do Portal
+11462,http://www.anselmomendes.pt,Anselmo Mendes
+11477,http://www.aveleda.pt,Aveleda
+11486,https://www.casadafontepequena.pt,Fonte Pequena
+11521,http://www.vercoope.pt,Cooperativa Agricola de Felgueiras
+11535,http://www.adegademoncao.pt,Adega de Monção
+11544,https://broadbent.com,Broadbend
+11568,,Via Latina
+11575,https://casadevilaverde.pt,Casa de Vila Verde
+11590,http://www.quintadesoutelos.pt,Quinta de Soutelos
+11644,,Quinta de Bons-Ventos
+11676,http://www.adegadeazueira.com,Azueira
+11681,http://www.mundus.pt,Mundus
+11756,https://dfjvinhos.com,DJF Vinhos
+11764,,Alfacinha
+12039,http://www.esporao.com,Esporão
+12069,http://www.herdadesaomiguel.com,Ciconia
+12090,,Coutada Velha
+12097,http://www.herdadedafarizoa.com,Portas da Herdade
+12222,https://www.carmim.eu/vinhos,Monsaraz
+12277,,Terra d'Alter
+12346,,Quinta da Fonte Souto
+12415,,Fado
+12437,http://www.carmim.eu,Carmim
+12473,,Gazela
+12474,https://enoport.pt,Calamares
+12510,http://www.quintadamares.pt,Quinta d'Amares
+12633,http://www.campolargovinhos.com,Campolargo
+12674,http://www.cooptavora.pt,Távora
+12724,,Marquês de Marialva
+13006,https://www.dianasilvawines.com,Ilha
+13189,,Silk & Spice
+13213,http://www.weingut-huber.com,Bernhard Huber
+13214,http://www.markgraf-von-baden.de,Markgraf von Baden
+13506,https://www.winzerverein-oberrotweil.de,Oberrotweil
+13521,http://www.selbach-oster.de,Selbach-Oster
+13537,,Blüfeld
+13633,http://www.markusmolitor.com,Markus Molitor
+13759,http://www.drloosen.com,Dr. Loosen
+13771,,Dr. Willkomm
+13856,http://www.zilliken-vdp.de,Forstmeister Geltz-Zilliken
+13866,http://www.weingut-karlsmuehle.de,Karlsmühle
+13896,http://www.kees-kieren.de,Kees-Kieren
+14000,http://cleanslatewine.com,Clean Slate
+14060,http://www.maxferdrichter.com,Weingut Max Ferd. Richter
+14116,http://www.meyer-naekel.de,Meyer-Näkel
+14123,http://www.weingut-brogsitter.de,Brogsitter
+14160,http://www.weingut-fritz-haag.de,Fritz Haag
+14207,https://www.hofkeller.de,Staatlicher Hofkeller
+14311,http://www.urbans-hof.de,Weingut Nik Weis-St. Urbans-Hof
+14313,http://www.winzergenossenschaft-mayschoss.de,Winzergenossenschaft Mayschoss-Altenahr
+14401,http://www.schlossgut-diel.com,Diel
+14409,http://www.doennhoff.com,Dönnhoff
+14417,,Emma Reichart
+14465,http://www.bassermann-jordan.de,Dr. Von Bassermann-Jordan
+14469,http://www.weingut-knipser.de,Knipser
+14868,http://www.weingut-philipp-kuhn.de,Philipp Kuhn
+14904,https://hans-baer.com,Hans Baer
+14917,http://villawolf.com,Villa Wolf
+14997,http://www.weingut-kloster-eberbach.de,Kloster Eberbach
+15054,http://www.weingut-robert-weil.com,Robert Weil
+15060,http://weingut-trenz.de,Trenz
+15066,http://www.leitz-wein.de,Leitz
+15070,http://www.schloss-johannisberg.de,Schloss Johannisberg
+15127,http://www.august-kesseler.de,August Kesseler
+15158,http://www.georg-breuer.com,Georg Breuer
+15227,https://www.weingut-fritzwindisch.de,Fritz Windisch
+15247,http://www.weingutwittmann.de/en/wine,Wittmann
+15380,http://www.gunderloch.de,Weingut Gunderloch
+15384,http://www.weingut-knewitz.de,Knewitz
+15444,http://weingut-beckerlandgraf.de,Becker Landgraf
+15496,https://www.pieroth.co.uk,Pieroth
+15657,http://www.lidl.co.uk,Lidl
+15727,http://www.weingut-aldinger.de,Aldinger
+15742,http://www.wachtstetter.de,Wachtstetter
+15768,http://www.rolf-willy.de,Rolf Willy
+15877,"https://www.larvf.com/domaine-gerard-schueller-et-fils,10439,400778.asp",Gerard Schueller
+16268,http://www.trimbach.fr,Trimbach
+16283,http://www.jeanbiecher.com,Jean Biecher
+16415,http://www.dopff-au-moulin.fr,Dopff au Moulin
+16512,http://domainetempier.com,Domaine Tempier
+16604,http://www.duboeuf.com,Georges Duboeuf
+16691,http://www.barton-guestier.com,Barton & Guestier
+17017,https://www.twil.fr/france/bordeaux/la-cave-d-augustin-florent.html,La Cave d'Augustin Florent
+17091,http://www.bernard-magrez.com,Bernard Magrez
+17137,,Les Portes de Bordeaux
+17657,,Tour de Mandelotte
+17717,http://www.lafite.com,Barons de Rothschild (Lafite)
+17832,,Dourthe N°1
+17848,http://www.michellynch.com,Michel Lynch
+18208,http://www.chateau-talbot.com,Château Talbot
+18214,,Gérard Depardieu
+18235,,Château Pericou
+18424,http://www.chateaudeseguin.com,Château de Seguin
+18543,,Château de Ribebon
+18588,http://www.bourgogne-bichot.com,Albert Bichot
+18600,http://www.louisjadot.com,Louis Jadot
+18647,,Francois Martenot
+18693,http://www.jcboisset.com,Jean-Claude Boisset
+19028,http://www.domaine-faiveley.com,Domaine Faiveley
+19049,http://www.bouchard-pereetfils.com,Bouchard Père & Fils
+19082,http://www.domaine-duband.com,David Duband
+19257,,Léonce Bocquet
+19874,http://www.chateau-jouclary.com,Château Jouclary
+19987,http://www.closlacoutale.com,Clos La Coutale
+20243,http://www.jmoreau-fils.com,J. Moreau & Fils
+20328,http://www.nathalieetgillesfevre.com,Domaine Nathalie et Gilles Fevre
+20440,,Domaine Laurent Tribut
+20538,https://www.williamfevre.fr,William Fèvre
+20570,http://www.champagne-drappier.com,Drappier
+20584,http://www.ruinart.com,Ruinart
+20622,http://www.thienot.com,Thienot
+20761,http://www.champagne-gobillard.com,J.M. Gobillard & Fils
+20785,http://champagne-arlenoble.com,Lenoble
+21280,http://www.taittinger.com,Taittinger
+21290,http://www.duval-leroy.com,Duval-Leroy
+21563,http://www.perrier-jouet.com,Perrier-Jouët
+21583,http://www.selosse-lesavises.com,Jacques Selosse
+21599,http://www.champagnepommery.com,Pommery
+21604,https://www.domperignon.com,Dom Pérignon
+21702,http://www.polroger.com,Pol Roger
+21760,http://www.champagnevranken.com,Vranken
+21922,http://www.veuve-clicquot.com,Veuve Clicquot
+22124,http://www.champagnepaulbara.com,Paul Bara
+22143,http://www.moet.com,Moët & Chandon
+22169,http://www.champagne-rodez.fr,Eric Rodez
+22184,,Andre Clouet
+22200,http://www.champagne-peters.com,Pierre Peters
+22379,http://www.domaine-mordoree.com,Domaine de la Mordorée
+22392,http://www.chateaumontredon.com,Château Mont-Redon
+22431,,Domaine du Vieux Lazaret
+22563,http://www.pegau.com,Pegau
+22565,,Les Courlandes
+22706,,Château d’Aussières
+22801,http://www.louislatour.com,Louis Latour
+22805,http://www.bonneaudumartray.com,Bonneau du Martray
+22910,http://www.gerard-bertrand.com,Gérard Bertrand
+23149,http://www.manoirmurisaltien.com,Demessey
+23279,http://www.francois-carillon.com,Francois Carillon
+23305,http://www.domainedecourcel-pommard.fr,Domaine de Courcel
+23420,,Domaine Coche-Dury
+23755,,Domaine Comte Georges de Vogüé
+24012,http://www.roc-de-cambes.com,Roc de Cambes
+24227,http://vievite.com,VieVité
+24312,http://www.chateauberne.com,Château de Berne
+24507,https://chateaurayas.fr,Château des Tours
+24618,http://www.guigal.com,E. Guigal
+24789,http://www.chateau-le-puy.com,Château le Puy
+24844,http://www.chateaudalem.com,Château Dalem
+24972,http://www.tariquet.com,Domaine du Tariquet
+24980,https://domainefourrier.pagesperso-orange.fr,Domaine Fourrier
+24986,http://www.loudumont.com,Lou Dumont
+24990,,Claude Dugat
+25054,http://www.jaboulet.com,Paul Jaboulet Aîné
+25086,http://www.mongeard.com,Mongeard-Mugneret
+25088,http://www.chantegrive.com,Château de Chantegrive
+25094,http://www.denisdubourdieu.fr,Clos Floridène
+25320,http://www.chateau-coufran.com,Château Coufran
+25367,http://www.chateau-lalagune.com,Château La Lagune
+25375,http://www.dourthe.com,Château Belgrave
+26912,,Domaine de la Motte
+27041,http://www.chateau-marsau.com,Château Marsau
+27222,,Château Ducluzeau
+27242,http://www.chateau-fonreaud.com,Château Fonréaud
+27648,http://www.lacheteau.fr,Lacheteau
+27762,http://www.dechanceny.fr,De Chanceny
+27963,http://www.chateau-margaux.com,Château Margaux
+27969,http://www.chateaumonbrison.com,Château Monbrison
+27980,http://www.chateau-marquis-dalesme.fr,Château Marquis d'Alesme
+28015,http://www.boyd-cantenac.fr,Château Boyd-Cantenac
+28035,http://www.chateau-angludet.fr,Château Angludet
+28120,http://www.domaine-michel-juillot.fr,Michel Juillot
+28145,http://www.comtes-lafon.fr,Domaine des Comtes Lafon
+28203,,Ivan Barbic MW
+28343,,G. Descombes
+28392,,Château Bel-Air Lagrave
+29220,http://www.lafite.com,Château Lafite Rothschild
+29231,http://www.pichon-lalande.com,Château Pichon Longueville Comtesse de Lalande
+29244,http://www.chateau-mouton-rothschild.com,Château Mouton Rothschild
+29246,http://www.lafite.com,Château Duhart-Milon
+29248,http://www.pichonbaron.com,Château Pichon Baron
+29282,http://www.grand-puy-lacoste.fr,Château Grand-Puy-Lacoste
+29751,http://larrivethautbrion.fr,Château Larrivet Haut-Brion
+29759,http://www.gie-bordeaux.com,Château Pontet-Caillou
+29764,http://www.lechateaubaret.com,Château Baret
+29871,http://www.fieuzal.com,Château de Fieuzal
+29914,http://www.chateau-la-croix-de-gay.com,Château La Croix de Gay
+29934,,Château Certan de May
+30167,https://www.deladoucette.fr,de Ladoucette
+30248,http://www.toureveque.com,Château La Tour de l'Évêque
+30338,https://moonlightandroses.fr,Moonlight & Roses
+30341,http://chevron-villette-vigneron.com,Château Reillanne
+30896,http://www.lavieilleferme.com,La Vieille Ferme
+30965,http://www.calon-segur.fr,Château Calon-Ségur
+30985,http://www.chateau-montrose.com,Château Montrose
+31031,http://www.chateaulecrock.fr,Château Le Crock
+31192,http://www.gruaud-larose.com,Château Gruaud Larose
+31213,http://www.chateau-lagrange.com,Château Lagrange
+31225,http://www.leoville-poyferre.fr,Château Léoville Poyferré
+31537,,Château Carteau
+31560,,Château Peymouton
+31568,http://www.neipperg.com,Château Canon-La-Gaffelière
+31572,http://www.lagracedieulesmenuts.com,Château La Grace Dieu-Les Menuts
+31574,http://hautsegottes.com,Château Haut-Segottes
+31586,http://www.chateau-ausone-saint-emilion.com,Château de Fonbel
+31633,,Château Lapelletrie
+31678,http://www.en.yon-figeac.com,Château Yon-Figeac
+31729,,Château Grand-Pey-Lescours
+31737,http://www.villemaurine.com,Château Villemaurine
+31810,,Château Barde-Haut
+31836,http://www.laroze.com,Château Laroze
+31861,,Château La Chapelle Aux Moines
+31874,http://www.chateau-figeac.com,Château Figeac
+31887,http://www.dourthe.com/chateau/4-chateau-grand-barrail-lamarzell,Château Grand Barrail Lamarzelle Figeac
+31935,http://www.clauderiffault.com,Claude Riffault
+31938,http://www.henribourgeois.com,Henri Bourgeois
+31989,,Comte Lafond
+32291,,Château Lamothe Guignard
+32311,http://www.suduiraut.com,Château Suduiraut
+32413,http://www.domaine-larroude.com,Domaine Larroudé
+32987,http://www.chateaulacroixdespins.com,Château La Croix des Pins
+33395,http://www.henry-pelle.com,Henry Pellé
+33467,,Pascal Cotat
+33661,http://www.tussockjumperwines.com,Tussock Jumper
+33734,https://vins.maisonjohanesboubee.fr/4420D3ESRC,La Francette
+33752,http://www.prophecywines.com,Prophecy
+33802,,Pol Clément
+33853,https://hamptonwaterwine.com,Hampton Water
+33881,http://www.legrandcourtage.com,Le Grand Courtâge
+33903,http://belleangele-wines.com,La Belle Angèle
+34043,http://www.torres.es,Familia Torres
+34176,http://www.freixenet.es,Freixenet
+34224,,Jaume Serra
+34648,,Descendientes de J. Palacios
+34856,http://www.garciacarrion.es/en/vinos-garcia-carrion/marcas-en/se,Señorio de Los Llanos
+35634,http://www.codorniu.com,Codorníu
+35956,http://www.nanclaresyprieto.es,Nanclares y Prieto
+36049,http://www.urium.es,Bodegas Urium
+36069,http://www.lustau.es,Lustau
+36116,http://stakhovskywines.com,Stakhovsky Wines
+36405,http://www.toroalbala.com,Toro Albalá
+36521,http://www.principedeviana.com,Bodegas Príncipe de Viana
+36672,http://www.juveycamps.com,Juvé & Camps
+36760,https://alvaropalacios.com,Álvaro Palacios
+36797,http://www.closmogador.com,Clos Mogador
+36936,http://www.haciendamonasterio.com,Hacienda Monasterio
+37025,http://www.astrales.es,Astrales
+37183,http://www.luiscanas.com,Luis Cañas
+37188,http://www.bodegasramonbilbao.es,Ramón Bilbao
+37241,http://www.lardepaula.com,Lar de Paula
+37273,http://www.carlosserres.com,Carlos Serres
+37391,http://www.castilloclavijo.com,Castillo Clavijo
+37479,http://www.heredadbaroja.com,Heredad de Baroja
+37481,http://www.marquesdereinosa.com,Marqués de Reinosa
+37496,http://www.bodegasmuga.com,Muga
+37754,http://www.bodegasmateos.com,D. Mateos
+37809,http://www.riojalta.com,La Rioja Alta
+37853,,Siglo
+37874,http://www.campoviejo.com,Campo Viejo
+37886,http://www.marquesdecaceres.com,Marqués de Cáceres
+38071,http://www.cachazo.com,Bodegas Félix Lorenzo Cachazo
+38588,http://www.ancianowine.com,Anciano
+39008,http://www.clboldos.cl,Château Los Boldos
+39015,http://www.vistamar.cl,Vistamar
+39047,http://www.santaema.cl,Santa Ema
+39050,http://www.casablancawinery.com,Casablanca
+39051,http://www.monteswines.com,Montes
+39236,http://www.urmeneta.com,Urmeneta
+39248,http://www.marquesdecasaconcha.com,Marques de Casa Concha
+39380,http://www.undurraga.cl,Undurraga
+39445,http://www.espiritu-de-chile.com,Espíritu de Chile
+39456,http://www.conchaytoro.com,Concha y Toro
+39467,http://www.yali.cl,Yali
+39488,,Promesa
+39494,,Sunrise
+39507,http://www.odfjellvineyards.cl,Odfjell
+39527,http://www.wine-anderra.com,Anderra
+39549,http://www.migueltorres.cl,Miguel Torres Chile
+39585,http://www.antareswines.com,Antares
+39596,,Mas Andes
+39599,http://www.santacarolina.cl,Santa Carolina
+39621,,Pacifico Sur
+39673,http://www.mancurawines.cl,Mancura
+39723,http://www.neyen.cl,Neyen
+39744,http://www.viumanent.cl,Viu Manent
+39754,http://www.casasilva.cl,Casa Silva
+39760,http://www.estampa.com,Estampa
+39771,http://www.bisquertt.cl,Bisquertt Family Vineyards
+39780,http://www.casasilva.cl,Doña Dominga
+39783,http://altolosromeroswines.com,Alto Los Romeros
+39808,,Alto Madero
+39874,,Los Vascos
+39997,http://www.falernia.com,Falernia
+40010,http://www.demartino.cl,De Martino
+40100,http://www.ventisquero.com,Ventisquero
+40218,http://www.chocalanwines.com,Viña Chocalán
+40284,http://www.caliboro.com,Erasmo
+40307,http://www.terranoble.cl,TerraNoble
+40332,,Altanero
+40375,http://www.donmelchor.com,Don Melchor
+40381,http://www.emiliana.cl,Emiliana
+40510,http://www.masi.it,Masi
+40751,http://www.venea.it,Venea
+40883,http://www.bottegaspa.com,Bottega
+40964,http://www.ilfalchetto.com,Il Falchetto
+41002,http://www.poderirossogiovanni.it,Poderi Rosso Giovanni
+41029,http://www.gancia.it,Gancia
+41092,http://www.robertosarotto.com,Roberto Sarotto
+41113,http://www.produttoridelbarbaresco.com,Produttori del Barbaresco
+41133,http://www.giacosa.it,Giacosa Fratelli
+41207,,Bartolo Mascarello
+41219,http://www.renatoratti.com,Renato Ratti
+41239,http://www.palladinovini.com,Palladino
+41244,,Giuseppe Rinaldi
+41273,http://www.elioaltare.com,Elio Altare
+41299,http://www.rocchecostamagna.it,Rocche Costamagna
+41308,http://www.burlotto.com,Comm. G.B. Burlotto
+41309,http://www.marchesibarolo.com,Marchesi di Barolo
+41441,http://www.cantineduepalme.it,Cantine due Palme
+41519,,La Lecciaia
+41676,http://www.danticheterre.it,D'Antiche Terre
+41756,http://www.villaraiano.com,Villa Raiano
+41950,,Rubinello
+41958,http://www.ruffino.it,Ruffino
+41959,http://www.sensivini.com,Sensi
+41998,http://www.chiantigeografico.it,Geografico
+42108,http://www.ilmolinodigrace.com,Il Molino di Grace
+42342,,Cultura Vini
+42399,,Antico Italiano
+42419,http://www.agricolasanfelice.it,San Felice
+42434,http://www.castellodiama.com,Castello di Ama
+42444,http://www.castellare.it,Castellare
+42716,http://www.duemani.eu,Duemani
+42830,http://www.bautistamarti.com,Bautista Martí
+42862,http://www.cellawines.com,Fratelli Cella
+43045,http://www.tavernello.com,Tavernello
+43209,http://www.tenutaterrenere.com,Tenuta delle Terre Nere
+43381,https://www.grappanonino.it,Grappa Nonino
+43482,http://www.cantaruttialfieri.it,Cantarutti
+43516,http://www.venica.it,Venica & Venica
+43518,http://www.flaibani.it,Flaibani
+43523,http://www.borgomagredo.it,Borgo Magredo
+43568,http://www.attems.it,Attems
+43989,https://www.labattistina.it,La Battistina
+44116,https://www.vinimustela.com,Mustela
+44147,http://www.pertinace.com,Pertinace
+44162,http://www.vallebelbo.it,Vallebelbo
+44164,http://www.gaja.com,Gaja
+44266,https://www.cascinaghercina.com,Cascina Ghercina
+44488,http://www.arpepe.com,ARPEPE
+44842,http://www.kurni.it,Oasi degli Angeli
+44939,http://www.tommasi.com,Tommasi
+45249,http://www.sansilvestrovini.com,San Silvestro
+45257,http://www.coppo.it,Coppo
+45273,http://www.sagliettiflavio.it,Saglietti Flavio
+45289,http://www.briccenciurio.com,Bric Cenciurio
+45304,,Il Pozzo
+45316,https://www.angelonegro.it,Angelo Negro
+45329,http://www.carlogiacosa.it,Carlo Giacosa
+45334,http://www.oddero.it,Oddero
+45426,http://www.manfredicantine.it,Manfredi
+45429,http://www.giordanowines.com,Giordano
+45593,https://www.distillerieberta.it,Berta
+45607,http://www.boroli.it,Boroli
+45715,http://www.francescoscanavino.com,Francesco Scanavino
+45771,http://www.mauroveglio.com,Mauro Veglio
+45778,http://www.cadelbaio.com,Ca’ del Baio
+45828,http://www.filippogallino.com,Filippo Gallino
+45965,http://www.cascinaballarin.com,Cascina Ballarin
+46033,http://www.briccodeiguazzi.it,Bricco dei Guazzi
+46037,http://www.distilleriasibona.it,Sibona
+46057,,Covalli
+46084,http://www.piocesare.it,Pio Cesare
+46088,https://www.enzobartoli.com,Enzo Bartoli
+46097,http://www.trediberri.com,Trediberri
+46132,http://www.robertoferraris.com,Roberto Ferraris
+46193,http://tenutarocca.com,Tenuta Rocca
+46248,,Castelvero
+46249,,Il Cascinone
+46279,http://www.marcocapravini.it,Marco Capra
+46304,https://varvaglione.com,Varvaglione
+46415,https://www.valdoca.com,Cantina Produttori di Valdobbiadene-Ca'Val
+46600,http://www.liveli.it,Li Veli
+46629,http://www.grandealberone.it,Grande Alberone
+46647,,Suolo Rosso
+46654,http://www.maestroitaliano.it,Maestro Italiano
+46686,https://www.femarvini.com/en/brand-en/masseria-trajone.html,Masseria Trajone
+46857,,Grifone
+46987,http://www.lapruinavini.com,La Pruina
+47012,http://www.agricolevallone.it,Vallone
+47347,http://motturavini.com,Mottura
+47497,http://www.cantinadisantadi.it,Santadi
+47681,http://www.kettmeir.com,Kettmeir
+48671,https://villapucciniwine.com,Villa Puccini
+48714,http://www.monteanticowine.com,Monte Antico
+48876,http://www.aziendaverbena.it,Verbena
+49058,http://www.bonacchi.it,Bonacchi
+49126,http://www.camigliano.it,Camigliano
+49325,http://www.fertuna.it,Fertuna
+49339,http://www.tenutasanguido.com,Tenuta San Guido
+49416,http://www.tenutailpoggione.it,Tenuta Il Poggione
+49419,http://www.felsina.it,Fèlsina
+49723,http://www.mediciriccardiwines.com,Medici Riccardi
+49726,http://www.bibigraetz.com,Bibi Graetz
+49756,,Villa di Campobello
+49970,http://www.aziendasalvioni.com,Salvioni
+50058,http://www.cavit.it,Cavit
+50113,http://www.koessler.it,Kössler
+50269,http://www.cantineferrari.it,Ferrari
+50272,http://www.rotari.it,Rotari
+50447,http://www.maisonanselmet.it,Anselmet
+50478,http://www.cantinanegrar.it,Cantina Valpolicella Negrar
+50583,,Montigoli
+50902,http://www.roccolograssi.it,Roccolo Grassi
+50915,http://www.casavinicolazonin.it,Zonin
+51124,https://www.dominiveneti.it,Domini Veneti
+51161,https://www.cavalieredoro.com,Cavaliere d'Oro
+51167,http://grandimori.it,Grandi Mori
+51195,http://www.carlozenegaglia.com,Carlo Zenegaglia
+51547,http://www.bonottodelletezze.it,Bonotto delle Tezze
+51695,http://www.santamargherita.com,Santa Margherita
+51970,https://www.agricolacottini.it,Cottini
+52075,http://www.de-stefani.it,De Stefani
+52329,http://www.cantineriondo.com,Riondo
+52355,http://www.albinoarmani.com,Albino Armani
+52509,http://www.castellargo.com,Cassal del Ronco
+52562,http://essewine.com,Esse
+52576,http://uppawinery.ru,Uppa-Pavel Shvets
+52590,http://www.massandra.co.uk,Massandra (Массандра)
+52598,http://shabo.ua,Shabo
+52667,http://www.louismartini.com,Louis M. Martini
+52752,http://terradorowinery.com,Terra d'Oro
+52761,http://www.roedererestate.com,Roederer Estate
+52807,https://www.ariduswineco.com,Aridus
+52817,,Muirwood
+52867,http://www.deloachvineyards.com,DeLoach
+53069,http://www.gnarlyhead.com,Gnarly Head
+53073,,Beringer
+53078,http://www.kj.com,Kendall-Jackson
+53101,http://www.botabox.com,Bota Box
+53205,,Wycliff
+53362,http://www.beringer.com,Beringer
+53422,,Fog & Light
+53449,http://www.meridianvineyards.com,Meridian
+53499,http://www.costco.com,Kirkland Signature
+53683,,Whiplash
+53707,http://pravinerawines.com,Pra Vinera
+53729,http://www.starlanevineyard.com,Star Lane Vineyard
+53785,http://www.vrwinery.com,Van Ruiten
+53846,http://www.robertmondaviprivateselection.com,Robert Mondavi Private Selection
+53854,http://www.boglewinery.com,Bogle
+53904,http://www.thenakedgrapewine.com,The Naked Grape
+53935,http://www.cupcakevineyards.com,Cupcake
+54014,https://juggernautwines.com,Juggernaut
+54212,,Burlwood Cellars
+54220,https://www.mainandvinewine.com,Beringer Main & Vine
+54287,http://www.geyserpeakwinery.com,Geyser Peak
+54292,http://www.menageatroiswines.com,Ménage à Trois
+54314,http://www.parkersestate.com,Parkers Estate
+54370,http://eiselevineyard.com,Eisele Vineyard
+54372,http://www.larkmead.com,Larkmead
+54694,https://hopefamilywines.com,Austin Hope
+54959,http://www.cathedralridgewinery.com,Cathedral Ridge
+54987,http://www.ste-michelle.com,Chateau Ste. Michelle
+55009,http://www.columbiacrest.com,Columbia Crest
+55204,http://www.14hands.com,14 Hands
+55314,http://www.dashecellars.com,Dashe
+55339,http://www.domainedrouhin.com,Domaine Drouhin
+55402,http://roserockoregon.com,RoseRock
+55403,https://www.linguafranca.wine,Lingua Franca
+55411,https://www.weisvineyards.com,Weis Vineyards
+55586,https://www.hallwines.com,Hall
+55669,http://www.petermichaelwinery.com,Peter Michael
+55730,http://www.oakridgewinery.com,Maggio Family Vineyards
+55882,http://www.cuvaison.com,Cuvaison
+55897,http://www.duckhorn.com,Duckhorn
+56229,http://www.hesscollection.com,The Hess Collection
+56253,http://www.blackstallionwinery.com,Black Stallion
+56259,http://www.pineridgewinery.com,Pine Ridge
+56298,http://www.yatesfamilyvineyard.com,Yates Family Vineyard
+56590,http://www.goosecross.com,Goosecross
+56621,http://www.madonnaestate.com,Madonna Estate
+56763,http://www.caymus.com,Caymus
+56820,http://www.jerichocanyonvineyard.com,Jericho Canyon Vineyard
+56878,http://www.bigsmoothwines.com,Big Smooth
+56881,http://www.faustwine.com,Faust
+56897,http://www.josephphelps.com,Joseph Phelps
+56915,http://www.baldaccivineyards.com,Baldacci
+56918,https://ovidnapavalley.com,Ovid
+56932,https://www.stagsleapwinecellars.com,Stag's Leap Wine Cellars
+56941,http://www.mckenziemueller.com,McKenzie-Mueller
+56963,http://www.joshcellars.com,Josh Cellars
+57081,http://www.colgincellars.com,Colgin
+57082,http://www.bvwines.com,Beaulieu Vineyard (BV)
+57083,http://www.dominusestate.com,Dominus
+57089,http://www.farniente.com,Far Niente
+57150,https://www.drstephensestate.com,D.R. Stephens
+57156,http://www.chandon.com,CHANDON California
+57167,http://www.neyersvineyards.com,Neyers
+57214,http://www.shibumiknoll.com,Shibumi Knoll Vineyards
+57304,http://www.odetteestate.com,Odette
+57593,https://www.forewines.com,Fore Family Vineyards
+57708,http://www.paradigmwinery.com,Paradigm
+57871,http://www.illahevineyards.com,Illahe
+58234,http://www.lacrema.com,La Crema
+58324,,Niebaum Coppola
+58341,http://meiomi.com,Meiomi
+58440,https://www.lorwines.com,League of Rogues
+58468,http://www.aubonclimat.com,Au Bon Climat
+58741,http://www.cobbwines.com,Cobb
+58826,http://www.amphorawines.com,Amphora
+58863,http://www.pipersonoma.com,Piper Sonoma
+59024,http://www.mcilroycellars.com,McIlroy Cellars
+59105,http://www.loxtonwines.com,Loxton
+59190,http://www.jordanwinery.com,Jordan
+59394,http://wineresort.com,South Coast Winery
+59402,https://www.ranchodephilo.com,Rancho de Philo
+59493,http://www.philiptognivineyard.com,Philip Togni
+59508,http://www.longmeadowranch.com,Long Meadow Ranch
+59545,http://www.robertsandrogers.com,Roberts + Rogers
+59638,http://www.messinahof.com,Messina Hof
+59803,https://www.paradisespringswinery.com,Paradise Springs
+59895,http://kionawine.com,Kiona Vineyards
+60005,http://www.willamettevalleyvineyards.com,Willamette Valley Vineyards
+60009,http://www.argylewinery.com,Argyle
+60094,http://www.kingestate.com,King Estate
+60098,http://www.anneamie.com,Anne Amie Vineyards
+60156,,Wapato Ridge Vineyard
+60165,http://www.silvanridge.com,Silvan Ridge Winery
+60181,https://www.irisvineyards.com,Iris Vineyards
+60225,http://www.wollersheim.com,Wollersheim Winery
+60279,http://www.priestranchwines.com,Priest Ranch
+60285,http://www.gai-kodzor.ru,Gaï-Kodzor
+60291,http://www.vedernikovwine.ru,Винодельня Ведерниковъ (Vedernikov Winery)
+60334,http://kuban-vino.ru,Château Tamagne
+60335,http://golubitskoe-estate.ru,Golubitskoe Estate-Villa Romanov
+60337,https://aristovwine.ru,Aristov
+60392,http://www.elesteco.com.ar,El Esteco
+60459,http://www.nietosenetiner.com.ar,Nieto Senetiner
+60469,https://catenazapata.com,Catena Zapata
+60479,http://www.luigibosca.com.ar,Luigi Bosca
+60494,http://www.trapiche.com.ar,Trapiche
+60505,http://www.achaval-ferrer.com,Achaval-Ferrer
+60517,http://www.fabremontmayou.com,Fabre Montmayou
+60522,,Cruzat
+60548,http://www.vinacobos.com,Viña Cobos
+60569,https://www.antigal.com,Antigal
+60581,http://www.rutiniwines.com,Rutini
+60706,,Crios
+60878,http://www.flichman.com.ar,Finca Flichman
+60888,http://www.alamoswines.com,Alamos
+60909,http://www.altoslashormigas.com,Altos Las Hormigas
+60925,,Nocturno
+60974,http://www.terrazasdelosandes.com,Terrazas de los Andes
+60992,http://www.donapaula.com,Doña Paula
+60994,https://luigibosca.com,La Linda
+60999,http://www.trivento.com,Trivento
+61293,http://www.chandon.com.ar,CHANDON Argentina
+61307,http://www.enemigowines.com,El Enemigo
+61449,http://www.malbecdeangeles.com,De Angeles Viña 1924
+61553,http://www.familiaschroeder.com,Schroeder
+61557,http://www.bodegadelfindelmundo.com,Bodega del Fin del Mundo
+61627,http://www.fincalasmoras.com,Bodega Finca Las Moras
+61663,http://www.rocawines.com,Alfredo Roca
+61669,http://www.mumm.com.ar,Mumm
+61695,http://www.sophenia.com.ar,Altosur
+61700,http://www.estanciamendoza.com.ar,Estancia Mendoza
+61849,http://www.laessiger.at,Laessiger
+61894,http://www.meinklang.at,Meinklang
+62078,http://www.hiedler.at,Hiedler
+62086,http://www.gobelsburg.com,Schloss Gobelsburg
+62148,http://www.hundsdorfer.at,Hundsdorfer
+62201,http://www.weingut-schlosshalbturn.com,Schloss Halbturn
+62276,http://www.j-schmid.at,Weingut Josef Schmid
+62400,http://www.urbanihof.at,Urbanihof
+62425,http://www.weingut-leth.at,Leth
+62442,http://www.weingut-gisperg.at,Johann Gisperg
+62450,http://www.regele.com,Regele
+62456,http://www.tscheppe.com,Tscheppe
+62556,http://www.muster-gamlitz.at,Muster-Gamlitz
+62600,http://www.domaene-wachau.at,Domäne Wachau
+62656,http://www.huchenfischer.at,Josef Fischer
+62868,http://www.shawandsmith.com,Shaw + Smith
+62927,http://www.grantburgewines.com.au,Grant Burge
+63045,http://www.apwines.com,Andrew Peace
+63051,http://www.yalumba.com,Yalumba
+63066,https://www.penfolds.com,Penfolds
+63074,http://www.barossavalleyestate.com,Barossa Valley Estate
+63125,http://www.torbreck.com,Torbreck
+63225,http://www.mitchelton.com.au,Mitchelton
+63253,https://www.taylorswines.com.au,Taylors/Wakefield
+63257,https://www.grosset.com.au,Grosset
+63273,http://www.paulettwines.com.au,Pauletts
+63332,http://www.bowenestate.com.au,Bowen Estate
+63429,http://www.franklandestate.com.au,Frankland Estate
+63495,http://www.debortoli.com.au,De Bortoli
+63524,http://www.heathcoteestate.com,Heathcote Estate
+63645,https://tullochwines.com,Tulloch
+63742,http://www.woodlandswines.com,Woodlands
+63746,http://www.capementelle.com.au,Cape Mentelle
+63774,http://www.vassefelix.com.au,Vasse Felix
+63784,http://www.peccavi-wines.com,Peccavi
+63839,https://thompsonestate.com,Thompson Estate
+63852,http://www.mchenryhohnen.com.au,McHenry Hohnen
+63870,http://www.leeuwinestate.com.au,Leeuwin Estate
+63875,http://www.hardys.com.au,Hardys
+63968,http://www.paxtonvineyards.com,Paxton
+64021,http://www.shirvington.com,Shirvington
+64038,http://www.kooyong.com,Kooyong
+64285,https://www.petespure.com,Pete’s Pure
+64347,http://www.yeringberg.com,Yeringberg
+64418,http://www.oxfordlanding.com,Oxford Landing
+64731,http://www.lindemans.com,Lindeman's
+64782,,Diamond Hill
+64809,http://www.yellowtailwine.com,Yellow Tail
+64873,http://www.thelittlepenguin.com,The Little Penguin
+64906,http://insurrectionwines.com,Insurrection
+65010,https://www.foresthillwines.com.au,Forest Hill
+65129,https://www.giantstepswine.com.au,Giant Steps
+65231,http://www.yarrayering.com,Yarra Yering
+65704,http://www.graymonk.com,Gray Monk
+65795,https://www.peller.com,Peller Estates
+65800,http://www.tawsewinery.ca,Tawse
+65807,http://www.palatinehillsestatewinery.com,Palatine Hills Estate
+65809,http://www.kacaba.com,Kacaba
+65816,http://www.cavespringcellars.com,Cave Spring
+65824,http://www.openwines.ca,Open
+65856,http://www.thirtybench.com,Thirty Bench
+65869,https://vineland.com,Vineland Estates Winery
+65895,http://www.konzelmann.ca,Konzelmann
+66001,http://www.sandhillwines.ca,Sandhill
+66033,https://www.saxonwinery.com,Saxon Estate Winery
+66048,http://www.missionhillwinery.com,Mission Hill Family Estate
+66110,http://www.southbrook.com,Southbrook
+66150,http://www.normanhardie.com,Norman Hardie
+66408,https://www.kuntzer.ch,Domaine Saint-Sébaste
+66420,https://www.andreyschafis.ch,Robert Andrey Schafis
+66662,http://www.niklaus-wittwer.ch,Niklaus Wittwer
+66671,http://germanier.com,Jacques Germanier
+66953,http://www.znovin.cz,Znovín Znojmo
+67178,https://www.tesco.com,Tesco
+67209,http://www.englishwinesgroup.co.uk,Chapel Down
+67224,https://www.bbr.com/buy-wine,Berry Bros & Rudd
+67484,http://www.kiryianni.gr,Kir Yianni
+67523,http://www.tsantali.com,Tsantali
+67525,http://www.portocarraswines.gr,Porto Carras
+67551,http://www.karipidi.gr,Karipidis
+67565,http://www.lyrarakis.com,Lyrarakis
+67626,http://www.mercouri.gr,Mercouri Estate
+67654,,Katsaros
+67733,http://www.kourtakis.com,Kourtaki
+67748,http://www.estate-argyros.com,Argyros
+67750,http://www.hatzidakiswines.gr,Hatzidakis
+67766,http://www.gavalaswines.gr,Gavalas
+67772,http://venetsanoswinery.com,Venetsanos
+67844,http://www.testament-winery.com,Testament
+68030,http://www.egricsillagok.hu,Egervin
+68119,http://www.pajzos-megyer.com,Megyer
+68161,http://www.szepsy.hu,Szepsy
+68165,http://www.pajzos.com,Château Pajzos
+68177,www.pauleczki-vin.hu,Pauleczki Szolobirtok
+68180,,Vinum Regum Rex Vinorum
+68212,http://www.geretamas.hu,Gere Tamás
+68277,http://www.barkan-winery.co.il,Barkan
+68430,http://www.chateaukefraya.com,Château Kefraya
+68431,http://www.chateaumusar.com,Château Musar
+68445,http://www.closstthomas.com,Clos St. Thomas
+68446,http://www.ksara.com.lb,Château Ksara
+68548,https://www.castelmimi.md,Castel Mimi
+68629,https://delicata.com/projects/gran-cavalier/,Gran Cavalier
+68634,,Medina
+68755,http://www.mariatinto.com,Mariatinto
+68766,http://www.decote.mx,De Cote
+68771,https://donato.com.mx,Donato
+68800,http://www.lacetto.mx,L. A. Cetto
+68802,http://www.montexanic.com.mx,Monte Xanic
+68844,http://www.vinoslasnubesbc.com,Las Nubes
+68922,http://www.matua.co.nz,Matua
+68930,http://www.villamaria.co.nz,Villa Maria
+68966,http://www.pyramidvalley.co.nz,Pyramid Valley Vineyards
+69017,http://www.valliwine.com,Valli
+69028,http://www.mishasvineyard.com,Misha's Vineyard
+69044,http://www.coalpitwine.com,Coal Pit
+69058,https://matawhero.co.nz,Matawhero
+69078,http://www.churchroad.co.nz,Church Road
+69091,http://www.rmwines.co.nz,Te Awanga Estate
+69124,http://www.sileni.co.nz,Sileni Estates
+69151,http://www.millsreef.co.nz,Mills Reef
+69168,http://www.temata.co.nz,Te Mata
+69170,http://www.wildrockwine.co.nz,Wild Rock
+69201,http://whitehaven.co.nz,Whitehaven
+69205,http://www.lakechalice.com,Lake Chalice
+69227,,Taka
+69276,http://www.starboroughwine.com,Starborough
+69290,http://www.oysterbaywines.com,Oyster Bay
+69388,http://www.saintclair.co.nz,Saint Clair Family Estate
+69393,http://www.mudhouse.co.nz,Mud House
+69490,http://www.brancottestate.com,Brancott Estate
+69559,http://www.nobilowines.com,Nobilo
+69573,,Hans Greyl
+69578,http://www.martinborough-vineyard.co.nz,Martinborough Vineyard
+69631,https://lindauer.co.nz,Lindauer
+69643,,Bridge Pa Vineyards
+69677,http://www.temotu.co.nz,Te Motu
+69859,http://www.murfatlar.com,Murfatlar
+69923,,Sebes Estate
+70091,https://klet-brda.si/sl/iskalnik/,Quercus
+70214,http://www.shiluh.com.tr,Shiluh
+70269,http://www.dominiocassis.com.br,Dominio Cassis
+70288,http://www.deluccawines.com,De Lucca
+70298,,Salida
+70326,http://www.narbona.com.uy,Narbona
+70337,http://bodegonesdelsur.com/vinos,Bodegones del Sur
+70338,https://juanico.com/don-pascual-todos-nuestros-vinos/,Don Pascual
+70347,http://bodegagarzon.com,Bodega Garzón
+70411,https://kranskopwines.co.za,Kranskop
+70422,http://www.vanloveren.co.za,Van Loveren
+70428,http://www.opstal.co.za,Opstal
+70436,http://www.dekrans.co.za,De Krans
+70437,http://www.boplaas.co.za,Boplaas
+70445,http://www.strandveld.co.za,Strandveld Vineyards
+70457,http://www.spier.co.za,Spier
+70532,http://blackoystercatcher.co.za,Black Oystercatcher
+70545,http://www.delaire.co.za,Delaire Graff
+70638,http://www.tokara.co.za,Tokara
+70653,http://www.boekenhoutskloof.co.za,Boekenhoutskloof
+70677,http://www.cabriere.co.za,Haute Cabrière
+70824,,Klein Kloof
+70862,http://www.springfieldestate.com,Springfield Estate
+70911,http://www.kanonkop.co.za,Kanonkop
+70966,http://www.ernieelswines.com,Ernie Els
+71057,http://www.meerlust.co.za,Meerlust
+71081,http://www.koopmanskloof.co.za,Koopmanskloof
+71130,http://www.simonsig.co.za,Simonsig
+71200,,Silverboom
+71204,,Stellenbosch Drive
+71229,http://www.swwines.co.za,Swartland Winery
+71345,http://www.fleurducap.co.za,Fleur du Cap
+71503,,Lions Gate
+71587,,Table Mountain
+71739,,Cape Heritage

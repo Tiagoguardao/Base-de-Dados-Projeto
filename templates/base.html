@@ -1,0 +1,16 @@
+<!doctype html>
+<title>Wines</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<nav>
+  <a href="/">Home</a> |
+  <a href="/country">Países</a> |
+  <a href="/grape">Castas</a> |
+  <a href="/harmonization">Harmonizações</a> |
+  <a href="/region">Regiões</a> |
+  <a href="/wine">Vinhos</a> |
+  <a href="/winery">Produtores</a> |
+  <a href="/10queries">10 Queries</a>
+</nav>
+<section class="content">
+  {% block content %}{% endblock %}
+</section>

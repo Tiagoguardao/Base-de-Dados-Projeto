@@ -1,0 +1,1008 @@
+WineID,RegionID,WineryID,ABV,Body,Type,Elaborate,WineName,Acidity
+100001,1001,10001,7.5,Medium-bodied,Sparkling,Varietal/100%,Espumante Moscatel,High
+100002,1001,10001,12.0,Medium-bodied,Red,Varietal/100%,Ancellotta,Medium
+100003,1001,10002,12.0,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,High
+100005,1001,10000,11.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Maison de Ville Cabernet-Merlot,Medium
+100007,1001,10012,7.5,Medium-bodied,Sparkling,Varietal/100%,Do Lugar Moscatel Espumantes,High
+100008,1001,10011,13.5,Full-bodied,Red,Varietal/100%,Paradoxo Cabernet Sauvignon,High
+100010,1038,12039,14.0,Full-bodied,Red,Assemblage/Blend,Defesa Tinto,High
+100012,1034,12474,9.0,Very light-bodied,White,Assemblage/Portuguese White Blend,Vinho Verde Branco,High
+100013,1031,10674,19.5,Very full-bodied,Dessert/Port,Assemblage/Port Blend,Ruby Port,High
+100014,1031,10674,19.5,Very full-bodied,Dessert/Port,Assemblage/Port Blend,Tawny Port,High
+100016,1001,10010,11.0,Medium-bodied,Red,Assemblage/Blend,Acquasantiera Tinto Seco Fino,Low
+100017,1001,10000,12.5,Medium-bodied,Dessert,Assemblage/Blend,Colheita Tardia Malvasia-Moscato,High
+100018,1001,10025,13.0,Full-bodied,Red,Varietal/100%,Cave Cabernet Sauvignon,High
+100019,1002,10020,14.9,Full-bodied,Red,Varietal/100%,Singular Nebbiolo,High
+100021,1002,10426,13.5,Full-bodied,Red,Varietal/100%,Merlot Reserva,Low
+100022,1001,10022,11.5,Medium-bodied,Sparkling,Varietal/100%,Malbec Brut Rosé,High
+100025,1001,10001,12.0,Medium-bodied,Sparkling,Assemblage/Blend,Espumante Método Charmat Brut,High
+100046,1027,10559,14.0,Full-bodied,Red,Varietal/100%,Vista de Serra Syrah,High
+100049,1002,10013,14.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Cuvée Giuseppe Merlot-Cabernet Sauvignon,High
+100052,1001,10000,12.5,Medium-bodied,Red,Varietal/100%,Reserva Tannat,Low
+100055,1001,10000,13.0,Full-bodied,Red,Varietal/100%,Millesimé Cabernet Sauvignon,High
+100056,1001,10011,11.5,Medium-bodied,Sparkling,Varietal/100%,Brut Prosecco,High
+100060,1004,10013,14.0,Very full-bodied,Red,Varietal/100%,Reserva Tannat,Medium
+100061,1001,10010,8.0,Medium-bodied,Sparkling,Varietal/100%,Moscatel,High
+100062,1002,10014,13.0,Full-bodied,Red,Varietal/100%,Origem Merlot,Medium
+100063,1004,10013,13.0,Full-bodied,Red,Assemblage/Portuguese Red Blend,Quinta do Seival Estate Castas Portuguesas,Medium
+100064,1001,10051,12.0,Medium-bodied,Sparkling,Varietal/100%,Réserve Brut,High
+100067,1001,10014,12.0,Medium-bodied,Sparkling,Assemblage/Blend,Sur Lie Nature,High
+100073,1001,10011,7.5,Medium-bodied,Sparkling,Varietal/100%,Moscatel,High
+100080,1002,10020,13.5,Full-bodied,Red,Varietal/100%,Agnus Cabernet Sauvignon,High
+100086,1004,10013,12.0,Medium-bodied,White,Assemblage/Blend,Selecão Chardonnay-Viognier,Medium
+100088,1001,10001,7.5,Light-bodied,Sparkling,Assemblage/Blend,Aquarela Moscatel Espumante,Medium
+100092,1001,10412,12.5,Medium-bodied,Sparkling,Assemblage/Blend,Nature,High
+100097,1010,10013,7.5,Medium-bodied,Sparkling,Varietal/100%,Terranova Espumante Moscatel,High
+100108,1001,10000,12.5,Light-bodied,Dessert,Varietal/100%,Colheita Tardia Malvasia Bianca,High
+100114,1023,10569,13.5,Full-bodied,Red,Varietal/100%,Primeira Estrada Syrah,High
+100120,1001,10000,11.5,Full-bodied,Red,Varietal/100%,Marcus James Cabernet Sauvignon,High
+100125,1001,10051,12.5,Medium-bodied,Sparkling,Assemblage/Blend,Riche Demi-Sec,High
+100129,1002,10020,12.0,Medium-bodied,Rosé,Varietal/100%,Faces Pinot Noir Rosé,Low
+100135,1001,10412,12.0,Medium-bodied,Sparkling,Varietal/100%,Cave Amadeu Rosé Brut,High
+100191,1001,10000,13.0,Medium-bodied,White,Varietal/100%,Reserva Chardonnay,Medium
+100207,1004,10029,14.0,Medium-bodied,Red,Assemblage/Bordeaux Red Blend,Paralelo 31 Proprietor Reserva,High
+100305,1002,10426,12.0,Medium-bodied,Sparkling,Assemblage/Blend,Brut,High
+100523,1001,10011,12.0,Medium-bodied,Sparkling,Assemblage/Blend,Espumante Brut Rosé,High
+100556,1000,10152,12.0,Light-bodied,Rosé,Varietal/100%,Marie Gabi Rosado,Medium
+100565,1001,10000,12.5,Medium-bodied,White,Varietal/100%,Varietal Riesling Itálico,High
+100841,1001,10000,18.0,Full-bodied,Dessert,Assemblage/Blend,Licoroso Tinto,High
+101008,1001,10153,10.0,Medium-bodied,White,Varietal/100%,Campo Largo Branco Seco de Mesa,High
+101052,1763,57156,12.0,Medium-bodied,Sparkling,Assemblage/Blend,Brut Classic,High
+101154,1001,10329,12.0,Full-bodied,Red,Varietal/100%,Veneza Cabernet Sauvignon,High
+101213,1001,10329,11.5,Full-bodied,Red,Varietal/100%,Reservado Cabernet Sauvignon,High
+101424,1002,10014,39.0,Very full-bodied,Dessert,Varietal/100%,STORIA Grappa Merlot,High
+101539,1001,10000,38.5,Full-bodied,Dessert,Varietal/100%,Vecchia Grappa Moscato,High
+101563,1039,12039,14.5,Full-bodied,Red,Varietal/100%,Esporão Reserva Tinto,High
+101566,1038,12039,13.5,Full-bodied,Red,Assemblage/Blend,Monte Velho Tinto,High
+101567,1035,11644,13.0,Full-bodied,Red,Assemblage/Blend,Tinto,High
+101570,1032,10892,13.0,Very full-bodied,Red,Assemblage/Portuguese Red Blend,Tinto,High
+101576,1073,13189,13.5,Full-bodied,Red,Assemblage/Blend,Red Blend,High
+101584,1032,10997,14.5,Very full-bodied,Red,Assemblage/Portuguese Red Blend,Flor de Crasto Tinto,High
+101586,1032,11353,11.0,Medium-bodied,Rosé,Assemblage/Blend,The Original Rosé,Medium
+101592,1032,11074,14.0,Very full-bodied,Red,Assemblage/Portuguese Red Blend,Meandro Douro Tinto,High
+101595,1038,12069,13.3,Full-bodied,Red,Assemblage/Blend,Tinto (Touriga Nacional-Syrah-Aragonez),High
+101610,1031,10665,20.0,Very full-bodied,Dessert/Port,Varietal/100%,Late Bottled Vintage Port,High
+101617,1052,10734,14.0,Very full-bodied,Red,Assemblage/Blend,Cedro do Noval,High
+101632,1034,11568,11.0,Very light-bodied,White,Assemblage/Portuguese White Blend,Vinho Verde Branco,High
+101635,1040,11477,11.0,Very light-bodied,White,Assemblage/Blend,Vinho Verde Loureiro-Alvarinho,High
+101644,1032,10726,13.5,Very full-bodied,Red,Varietal/100%,Meio Queijo Douro Tinto,High
+101651,1038,12090,13.5,Full-bodied,Red,Assemblage/Blend,Signature Tinto,High
+101660,1031,10665,20.0,Very full-bodied,Dessert/Port,Assemblage/Port Blend,10 Year Old Tawny Port,High
+101677,1032,11321,14.5,Very full-bodied,Red,Assemblage/Portuguese Red Blend,Reserva (Field Blend),High
+101678,1032,11321,14.5,Very full-bodied,Red,Varietal/100%,Touriga Nacional,High
+101693,1032,11074,14.5,Very full-bodied,Red,Assemblage/Portuguese Red Blend,Douro,High
+101701,1038,12097,13.5,Full-bodied,Red,Assemblage/Blend,Tinto,High
+101713,1039,12222,14.5,Full-bodied,Red,Assemblage/Blend,Alentejo Tinto,High
+101783,1046,12724,13.0,Full-bodied,Red,Assemblage/Blend,Colheita Seleccionada Tinto,High
+101847,1031,10674,20.0,Very full-bodied,Dessert/Port,Assemblage/Blend,Dona Antonia Porto Reserva Tawny,High
+101874,1031,10699,13.5,Very full-bodied,Red,Assemblage/Portuguese Red Blend,Douro Tinto,High
+101970,1034,11535,13.0,Medium-bodied,Sparkling,Varietal/100%,Vinho Verde Bruto Muralhas,Medium
+102051,1034,11477,9.8,Very light-bodied,White,Assemblage/Portuguese White Blend,Vinho Verde Fonte,High
+102055,1031,10703,19.5,Very full-bodied,Dessert/Port,Assemblage/Blend,Fine Ruby Port,Medium
+102079,1034,11486,10.0,Very light-bodied,White,Assemblage/Blend,Maré Alta,High
+102126,1035,11764,13.0,Full-bodied,Red,Assemblage/Portuguese Red Blend,Tinto,High
+102280,1034,12473,9.5,Medium-bodied,Rosé,Assemblage/Blend,Vinho Verde Rosé,Medium
+102292,1038,12069,12.9,Medium-bodied,Rosé,Assemblage/Blend,Rosé (Touriga Nacional-Syrah-Aragonez),High
+102304,1031,10693,19.0,Very full-bodied,Dessert/Port,Assemblage/Port Blend,Heritage Ruby Port,High
+102341,1031,10736,19.0,Full-bodied,Dessert/Port,Assemblage/Port Blend,Fine Ruby Port,High
+102392,1048,12674,12.0,Medium-bodied,Sparkling,Varietal/100%,Terras do Demo Touriga Nacional,Low
+102448,1031,10728,20.0,Very full-bodied,Dessert/Port,Assemblage/Port Blend,20 Year Old Tawny Port,High
+102466,1039,12277,14.0,Full-bodied,Red,Assemblage/Blend,Telhas Tinto,High
+102547,1034,10737,11.0,Medium-bodied,Sparkling,Assemblage/Blend,Espumante de Vinho Verde Meio Seco,High
+102645,1034,11521,11.5,Medium-bodied,Sparkling,Assemblage/Blend,Terras de Felgueiras Espumante de Vinho Verde Seco Branco,Medium
+102902,1039,12437,14.5,Full-bodied,Red,Assemblage/Blend,Pátria Alentejo Selection Reserva,Medium
+102950,1032,11424,13.0,Very full-bodied,Red,Assemblage/Portuguese Red Blend,Douro Peccatore,High
+103003,1035,11676,9.5,Medium-bodied,White,Assemblage/Blend,Além do Rio Branco,High
+103070,1046,12633,14.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Calda Bordaleza Tinto,Medium
+103423,1984,10703,16.5,Full-bodied,Dessert,Varietal/>75%,Medium Dry Sherry,High
+103433,1035,11681,13.0,Full-bodied,Red,Assemblage/Blend,Regional Tinto,Medium
+103435,1032,11004,13.5,Full-bodied,Red,Assemblage/Portuguese Red Blend,Lacrau Colheita Field Blend,Medium
+103471,1031,10724,20.0,Very full-bodied,Dessert/Port,Assemblage/Blend,Presidential Colheita Port,High
+103474,1035,11756,13.0,Full-bodied,Red,Varietal/100%,Grand'Arte Touriga Nacional,High
+103637,1031,10697,13.5,Very full-bodied,Red,Varietal/100%,Casa Burmester Touriga Nacional,High
+103667,1032,10983,13.0,Medium-bodied,Rosé,Assemblage/Blend,Maria Izabel Rosé,High
+103923,1040,12510,13.2,Very light-bodied,White,Varietal/100%,Alvarinho,High
+103989,1032,11093,12.5,Very full-bodied,Red,Varietal/100%,Indie Xisto Tinto,High
+104000,1046,11477,13.0,Light-bodied,White,Assemblage/Blend,Bairrada Reserva Da Familia,High
+104005,1039,12346,14.0,Medium-bodied,White,Assemblage/Blend,Branco,High
+104026,1032,10813,20.0,Very full-bodied,Dessert/Port,Assemblage/Port Blend,20 Anos Tawny Porto,High
+104580,1032,11353,10.5,Light-bodied,Rosé,Varietal/100%,Aragonêz Rosé,High
+104585,1038,12415,13.0,Medium-bodied,White,Assemblage/Blend,Branco,High
+104616,1040,11477,12.0,Very light-bodied,White,Varietal/100%,Reserva da Família Alvarinho,High
+104706,1040,11575,12.0,Light-bodied,White,Varietal/100%,Tiroliro Alvarinho,High
+104797,1031,10726,19.5,Very full-bodied,Dessert/Port,Assemblage/Port Blend,Quinta Da Gricha Vintage Port,High
+104821,1031,10813,20.0,Very full-bodied,Dessert/Port,Assemblage/Blend,10 Anos Tawny Porto,High
+104878,1031,11366,20.0,Very full-bodied,Dessert/Port,Assemblage/Blend,10 Year Old Tawny Porto,High
+104976,1032,10813,20.0,Very full-bodied,Dessert/Port,Assemblage/Port Blend,Late Bottled Vintage Porto,Medium
+105004,1031,10684,20.5,Very full-bodied,Dessert/Port,Assemblage/Port Blend,20 Years Old Tawny Porto,High
+105032,1046,12633,13.5,Light-bodied,White,Varietal/100%,Diga? Branco,High
+105141,3213,10703,15.0,Full-bodied,Dessert,Varietal/100%,Don Fino Superior Fino Sherry,High
+105364,3212,10703,17.5,Full-bodied,Dessert,Varietal/100%,Character Medium Dry Amontillado Sherry,High
+105488,1032,10819,13.5,Very full-bodied,Red,Varietal/100%,Touriga Nacional,High
+105585,1034,11590,10.5,Full-bodied,Red,Assemblage/Blend,Terras de Basto Tinto,Medium
+105599,1032,10901,11.2,Full-bodied,Red,Assemblage/Portuguese Red Blend,Primata Touriga Nacional,Medium
+105656,1034,11462,12.5,Very light-bodied,White,Varietal/100%,Private Alvarinho,High
+105727,1057,13006,11.5,Medium-bodied,Rosé,Varietal/100%,Tinta Negra Rosé,Medium
+105748,1031,11424,20.0,Very full-bodied,Dessert/Port,Assemblage/Port Blend,Porto Colheita,Medium
+105763,1031,10671,19.5,Very full-bodied,Dessert/Port,Assemblage/Port Blend,Porto Colheita,High
+105770,1031,10710,20.0,Very full-bodied,Dessert/Port,Assemblage/Blend,Colheita Porto,High
+105787,1032,11036,14.0,Very full-bodied,Red,Varietal/100%,Douro Tourgia Franca,High
+105911,1032,10813,19.5,Very full-bodied,Dessert/Port,Assemblage/Blend,White Reserve Porto,Medium
+105969,1031,11006,20.0,Very full-bodied,Dessert/Port,Assemblage/Port Blend,Colheita Porto,High
+106004,1032,10800,13.0,Very full-bodied,Red,Varietal/100%,Touriga Franca,High
+106091,1034,11535,10.5,Full-bodied,Red,Assemblage/Blend,Danaide Vinho Verde,High
+106468,1034,11544,10.0,Light-bodied,Rosé,Assemblage/Blend,Vinho Verde Rosé,High
+106530,1081,14311,9.5,Light-bodied,White,Varietal/100%,Nik Weis Selection Urban Riesling,High
+106531,1102,14904,12.0,Light-bodied,White,Varietal/100%,Riesling Trocken,High
+106534,1104,15054,12.0,Light-bodied,White,Varietal/100%,Riesling Trocken,High
+106536,1104,15070,12.0,Light-bodied,White,Varietal/100%,Gelblack Riesling Trocken,High
+106537,1104,15066,12.5,Light-bodied,White,Varietal/100%,Eins Zwei Dry Riesling,High
+106540,1081,14000,11.0,Light-bodied,White,Varietal/100%,Riesling,High
+106541,1100,14409,12.0,Light-bodied,White,Varietal/100%,Riesling Trocken,High
+106542,1105,13771,11.5,Light-bodied,White,Varietal/100%,Rheinhessen Riesling Feinherb,High
+106544,1102,14917,12.5,Light-bodied,Rosé,Varietal/100%,Pinot Noir Rosé,Medium
+106552,1081,13759,8.0,Light-bodied,White,Varietal/100%,Riesling Kabinett Blue Slate,High
+106553,1105,15247,12.0,Light-bodied,White,Varietal/100%,Riesling Trocken,High
+106629,1084,14116,13.5,Full-bodied,Red,Varietal/100%,Spätburgunder,High
+106635,1080,13213,13.0,Full-bodied,Red,Varietal/100%,Malterdinger Spätburgunder,High
+106639,1100,14417,11.5,Medium-bodied,Rosé,Varietal/100%,Pinot Noir Rosé,Medium
+106668,1081,13633,13.5,Full-bodied,Red,Varietal/100%,Haus Klosterberg Pinot Noir,High
+106669,1102,14469,13.0,Full-bodied,Red,Varietal/100%,Blauer Spätburgunder Trocken,High
+106681,1104,15066,12.0,Medium-bodied,Rosé,Varietal/100%,Pinot Noir Rosè,High
+106688,1102,14868,13.0,Full-bodied,Red,Varietal/100%,Spätburgunder Tradition,High
+106748,1105,15444,13.0,Full-bodied,Red,Varietal/100%,J² Gau-Odernheimer Spätburgunder,High
+106752,1104,15158,12.5,Full-bodied,Red,Varietal/100%,Spätburgunder (Pinot Noir),High
+106803,1104,14997,12.0,Full-bodied,Red,Varietal/100%,Spätburgunder Trocken,High
+106831,1098,14313,14.0,Full-bodied,Red,Varietal/100%,Spätburgunder Trocken,High
+106867,1102,15657,12.5,Light-bodied,Red,Varietal/100%,Dornfelder Trocken,High
+106889,1102,14469,11.5,Medium-bodied,Rosé,Assemblage/Blend,Clarette Rosé Trocken,High
+107023,1081,13633,10.5,Light-bodied,White,Varietal/100%,Ürziger Würzgarten Riesling Kabinett,High
+107030,1081,13537,10.5,Light-bodied,Dessert,Varietal/100%,Riesling Medium Sweet,High
+107044,1105,15444,12.5,Light-bodied,White,Varietal/100%,J² Gau-Odernheimer Riesling,High
+107183,1086,14160,7.5,Light-bodied,Dessert,Varietal/100%,Brauneberger Juffer Riesling Auslese,High
+107214,1081,14311,11.5,Medium-bodied,White,Varietal/100%,Black Label Nik Weis Saar Riesling,High
+107320,1100,14401,12.0,Full-bodied,Rosé,Varietal/100%,Rosé de Diel Trocken,Medium
+107674,1104,15127,12.0,Light-bodied,White,Varietal/100%,Lorch Riesling,High
+107691,1102,14465,10.5,Light-bodied,Dessert,Varietal/100%,Forster Ungeheuer Riesling Eiswein,High
+107846,1080,13213,13.0,Medium-bodied,White,Varietal/100%,Malterdinger Bienenberg Weissburgunder,High
+108188,1100,14401,12.5,Light-bodied,White,Varietal/100%,Pittermännchen Riesling GG,High
+108242,1100,15496,9.5,Medium-bodied,White,Varietal/100%,Blue Burg Layer Schlosskapelle Kerner Spätlese,High
+108329,1081,13856,8.0,Light-bodied,White,Varietal/100%,Saarburger Riesling Kabinett,High
+108360,1105,15384,12.5,Light-bodied,White,Varietal/100%,Nieder-Hilbersheimer Riesling Eisenerz,High
+108681,1081,14060,9.0,Light-bodied,Dessert,Varietal/100%,Mulheimer Helenenkloster Riesling Eiswein,High
+108705,1080,13506,14.0,Full-bodied,Red,Varietal/100%,Oberrotweiler Spätburgunder Spätlese Trocken,Low
+108966,1105,15227,11.0,Light-bodied,White,Varietal/100%,Niersteiner Auflangen Riesling Spätlese,High
+108974,1111,15742,13.0,Medium-bodied,Red,Varietal/100%,Felix Lemberger Trocken,High
+108976,1081,13521,8.5,Light-bodied,White,Varietal/100%,Bernkasteler Badstube Riesling Spätlese,High
+109250,1105,15380,13.0,Light-bodied,White,Varietal/100%,Nackenheim Rothenberg,High
+109349,1104,15060,12.0,Light-bodied,White,Varietal/100%,Urgestein Riesling (Trocken),High
+109547,1084,14123,11.5,Full-bodied,Red,Varietal/100%,Graf Von Are Spätburgunder,High
+109705,1111,15727,13.5,Light-bodied,Red,Assemblage/Blend,Nashorn Trollinger-Lemberger Trocken,Low
+109826,1111,15768,13.0,Light-bodied,Red,Assemblage/Blend,Trollinger-Lemberger Trocken,Medium
+109847,1081,13896,11.5,Light-bodied,White,Varietal/100%,Kinheimer Rosenberg Riesling-Kabinett Trocken,High
+109954,1111,15727,13.5,Medium-bodied,Red,Varietal/100%,Merlot Reserve Trocken,Medium
+110034,1091,14207,12.5,Medium-bodied,White,Varietal/100%,Hörsteiner Abtsberg Silvaner Trocken,Medium
+110109,1104,14997,12.5,Light-bodied,Sparkling,Varietal/100%,Crescentia Assmannshäuser Höllenberg Blanc de Noirs Extra Brut,Medium
+110334,1080,13214,12.8,Full-bodied,Red,Varietal/100%,Bermatinger Leopoldsberg B Spätburgunder,High
+110680,1100,14401,8.0,Light-bodied,Dessert,Varietal/100%,Dorsheim Pittermannchen Riesling Spätlese,High
+111328,1081,13866,10.0,Light-bodied,Dessert,Varietal/100%,Lorenzhöfer Riesling Beerenauslese,High
+111395,1396,29244,13.0,Full-bodied,Red,Assemblage/Blend,Pauillac (Premier Grand Cru Classé),High
+111398,1421,30896,13.0,Full-bodied,Red,Varietal/100%,Rouge,High
+111415,1396,29220,13.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Pauillac (Premier Grand Cru Classé),High
+111417,1396,29231,14.5,Full-bodied,Red,Assemblage/Blend,Pauillac (Grand Cru Classé),High
+111420,1138,16604,12.3,Medium-bodied,Red,Varietal/100%,Beaujolais-Villages,High
+111421,1216,22431,14.5,Very full-bodied,Red,Varietal/100%,Châteauneuf-du-Pape,Medium
+111422,1396,29248,12.8,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Pauillac (Grand Cru Classé),High
+111429,1433,30985,12.8,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Saint-Estèphe (Grand Cru Classé),High
+111431,1437,31225,14.0,Full-bodied,Red,Assemblage/Blend,Saint-Julien (Grand Cru Classé),High
+111433,1437,31192,13.5,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Saint-Julien (Grand Cru Classé),High
+111434,1437,31213,13.0,Full-bodied,Red,Varietal/100%,Saint-Julien (Grand Cru Classé),High
+111445,1153,18600,12.5,Light-bodied,Red,Varietal/100%,Bourgogne Couvent des Jacobins,High
+111448,1188,21702,12.5,Medium-bodied,Sparkling,Varietal/100%,Brut Vintage Champagne (Extra Cuvée de Réserve),High
+111454,1474,30896,13.0,Medium-bodied,Rosé,Varietal/100%,Rosé,High
+111455,1276,24618,13.0,Full-bodied,White,Varietal/100%,Côtes-du-Rhône Blanc,High
+111457,1216,22392,14.5,Very full-bodied,Red,Varietal/100%,Châteauneuf-du-Pape,Medium
+111458,1433,30965,13.0,Full-bodied,Red,Varietal/100%,Saint-Estèphe (Grand Cru Classé),High
+111461,1188,20584,12.0,Medium-bodied,Sparkling,Assemblage/Blend,Brut (R de Ruinart) Champagne,High
+111466,1153,18600,12.5,Full-bodied,White,Varietal/100%,Bourgogne Chardonnay,High
+111468,1188,20584,12.5,Medium-bodied,Sparkling,Varietal/100%,Blanc de Blancs Brut Champagne,High
+111471,1125,16268,12.5,Full-bodied,White,Varietal/100%,Riesling Alsace,High
+111475,1446,31874,13.5,Full-bodied,Red,Varietal/100%,Saint-Émilion Grand Cru (Premier Grand Cru Classé),Medium
+111478,1455,32311,13.5,Full-bodied,Dessert,Assemblage/Blend,Sauternes (Premier Grand Cru Classé),High
+111479,1188,22143,12.0,Medium-bodied,Sparkling,Varietal/100%,Impérial Rosé Brut Champagne,High
+111484,1188,21599,12.5,Medium-bodied,Sparkling,Assemblage/Champagne Blend,Royal Brut Champagne,High
+111495,1396,29246,12.5,Full-bodied,Red,Varietal/100%,Pauillac (Grand Cru Classé),High
+111503,1421,30896,13.0,Full-bodied,White,Varietal/100%,Blanc,High
+111516,1311,25367,13.8,Full-bodied,Red,Varietal/100%,Haut-Médoc (Grand Cru Classé),High
+111521,1188,22143,12.5,Medium-bodied,Sparkling,Varietal/100%,Grand Vintage Brut Champagne,High
+111524,1151,18424,12.5,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Bordeaux Supérieur,High
+111538,1328,22910,15.0,Full-bodied,Red,Assemblage/Blend,Grand Terroir Tautavel Grenache-Syrah-Carignan,High
+111544,1188,20584,12.5,Medium-bodied,Sparkling,Varietal/100%,Dom Ruinart Blanc de Blancs Brut Champagne,High
+111558,1216,22563,14.0,Very full-bodied,Red,Varietal/100%,Cuvée Réservée Châteauneuf-du-Pape Rouge,Medium
+111587,1311,25375,12.8,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Haut-Médoc (Grand Cru Classé),High
+111590,1400,29751,13.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Pessac-Léognan,High
+111621,1408,30167,12.5,Full-bodied,White,Varietal/100%,Pouilly-Fumé,High
+111624,1175,20538,12.5,Full-bodied,White,Varietal/100%,Chablis,High
+111641,1328,26912,12.5,Full-bodied,Red,Varietal/100%,Pinot Noir,High
+111645,1311,25320,12.5,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Haut-Médoc,High
+111648,1448,31938,12.9,Full-bodied,White,Varietal/100%,Sancerre Les Baronnes Blanc,High
+111657,1389,24312,12.5,Full-bodied,Rosé,Assemblage/Blend,Esprit Méditerranée Rosé,High
+111667,1446,31568,13.5,Full-bodied,Red,Varietal/100%,Saint-Émilion Grand Cru (Premier Grand Cru Classé),Medium
+111679,1265,24972,10.5,Medium-bodied,White,Assemblage/Blend,Côtes De Gascogne Classic,Medium
+111687,1262,24789,13.0,Full-bodied,Red,Varietal/100%,Emilien,High
+111692,1136,18600,12.5,Medium-bodied,Red,Varietal/100%,Beaujolais,High
+111713,1233,22805,13.0,Full-bodied,White,Varietal/100%,Corton-Charlemagne Grand Cru,Medium
+111715,1153,18588,12.5,Light-bodied,Red,Varietal/100%,Bourgogne Pinot Noir (Vieilles Vignes),High
+111729,1433,31031,13.0,Full-bodied,Red,Varietal/100%,Saint-Estèphe,High
+111740,1401,20538,12.0,Full-bodied,White,Varietal/100%,Petit Chablis,High
+111755,1169,19987,13.5,Very full-bodied,Red,Varietal/100%,Cahors Malbec,High
+111763,1153,22801,13.0,Full-bodied,White,Varietal/100%,Bourgogne Chardonnay,High
+111765,1149,17848,12.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Bordeaux Rouge,High
+111773,1396,29282,13.0,Full-bodied,Red,Varietal/100%,Lacoste Borie Pauillac,High
+111792,1448,31938,13.0,Medium-bodied,Red,Varietal/100%,Sancerre Rouge Les Baronnes,High
+111803,1407,22801,13.0,Medium-bodied,White,Varietal/100%,Pouilly-Fuissé,Medium
+111829,1149,17657,13.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Bordeaux,High
+111834,1175,20538,12.8,Full-bodied,White,Varietal/100%,Chablis 'Champs Royaux',High
+111845,1263,24012,14.2,Full-bodied,Red,Assemblage/Blend,Côtes de Bourg,High
+111872,1153,19049,12.5,Light-bodied,Red,Varietal/100%,Bourgogne Pinot Noir (La Vignée),High
+111907,2066,33661,13.5,Very full-bodied,Red,Varietal/100%,Malbec,High
+111927,1188,21922,12.0,Medium-bodied,Sparkling,Assemblage/Champagne Blend,Rare Vintage Brut Champagne,High
+111932,1342,27980,14.0,Full-bodied,Red,Varietal/100%,Margaux (Grand Cru Classé),High
+111951,1149,17137,14.5,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Bordeaux,High
+111961,1446,31586,13.8,Full-bodied,Red,Varietal/100%,Saint-Émilion Grand Cru,Medium
+111967,1446,31810,13.0,Full-bodied,Red,Varietal/100%,Saint-Émilion Grand Cru (Grand Cru Classé),Medium
+111973,1153,22801,13.0,Light-bodied,Red,Varietal/100%,Bourgogne Cuvée Latour,High
+111987,1342,27963,14.0,Full-bodied,Red,Varietal/100%,Margaux du Château Margaux,High
+112001,1448,31938,13.2,Full-bodied,White,Varietal/100%,Grande Réserve Sancerre Blanc,High
+112010,1151,18543,13.8,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Bordeaux Supérieur,High
+112028,1193,22184,12.0,Medium-bodied,Sparkling,Varietal/100%,Brut Nature Silver Champagne Grand Cru 'Bouzy',High
+112039,1446,31560,14.3,Full-bodied,Red,Varietal/100%,Saint-Émilion Grand Cru,Medium
+112084,1188,21604,12.5,Medium-bodied,Sparkling,Assemblage/Blend,Oenothèque Brut Champagne,High
+112089,1306,25094,13.5,Full-bodied,Red,Varietal/100%,Graves,High
+112094,1342,28015,13.5,Full-bodied,Red,Varietal/100%,Margaux (Grand Cru Classé),High
+112125,1368,28392,12.5,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Moulis-en-Médoc,High
+112149,1149,17848,12.5,Medium-bodied,White,Varietal/100%,Bordeaux Sauvignon Blanc,High
+112171,1448,31989,12.5,Full-bodied,White,Varietal/100%,Sancerre Blanc,High
+112185,1474,33853,13.5,Full-bodied,Rosé,Varietal/100%,Rosé,High
+112201,1149,18424,12.0,Medium-bodied,White,Varietal/100%,Sauvignon de Seguin Bordeaux,High
+112229,1446,31836,13.5,Full-bodied,Red,Varietal/100%,Saint-Émilion Grand Cru (Grand Cru Classé),Medium
+112237,1446,31678,13.5,Full-bodied,Red,Assemblage/Blend,Saint-Émilion Grand Cru (Grand Cru Classé),Medium
+112243,1446,31887,13.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Saint-Émilion Grand Cru,Medium
+112247,1292,24844,15.0,Medium-bodied,Red,Assemblage/Bordeaux Red Blend,Fronsac,Medium
+112251,1153,18647,12.8,Full-bodied,White,Varietal/100%,Parfums de Vigne Bourgogne Chardonnay,High
+112255,1153,23279,13.0,Full-bodied,White,Varietal/100%,Bourgogne Chardonnay,High
+112341,1400,29871,13.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,L'Abeille de Fieuzal Pessac-Léognan,High
+112353,1446,31729,13.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Saint-Émilion Grand Cru,Medium
+112381,1342,27969,12.5,Full-bodied,Red,Varietal/100%,Margaux,High
+112454,1404,29914,13.0,Full-bodied,Red,Varietal/100%,Pomerol,Medium
+112483,1149,18235,13.0,Full-bodied,Red,Assemblage/Blend,Bordeaux,High
+112511,1404,29934,13.5,Full-bodied,Red,Varietal/100%,Pomerol,Medium
+112526,1446,31574,14.5,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Saint-Émilion Grand Cru,Medium
+112578,1298,24990,13.0,Medium-bodied,Red,Varietal/100%,Gevrey-Chambertin,High
+112582,1188,21280,12.5,Medium-bodied,Sparkling,Assemblage/Champagne Blend,Nocturne Champagne (Sec),High
+112592,1446,31537,12.8,Full-bodied,Red,Assemblage/Blend,Saint-Émilion Grand Cru,Medium
+112596,1446,31633,13.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Saint-Émilion Grand Cru,Medium
+112616,1216,25054,14.5,Very full-bodied,Red,Varietal/100%,Les Cédres Châteauneuf-du-Pape,Medium
+112641,1250,18647,12.5,Light-bodied,Sparkling,Assemblage/Blend,Crémant de Bourgogne Brut,High
+112664,1349,23420,12.9,Full-bodied,White,Varietal/100%,Meursault Blanc,Medium
+112689,1400,29764,12.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Pessac-Léognan,High
+112695,1446,31737,14.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Saint-Émilion Grand Cru (Grand Cru Classé),Medium
+112711,1448,31938,13.5,Full-bodied,White,Varietal/100%,Sancerre La Bourgeoise Blanc,High
+112716,1446,31572,12.5,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Les Menuts Saint-Émilion Grand Cru,Medium
+112727,1468,24507,14.0,Full-bodied,Red,Assemblage/Blend,Vacqueyras,High
+112732,1153,17017,12.5,Light-bodied,Red,Varietal/100%,Bourgogne Pinot Noir,High
+112756,1153,18693,12.5,Full-bodied,White,Varietal/100%,Chardonnay Bourgogne Les Ursulines,High
+112777,1175,18600,12.5,Full-bodied,White,Varietal/100%,Chablis Cellier de La Sablière,High
+112790,1216,22565,14.0,Very full-bodied,Red,Assemblage/Rhône Red Blend,Châteauneuf-du-Pape,Medium
+112809,1396,17717,12.5,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Réserve Spéciale Pauillac,High
+112830,1474,33752,12.0,Medium-bodied,Rosé,Assemblage/Blend,Rosé,Medium
+112834,1188,20584,12.5,Medium-bodied,Sparkling,Varietal/100%,Dom Ruinart Rosé Brut Champagne,High
+112861,1467,33395,13.3,Full-bodied,White,Varietal/100%,Menetou-Salon Morogues Blanc,High
+112862,1228,22706,14.0,Full-bodied,Red,Assemblage/Rhône Red Blend,Corbières,High
+112872,1250,19257,12.0,Light-bodied,Sparkling,Assemblage/Blend,Crémant de Bourgogne Brut,High
+112875,1298,24980,13.0,Medium-bodied,Red,Varietal/100%,Vieille Vigne Gevrey-Chambertin,Medium
+112879,1175,20328,12.5,Full-bodied,White,Varietal/100%,Chablis,High
+112923,1216,22379,14.5,Very full-bodied,Red,Assemblage/Rhône Red Blend,La Reine Des Bois Châteauneuf-du-Pape,Medium
+112948,1291,27041,14.5,Full-bodied,Red,Varietal/100%,Francs-Côtes de Bordeaux,High
+112950,1349,28145,13.0,Full-bodied,White,Varietal/100%,Meursault Clos de la Barre,Medium
+112963,1149,17832,12.0,Medium-bodied,White,Varietal/100%,Sauvignon Blanc Bordeaux,High
+112987,1298,24986,13.0,Medium-bodied,Red,Varietal/100%,Gevrey-Chambertin,High
+113011,1153,17017,13.0,Full-bodied,White,Varietal/100%,Bourgogne Chardonnay,High
+113050,1347,28120,12.5,Light-bodied,Red,Varietal/100%,Mercurey Premier Cru 'Clos Tonnerre',High
+113095,1366,28343,12.5,Medium-bodied,Red,Varietal/100%,Morgon,High
+113101,1421,25054,12.5,Full-bodied,White,Assemblage/Blend,Viognier Secret de Famille,High
+113116,1306,25088,13.5,Medium-bodied,White,Assemblage/Blend,Caroline Graves,High
+113142,1153,19082,12.0,Light-bodied,Red,Varietal/100%,Bourgogne Pinot Noir,High
+113154,1153,22801,13.0,Light-bodied,Red,Varietal/100%,Bourgogne Gamay,High
+113191,1149,18208,13.7,Medium-bodied,White,Assemblage/Blend,Caillou Blanc,High
+113193,1334,27222,13.5,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Listrac-Médoc,High
+113211,1136,16691,13.0,Medium-bodied,Red,Varietal/100%,Beaujolais Gamay,High
+113226,1448,33467,12.0,Full-bodied,White,Varietal/100%,Les Monts Damnés Sancerre,High
+113240,1184,23755,12.5,Medium-bodied,Red,Varietal/100%,Chambolle-Musigny,High
+113265,1446,31861,12.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Saint-Émilion Grand Cru,Medium
+113284,1342,28035,13.0,Full-bodied,Red,Varietal/100%,La Reserve d'Angludet,High
+113288,1188,20622,12.5,Medium-bodied,Sparkling,Assemblage/Champagne Blend,Brut Champagne,High
+113321,1188,21583,12.0,Medium-bodied,Sparkling,Varietal/100%,V.O. Version Originale Blanc de Blancs Extra Brut Champagne Grand Cru,High
+113332,1188,21599,12.5,Medium-bodied,Sparkling,Assemblage/Blend,Royal Brut Champagne Grand Cru,High
+113344,1188,21702,12.5,Medium-bodied,Sparkling,Assemblage/Champagne Blend,Pure Extra Brut Champagne,High
+113421,1175,20440,12.5,Full-bodied,White,Varietal/100%,Chablis,High
+113452,1448,31935,13.0,Full-bodied,White,Varietal/100%,Les Boucauds Sancerre Blanc,High
+113462,1154,17017,13.0,Full-bodied,White,Varietal/100%,Bourgogne Aligoté,High
+113489,1188,20785,12.0,Medium-bodied,Sparkling,Varietal/100%,Blanc de Blancs Brut Champagne Grand Cru 'Chouilly',High
+113600,1188,20570,12.0,Medium-bodied,Sparkling,Varietal/100%,Blanc de Blancs Brut Champagne,High
+113638,1266,30341,12.5,Full-bodied,Rosé,Assemblage/Blend,Grande Réserve Côtes de Provence Rosé,High
+113690,1248,16415,12.5,Light-bodied,Sparkling,Assemblage/Blend,Crémant d'Alsace Cuvée Julien Brut,High
+113695,1455,32291,14.0,Full-bodied,Dessert,Assemblage/Blend,Sauternes (Grand Cru Classé),High
+113730,1405,23305,13.0,Medium-bodied,Red,Varietal/100%,Pommard Premier Cru 'Grand Clos des Épenots',Medium
+113754,1967,33661,13.5,Full-bodied,Red,Varietal/100%,Tempranillo,Medium
+113811,1252,27648,12.0,Light-bodied,Sparkling,Assemblage/Blend,Crémant de Loire Brut,High
+113913,1196,22200,12.0,Medium-bodied,Sparkling,Varietal/100%,Blanc de Blancs Extra Brut Champagne Grand Cru 'Le Mesnil-sur-Oger',High
+113916,1252,27762,12.5,Light-bodied,Sparkling,Assemblage/Blend,Crémant de Loire Brut,High
+114025,1474,33903,12.5,Medium-bodied,Rosé,Assemblage/Blend,Rosé,Medium
+114265,1266,30248,13.5,Full-bodied,Rosé,Assemblage/Provence Rosé Blend,Côtes de Provence Rosé,High
+114325,1266,24227,13.0,Full-bodied,Rosé,Varietal/100%,Côtes de Provence Rosé,High
+114606,1188,21290,12.5,Medium-bodied,Sparkling,Varietal/100%,Blanc de Blancs Millésime Prestige Brut Champagne Grand Cru,High
+114717,1411,30338,13.0,Light-bodied,Rosé,Assemblage/Provence Rosé Blend,Coteaux d'Aix-en-Provence Rosé,Medium
+114932,1985,33661,13.5,Very full-bodied,Red,Varietal/100%,Organic Monastrell,High
+114973,1448,31938,13.5,Medium-bodied,Rosé,Varietal/100%,Sancerre Les Baronnes Rosé,Medium
+115171,1400,29759,13.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Pessac-Léognan,High
+115267,1474,33802,10.5,Light-bodied,Sparkling,Varietal/100%,Brut (Blanc de Blancs),Medium
+115365,1188,21280,12.5,Medium-bodied,Sparkling,Assemblage/Champagne Blend,Les Folies de la Marquetterie Champagne,High
+115628,1188,20761,12.5,Medium-bodied,Sparkling,Assemblage/Blend,Grande Reserve Brut Champagne Premier Cru,High
+115984,1193,22124,12.5,Medium-bodied,Sparkling,Assemblage/Blend,Comtesse Marie de France Brut Millésime Champagne Grand Cru 'Bouzy',High
+116149,1188,21760,11.0,Medium-bodied,Sparkling,Assemblage/Champagne Blend,Grande Réserve Brut Champagne,High
+116213,1474,33881,11.5,Medium-bodied,Sparkling,Assemblage/Blend,Grande Cuvée Brut Rosé,Medium
+116266,1188,21563,12.0,Medium-bodied,Sparkling,Assemblage/Champagne Blend,Blason de France Champagne,High
+116418,1368,27242,13.8,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Château Chemin Royal Moulis-en-Médoc,High
+116893,1474,33881,11.5,Medium-bodied,Sparkling,Varietal/100%,Grande Cuvée Blanc de Blancs Brut,Medium
+116995,1190,22169,12.0,Medium-bodied,Sparkling,Assemblage/Blend,Cuvée des Grands Vintages Brut Champagne Grand Cru 'Ambonnay',High
+117009,1449,22801,13.0,Light-bodied,Red,Varietal/100%,Santenay Rouge,High
+118457,1289,18588,13.0,Light-bodied,Red,Varietal/100%,Fleurie La Madone,High
+118927,1392,25086,13.0,Medium-bodied,Red,Varietal/100%,Nuits-St-Georges Les Plateaux,High
+119803,1474,33734,12.0,Medium-bodied,Rosé,Assemblage/Blend,Cinsault-Grenache Rosé,High
+120737,1302,32987,14.3,Full-bodied,Red,Assemblage/Rhône Red Blend,Les Dessous des Dentelles,Medium
+122630,2006,18214,15.0,Full-bodied,Red,Assemblage/Blend,Sine Nomine,High
+125387,2037,16283,14.0,Very full-bodied,Red,Varietal/100%,Libre Edición Especial,High
+125678,1184,19028,13.0,Full-bodied,Red,Varietal/100%,Les Fuées Chambolle-Musigny 1er Cru,High
+126285,1322,32413,12.0,Medium-bodied,Dessert,Varietal/100%,Lou Mansengou,High
+126510,1165,19874,13.0,Medium-bodied,Rosé,Assemblage/Provence Rosé Blend,Cabardès Rosé,High
+127658,1125,15877,48.0,Medium-bodied,Dessert,Varietal/100%,Marc d'Alsace Riesling,Medium
+128544,1178,20243,12.5,Medium-bodied,White,Varietal/100%,Chablis 1er Cru 'Montmains',High
+131656,1967,28203,13.5,Full-bodied,Red,Varietal/100%,Bobal Tierra de Castilla,High
+131787,2006,17091,15.0,Full-bodied,Red,Assemblage/Priorat Red Blend,Alegria de Hérencia del Padrí Priorat,High
+132977,1133,16512,14.0,Full-bodied,Red,Assemblage/Blend,Bandol Cuvée Spéciale La Louffe,Medium
+133447,1351,23149,13.5,Full-bodied,White,Varietal/100%,Meursault 1er Cru 'La Pièce Sous Le Bois',Medium
+135859,1510,41113,14.0,Full-bodied,Red,Varietal/100%,Barbaresco,High
+135860,1531,49416,14.5,Very full-bodied,Red,Varietal/100%,Brunello di Montalcino,High
+135861,1708,51695,12.5,Medium-bodied,White,Varietal/100%,Pinot Grigio Valdadige,High
+135867,1699,49339,13.0,Medium-bodied,Red,Assemblage/Blend,Le Difese,Medium
+135871,1519,41219,14.0,Very full-bodied,Red,Varietal/100%,Barolo Marcenasco,High
+135885,1519,41309,14.0,Very full-bodied,Red,Varietal/100%,Barolo (Tradizione),High
+135893,1678,46304,12.5,Full-bodied,Red,Varietal/100%,12 e Mezzo Primitivo del Salento,High
+135922,1699,48714,12.5,Medium-bodied,Red,Varietal/100%,Rosso,Medium
+135962,2070,40510,14.5,Full-bodied,Red,Assemblage/Blend,Tupungato Passo Doble Malbec-Corvina,High
+135982,1531,49126,14.0,Very full-bodied,Red,Varietal/100%,Brunello di Montalcino,High
+136054,1703,50269,12.5,Medium-bodied,Sparkling,Varietal/100%,Perlé,Medium
+136136,1627,44842,15.0,Medium-bodied,Red,Varietal/100%,Kurni Marche,High
+136180,1659,41958,11.0,Very light-bodied,Sparkling,Varietal/100%,Prosecco,High
+136233,1699,48671,12.5,Medium-bodied,Red,Assemblage/Blend,Toscana,Medium
+136246,1690,51695,12.5,Medium-bodied,White,Varietal/100%,Pinot Grigio Alto Adige,High
+136522,1511,41239,13.0,Medium-bodied,Red,Varietal/100%,Barbera d'Alba Superiore,High
+136646,1714,51124,14.0,Light-bodied,Red,Assemblage/Valpolicella Red Blend,Valpolicella Classico Superiore,High
+136668,1718,44488,13.2,Very full-bodied,Red,Varietal/100%,Rosso di Valtellina,High
+136825,1618,44164,14.0,Medium-bodied,White,Varietal/100%,Gaia & Rey Langhe,High
+136932,1542,46857,12.5,Medium-bodied,Red,Assemblage/Blend,Chianti Riserva,High
+136982,1659,41029,11.5,Very light-bodied,Sparkling,Varietal/100%,Prosecco,High
+137010,1531,41519,14.1,Very full-bodied,Red,Varietal/100%,Brunello di Montalcino,High
+137015,1715,50583,13.5,Full-bodied,Red,Assemblage/Valpolicella Red Blend,Valpolicella Ripasso Superiore,High
+137060,1678,46600,13.5,Full-bodied,Red,Varietal/100%,Susumaniello,High
+137062,1602,43989,12.0,Light-bodied,White,Varietal/100%,Gavi,High
+137103,1598,43568,13.0,Medium-bodied,White,Varietal/100%,Pinot Grigio,High
+137143,1531,48876,14.5,Very full-bodied,Red,Varietal/100%,Brunello di Montalcino,High
+137224,1531,49970,14.2,Very full-bodied,Red,Varietal/100%,Brunello di Montalcino,High
+137457,1519,45249,14.5,Full-bodied,Red,Varietal/100%,Serra Dei Turchi Barolo,High
+137763,1655,45249,13.0,Medium-bodied,Red,Varietal/100%,Barbera,High
+137893,1662,47012,14.5,Full-bodied,Red,Varietal/100%,Graticciaia,High
+137905,1545,41998,12.5,Medium-bodied,Red,Assemblage/Blend,Chianti Colli Senesi,High
+137907,1568,46415,11.0,Very light-bodied,Sparkling,Varietal/100%,Valdobbiadene Prosecco Superiore Extra Dry,High
+137981,1582,42862,8.0,Medium-bodied,Sparkling,Varietal/100%,Lambrusco dell'Emilia Rosso,Medium
+138040,1542,49756,12.0,Medium-bodied,Red,Varietal/100%,Chianti,High
+138069,1505,50902,16.5,Very full-bodied,Red,Assemblage/Valpolicella Red Blend,Amarone della Valpolicella,High
+138071,1699,49726,12.0,Medium-bodied,White,Varietal/100%,Toscana Casamatta Bianco,High
+138096,1662,41441,12.5,Full-bodied,Red,Varietal/100%,Domiziano Negroamaro del Salento,High
+138128,1618,45316,13.5,Medium-bodied,Red,Varietal/100%,Angelin Langhe Nebbiolo,High
+138299,1655,46088,12.0,Light-bodied,Rosé,Assemblage/Blend,Rosato,Medium
+138409,1655,41273,14.5,Very full-bodied,Red,Varietal/100%,Arborina Barolo,High
+138475,1574,42716,14.5,Medium-bodied,Red,Varietal/100%,Duemani Cabernet Franc,Medium
+138479,1639,50915,13.0,Medium-bodied,Red,Varietal/100%,Winemaker's Collection Montepulciano d'Abruzzo,High
+138538,1618,46084,14.0,Medium-bodied,White,Varietal/100%,Piodilei Chardonnay,High
+138622,1662,45429,14.5,Full-bodied,Red,Assemblage/Blend,Ricarico Prestige Cuvée,Medium
+138625,1511,45316,14.5,Medium-bodied,Red,Varietal/100%,Nicolon Barbera d'Alba,High
+138765,1618,45965,14.0,Full-bodied,Red,Varietal/100%,Langhe Nebbiolo,High
+138829,3005,49419,15.0,Medium-bodied,Dessert,Assemblage/Blend,Vin Santo del Chianti Classico,High
+139162,1676,43045,13.0,Medium-bodied,Red,Varietal/100%,Organico Sangiovese,High
+139210,1699,42434,13.0,Medium-bodied,White,Varietal/100%,Al Poggio Chardonnay di Toscana,High
+139340,1641,45257,5.0,Light-bodied,Sparkling,Varietal/100%,Moncalvina Moscato d'Asti 'Canelli',High
+139384,1519,45771,14.2,Very full-bodied,Red,Varietal/100%,Barolo Arborina,High
+139388,1736,51161,12.0,Medium-bodied,White,Varietal/>75%,Gabbiano Pinot Grigio,Medium
+139618,1545,49723,12.0,Medium-bodied,Red,Varietal/100%,Chianti Colli Senesi,High
+139693,1662,46686,14.0,Full-bodied,Red,Varietal/100%,Zinfandel,Medium
+139770,1736,52509,12.0,Medium-bodied,Red,Varietal/100%,Pinot Noir,High
+139913,1715,52355,13.5,Full-bodied,Red,Assemblage/Valpolicella Red Blend,Valpolicella Ripasso,High
+140010,1674,49970,14.0,Medium-bodied,Red,Varietal/100%,Rosso di Montalcino,Medium
+140114,1734,46629,13.0,Medium-bodied,Rosé,Assemblage/Blend,La Primavera in Rosa Rosé Italia,Medium
+140140,1519,46057,14.0,Very full-bodied,Red,Varietal/100%,Barolo,High
+140147,1651,49058,12.5,Medium-bodied,White,Assemblage/Blend,Orvieto Classico,High
+140262,1690,47681,13.0,Medium-bodied,White,Varietal/100%,Müller Thurgau Alto Adige,Medium
+140273,1699,42434,13.0,Medium-bodied,Red,Assemblage/Blend,Vigneto Bellavista Chianti Classico,High
+140410,1701,50058,12.5,Full-bodied,Red,Varietal/100%,Collection Merlot,High
+140422,1606,41756,13.0,Medium-bodied,White,Varietal/100%,Greco di Tufo,High
+140694,1628,49325,13.5,Medium-bodied,Red,Varietal/100%,Lodai Maremma Toscana,Medium
+140773,1641,45426,5.5,Light-bodied,Sparkling,Varietal/100%,Moscato d'Asti,High
+140817,1512,45304,12.5,Medium-bodied,Red,Varietal/100%,Barbera d'Asti,High
+140819,1519,41244,14.5,Very full-bodied,Red,Varietal/100%,Cannubi San Lorenzo-Ravera Barolo,High
+140831,1511,45965,14.0,Medium-bodied,Red,Varietal/100%,Barbera d’Alba Pilade,High
+140962,1505,40883,15.5,Very full-bodied,Red,Assemblage/Valpolicella Red Blend,Riserva Prêt-A-Porter,Medium
+141176,1584,43209,13.2,Medium-bodied,White,Varietal/100%,Etna Santo Spirito Bianco,High
+141193,1528,40964,6.0,Medium-bodied,Sparkling,Varietal/100%,Brachetto d'Acqui,High
+141236,1628,49325,13.5,Medium-bodied,Red,Assemblage/Tuscan Red Blend,Messiio Maremma Toscana,Medium
+141426,1690,50113,13.0,Full-bodied,Red,Varietal/100%,Lagrein,High
+141462,1699,42108,13.5,Medium-bodied,Red,Varietal/100%,Toscana Gratius,Medium
+141586,1512,46132,15.0,Medium-bodied,Red,Varietal/100%,Nobbio Barbera d'Asti,High
+141799,1519,41308,14.0,Very full-bodied,Red,Varietal/100%,Barolo Vigneto Cannubi,High
+141805,1703,50269,12.5,Medium-bodied,Sparkling,Varietal/100%,Perlé Nero,Medium
+141829,1618,46097,12.5,Medium-bodied,Rosé,Assemblage/Blend,Langhe Rosato,Medium
+141869,1641,45778,5.5,Light-bodied,Sparkling,Varietal/100%,101 Moscato d'Asti,High
+141879,1511,45334,14.0,Medium-bodied,Red,Varietal/100%,Barbera D'Alba,High
+141987,1699,42108,13.5,Medium-bodied,Red,Assemblage/Blend,Toscana Il Volano,Medium
+142170,1699,41958,13.0,Medium-bodied,Red,Assemblage/Blend,Torgaio Toscana,Medium
+142211,1658,46987,14.0,Full-bodied,Red,Varietal/100%,Primitivo Di Manduria,High
+142639,1579,41207,13.5,Full-bodied,Red,Varietal/100%,Dolcetto d'Alba,High
+142692,1519,45607,13.7,Very full-bodied,Red,Varietal/100%,Cerequio Barolo,High
+142747,1602,46033,12.5,Light-bodied,White,Varietal/100%,Gavi di Gavi,High
+142875,3005,42444,16.0,Medium-bodied,Dessert,Assemblage/Blend,Vin Santo del Chianti Classico S. Niccolò,High
+142957,1512,46249,13.0,Medium-bodied,Red,Varietal/100%,D'Annona Barbera d'Asti Superiore,High
+142975,1542,41950,12.0,Medium-bodied,Red,Varietal/100%,Chianti,High
+143050,1505,46654,15.0,Very full-bodied,Red,Assemblage/Valpolicella Red Blend,Gran Maestro Amarone della Valpolicella,High
+143080,1506,51970,15.8,Very full-bodied,Red,Assemblage/Valpolicella Red Blend,Amarone della Valpolicella Classico,High
+143130,3214,44164,45.0,Very full-bodied,Dessert,Varietal/100%,Costa Russi Grappa di Nebbiolo,High
+143158,1579,44147,13.5,Full-bodied,Red,Varietal/100%,Dolcetto D'Alba,High
+143169,1543,49058,12.5,Medium-bodied,Red,Varietal/100%,Chianti Classico,High
+143191,1501,40751,12.7,Medium-bodied,White,Varietal/100%,Vitali Trebbiano d'Abruzzo,High
+143222,1641,45249,5.5,Light-bodied,Dessert,Varietal/100%,Dulcis Moscato d'Asti,Medium
+143287,1651,41959,12.5,Medium-bodied,White,Varietal/100%,Orvieto,High
+143348,1678,46647,12.0,Full-bodied,Red,Varietal/100%,Malvasia Nera,High
+143618,1543,42399,13.0,Medium-bodied,Red,Varietal/100%,Chianti Classico Riserva,High
+143800,1510,45329,14.5,Full-bodied,Red,Varietal/100%,Narin Barbaresco,High
+143806,1508,41092,5.0,Light-bodied,White,Varietal/100%,Solatio Moscato d'Asti,Medium
+143949,2033,42342,13.0,Full-bodied,Red,Varietal/100%,Gran Reserva,High
+143965,1519,46193,14.0,Very full-bodied,Red,Varietal/100%,Barolo Bussia,High
+144009,1579,41133,12.5,Full-bodied,Red,Varietal/100%,Sarrocco Dolcetto d'Alba,High
+144081,1511,45828,15.0,Medium-bodied,Red,Varietal/100%,Barbera d'Alba,Medium
+144083,1598,43523,12.5,Medium-bodied,White,Varietal/100%,Traminer,High
+144337,1655,45593,43.0,Full-bodied,Dessert,Varietal/100%,Tre Soli Tre Grappa Invecchiata,High
+144468,1512,41002,14.0,Medium-bodied,Red,Varietal/100%,San Bastian Barbera d'Asti,High
+144632,3173,50478,12.5,Medium-bodied,Dessert,Varietal/100%,Recioto della Valpolicella Classico,High
+144668,1519,41299,14.2,Very full-bodied,Red,Varietal/100%,Bricco Francesco Rocche dell'Annunziata Barolo,High
+144734,1511,45289,14.5,Medium-bodied,Red,Varietal/100%,Naunda Barbera d'Alba Superiore,High
+144931,1618,45965,16.0,Full-bodied,Red,Assemblage/Blend,Langhe Rosso Ultimi Grappoli,High
+145359,1536,47497,13.0,Medium-bodied,Rosé,Varietal/100%,Tre Torri Carignano del Sulcis,High
+146235,1655,46248,11.5,Medium-bodied,White,Varietal/100%,Cortese Piemonte,High
+146904,1598,43518,12.0,Medium-bodied,White,Varietal/100%,Pinot Grigio,High
+146941,1598,43482,13.0,Medium-bodied,White,Varietal/100%,Friulano,High
+147123,3005,42419,15.5,Medium-bodied,Dessert,Assemblage/Blend,Belcaro Vin Santo del Chianti Classico,High
+147453,1518,51195,12.5,Full-bodied,Red,Assemblage/Valpolicella Red Blend,Bardolino Classico,Medium
+147976,1721,51167,12.0,Medium-bodied,White,Varietal/100%,Pinot Grigio,High
+148270,1659,52329,12.5,Very light-bodied,Sparkling,Varietal/100%,Blu Prosecco Extra Dry,High
+148530,1589,41676,13.0,Medium-bodied,White,Varietal/100%,Fiano di Avellino,High
+148642,1567,43516,14.0,Medium-bodied,White,Varietal/100%,Malvasia,High
+149121,1710,50447,12.5,Light-bodied,White,Varietal/100%,Müller Thurgau Valle d'Aosta,High
+149375,1618,46279,12.5,Medium-bodied,White,Varietal/100%,Langhe Chardonnay,High
+149407,1618,44116,13.0,Medium-bodied,White,Varietal/100%,Langhe Chardonnay,Medium
+149550,1519,44266,14.5,Full-bodied,Red,Varietal/100%,Barolo Riserva,High
+149765,1519,45715,14.0,Full-bodied,Red,Varietal/100%,Barolo,High
+150384,1519,45273,14.0,Full-bodied,Red,Varietal/100%,Cerequio Barolo,High
+150820,1678,47347,12.5,Medium-bodied,White,Varietal/100%,Fiano del Salento,High
+151255,1703,50272,12.6,Medium-bodied,Sparkling,Varietal/100%,Talento Trento Brut,Medium
+151328,1582,42830,8.0,Light-bodied,Sparkling,Varietal/100%,Fragolino,High
+151878,1655,46037,44.0,Very full-bodied,Dessert,Varietal/100%,Grappa Riserva Botti da Sherry,High
+152976,3721,52075,11.5,Very light-bodied,Sparkling,Varietal/100%,Rive di Refrontolo Valdobbiadene Prosecco Superiore Brut Nature,High
+153536,1713,44939,43.0,Full-bodied,Dessert,Assemblage/Blend,Grappa di Amarone della Valpolicella,High
+153611,1721,51547,11.5,Light-bodied,Sparkling,Assemblage/Blend,Manzoni Moscato Spumante,High
+153810,1598,43381,50.0,Medium-bodied,Dessert,Varietal/100%,Grappa Cru Monovitigno Picolit,High
+154979,1618,44162,4.0,Full-bodied,Dessert,Varietal/100%,Fior di Vigna Dolce Rosso,Low
+155174,1966,67224,11.5,Full-bodied,Rosé,Varietal/100%,The Merchant's Rosé,High
+155183,2304,67209,13.0,Medium-bodied,White,Varietal/100%,Kit's Coty Bacchus,Medium
+155249,1963,67178,13.0,Full-bodied,Rosé,Varietal/100%,Garnacha Rosé,High
+155266,2037,67178,11.5,Full-bodied,Rosé,Assemblage/Blend,Tempranillo-Garnacha Rosé,Medium
+155308,2014,37809,13.2,Full-bodied,Red,Varietal/100%,Rioja Gran Reserva 904,High
+155334,2006,36760,14.5,Full-bodied,Red,Varietal/100%,Camins del Priorat,High
+155339,2005,34043,14.0,Full-bodied,Red,Assemblage/Blend,Gran Coronas Reserva Cabernet Sauvignon,High
+155350,2014,37183,14.0,Full-bodied,Red,Assemblage/Blend,Crianza,High
+155353,1959,34648,14.0,Medium-bodied,Red,Varietal/100%,Pétalos,High
+155368,2010,36936,15.0,Very full-bodied,Red,Varietal/100%,Cosecha,High
+155375,2005,36672,12.0,Light-bodied,Sparkling,Assemblage/Blend,Cava Gran Reserva Brut Nature Reserva de la Familia,High
+155438,2006,36797,14.5,Full-bodied,Red,Assemblage/Blend,Priorat,High
+155443,1969,35634,11.5,Light-bodied,Sparkling,Assemblage/Blend,Cava Clasico Brut,High
+155565,1969,34224,11.5,Light-bodied,Sparkling,Varietal/100%,Cava Brut,High
+155618,2014,37496,13.5,Full-bodied,Rosé,Varietal/100%,Muga Rosado,Medium
+155623,2033,34856,12.5,Full-bodied,Red,Varietal/100%,Tempranillo,Medium
+155628,1994,36405,17.0,Full-bodied,Dessert,Varietal/100%,Don PX Gran Reserva,Low
+155647,2014,37886,13.5,Full-bodied,Rosé,Assemblage/Blend,Rioja Rosado,Low
+155674,2014,37391,12.5,Full-bodied,Red,Varietal/100%,Rioja Reserva,High
+155807,2014,37188,13.0,Medium-bodied,Rosé,Varietal/100%,Rioja Rosado,High
+156277,2014,37886,13.5,Full-bodied,Red,Varietal/100%,Rioja Tempranillo,High
+156732,2014,37391,12.8,Full-bodied,Red,Varietal/100%,Rioja Gran Reserva,High
+157189,2014,37479,13.5,Full-bodied,Red,Varietal/100%,Crianza,High
+157220,2017,38071,13.0,Medium-bodied,White,Varietal/100%,Carrasviñas Rueda Verdejo,High
+157307,1542,34176,12.5,Medium-bodied,Red,Varietal/100%,Chianti,High
+157620,2010,37025,14.5,Very full-bodied,Red,Varietal/100%,Christina Ribera del Duero,High
+157643,2014,37874,14.0,Medium-bodied,Rosé,Varietal/100%,Tempranillo Rosé,Medium
+157974,2014,37273,12.5,Full-bodied,Red,Varietal/100%,Rioja Old Vines Tempranillo,High
+158087,1967,34856,11.5,Full-bodied,Rosé,Varietal/100%,Rosado,Medium
+158353,2014,37481,14.0,Full-bodied,Red,Varietal/100%,Rioja Reserva,High
+158374,2014,37853,13.5,Full-bodied,Red,Assemblage/Blend,Reserva,High
+158901,2033,34856,11.0,Light-bodied,White,Assemblage/Blend,Blanco,Medium
+159125,2014,37241,14.0,Full-bodied,Red,Varietal/100%,Tempranillo Reserva,High
+159275,1984,36069,17.0,Full-bodied,Dessert,Varietal/100%,Pedro Ximénez Murillo Selección del Centenario,Medium
+159758,2014,37754,12.5,Light-bodied,Rosé,Varietal/100%,A Galet Rosado,Medium
+159763,2630,36116,13.0,Medium-bodied,White,Varietal/100%,W Traminer,Medium
+160065,1032,38588,13.5,Full-bodied,Red,Assemblage/Blend,Reserva Tinto,High
+160271,3707,36069,20.0,Full-bodied,Dessert/Port,Varietal/>75%,Rare Cream Sherry Superior (Solera Reserva),High
+160277,1994,36405,15.0,Full-bodied,Dessert,Varietal/100%,Fino Eléctrico 3 Fases,Medium
+160710,1999,36521,12.5,Light-bodied,Rosé,Varietal/100%,Cabernet Sauvignon Rosado,Medium
+161471,1984,36049,21.0,Full-bodied,Dessert/Port,Varietal/100%,Oloroso V.O.R.S,High
+162391,2018,35956,13.0,Medium-bodied,White,Varietal/100%,La Tinaja de Aranzazu,Medium
+162417,2567,52562,13.5,Medium-bodied,White,Varietal/100%,Unplugged Rkatsiteli Orange,High
+162455,2567,52590,16.0,Medium-bodied,Dessert,Varietal/100%,Muscat White South Coast (Мускат Белый Южнобережный),High
+162456,2568,52598,14.0,Medium-bodied,Red,Assemblage/Bordeaux Red Blend,Grande Reserve Cabernet-Merlot,Medium
+162457,2568,52598,13.0,Medium-bodied,Red,Varietal/100%,Reserve Saperavi,Low
+162467,2567,52576,14.0,Light-bodied,Red,Varietal/100%,Uppa Red Pinot Noir,Medium
+162497,2282,40375,14.5,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,High
+162502,2268,39051,14.0,Full-bodied,Red,Varietal/100%,Montes Alpha Cabernet Sauvignon,High
+162505,2285,39456,12.5,Full-bodied,Red,Varietal/100%,Reservado Carmenère,High
+162506,2267,39248,14.0,Full-bodied,Red,Varietal/100%,Carmenère,High
+162507,2268,40381,14.0,Full-bodied,Red,Assemblage/Blend,Coyam,High
+162514,2268,40381,13.7,Full-bodied,Red,Varietal/100%,Adobe Carmenère (Reserva),High
+162519,2268,39051,14.0,Full-bodied,Red,Varietal/100%,Reserva Cabernet Sauvignon (Classic),High
+162525,2268,39051,14.5,Full-bodied,Red,Varietal/100%,Carmenère,High
+162530,2268,39874,14.5,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,High
+162611,2276,40100,13.0,Full-bodied,Red,Varietal/100%,Clasico Carmenère,High
+162684,2268,39780,14.0,Full-bodied,Red,Varietal/100%,Carmenère,High
+162721,2268,39723,13.5,Medium-bodied,Red,Varietal/100%,Espiritu de Apalta,High
+162738,2283,39380,12.5,Full-bodied,Red,Varietal/100%,Merlot (U),High
+162743,2278,40307,13.8,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,High
+162748,2267,39236,12.9,Full-bodied,Red,Varietal/100%,Carmenère,High
+162756,2267,39549,13.0,Full-bodied,Red,Varietal/100%,Hemisferio Reserva Carmenère,High
+162764,2267,40307,13.0,Full-bodied,Red,Varietal/100%,Carmenère,High
+162824,2267,39673,13.0,Medium-bodied,White,Varietal/100%,Etnia Sauvignon Blanc,High
+162841,2267,39507,15.0,Full-bodied,Red,Varietal/100%,Orzada Carignan,Medium
+162894,2267,10215,13.0,Full-bodied,Red,Varietal/100%,Carmenérè,High
+162912,2268,39874,13.0,Medium-bodied,White,Varietal/100%,Sauvignon Blanc,High
+162948,2267,39585,13.5,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,High
+163025,2267,39596,13.4,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,High
+163039,2267,39527,13.5,Full-bodied,Red,Varietal/100%,Carmenère,High
+163101,2267,39549,13.0,Medium-bodied,White,Varietal/100%,Las Mulas Reserva Sauvignon Blanc,High
+163162,2268,39808,12.5,Full-bodied,Red,Varietal/100%,Reserva Cabernet Sauvignon,High
+163177,2267,39467,13.0,Full-bodied,Red,Varietal/100%,Wetland Reserva Carmenère,High
+163305,2267,39445,12.0,Full-bodied,Red,Varietal/100%,Semi Sweet Cabernet Sauvignon,High
+163306,2265,39008,13.5,Full-bodied,Red,Varietal/100%,Tradition Réserve Cabernet Sauvignon,High
+163315,2267,39236,13.0,Medium-bodied,White,Varietal/100%,Sauvignon Blanc,High
+163332,2267,39549,12.0,Medium-bodied,Red,Varietal/100%,Reserva de Pueblo,Low
+163343,2267,39549,12.0,Full-bodied,Sparkling,Varietal/100%,Santa Digna Estelado Sparkling Rosé,Medium
+163359,2267,39488,13.0,Full-bodied,Red,Varietal/100%,Carmenere,High
+163365,2267,39549,12.0,Medium-bodied,White,Varietal/100%,Dias de Verano Reserva Muscat,Medium
+163383,2267,39445,12.5,Full-bodied,Red,Varietal/100%,Carmenere,High
+163388,2266,39050,12.5,Medium-bodied,White,Varietal/100%,Nimbus Estate Sauvignon Blanc,High
+163465,2265,39008,13.5,Full-bodied,Red,Varietal/100%,Tradition Réserve Carmenère,High
+163490,2268,39771,14.0,Full-bodied,Red,Varietal/100%,La Joya Reserve Cabernet Sauvignon,High
+163493,2270,39997,14.5,Full-bodied,Red,Varietal/100%,Carmenère Gran Reserva,High
+163544,2267,39236,13.0,Full-bodied,Red,Varietal/100%,Merlot,High
+163557,2276,40218,14.2,Full-bodied,Red,Varietal/100%,Origen Gran Reserva Carmenère,High
+163633,2267,39585,12.5,Full-bodied,Red,Varietal/100%,Shiraz,High
+163659,2268,39874,13.5,Medium-bodied,Rosé,Assemblage/Blend,Rosé,Medium
+163663,2268,39783,13.5,Full-bodied,Red,Varietal/100%,Syrah,High
+163695,2267,39549,14.0,Full-bodied,White,Varietal/100%,Cordillera Reserva Especial Chardonnay,High
+163835,2276,40010,13.5,Full-bodied,White,Varietal/100%,Estate Reserva Chardonnay,High
+163839,2267,39047,13.2,Medium-bodied,Red,Varietal/100%,Gran Reserva Pinot Noir,High
+163842,2283,40381,13.5,Full-bodied,Red,Varietal/100%,Merlot,High
+163876,2265,39008,13.0,Light-bodied,Sparkling,Varietal/100%,El Espiritu de Cachapoal Brut,High
+163877,2278,40332,13.0,Full-bodied,Red,Varietal/100%,Carmenère,High
+163888,2267,39549,12.5,Medium-bodied,White,Varietal/100%,Hemisferio Reserva Sauvignon Blanc,High
+163965,2268,39808,12.5,Full-bodied,Red,Varietal/100%,Reserva Merlot,High
+164005,2268,39771,14.0,Full-bodied,Red,Varietal/100%,La Joya Reserve Carmenère,High
+164220,2273,39015,12.0,Medium-bodied,Dessert,Varietal/100%,Late Harvest Moscatel,High
+164250,2266,39673,12.5,Full-bodied,White,Varietal/100%,Guardian Reserva Chardonnay,High
+164257,2267,39621,13.0,Medium-bodied,White,Varietal/100%,Sauvignon Blanc,High
+164279,2272,39051,13.5,Medium-bodied,White,Varietal/100%,Montes Alpha Special Cuvée Sauvignon Blanc,High
+164440,2267,39248,12.0,Medium-bodied,Rosé,Varietal/100%,Cinsault Rosé,Medium
+164489,2269,39445,12.5,Medium-bodied,White,Varietal/100%,Gran Reserva Sauvignon Blanc,High
+164598,2267,39673,13.0,Medium-bodied,Rosé,Assemblage/Blend,Etnia Rosé,High
+164604,2283,39599,13.5,Medium-bodied,White,Varietal/100%,Cellar Selection Sauvignon Blanc,High
+164927,2268,39744,12.0,Light-bodied,Rosé,Varietal/100%,Rayuela Reserva Malbec Rosé,Medium
+164945,2266,40381,12.5,Medium-bodied,Dessert,Varietal/100%,Late Harvest Sauvignon Blanc,High
+164987,2267,39494,12.0,Full-bodied,Rosé,Varietal/100%,Merlot Rosé,Medium
+165143,2278,40284,14.3,Medium-bodied,Red,Varietal/100%,Cabernet Franc,Medium
+165555,2268,39754,13.0,Medium-bodied,Rosé,Varietal/100%,Cabernet Sauvignon Rosé,Medium
+165674,2267,39549,12.0,Medium-bodied,Sparkling,Varietal/100%,Estelado Brut Rosé,Medium
+166040,2268,39760,12.0,Medium-bodied,Rosé,Assemblage/Blend,Fina Reserva Syrah-Cabernet Sauvignon Rosé,High
+166134,2283,39599,12.0,Medium-bodied,Rosé,Varietal/100%,Cabernet Sauvignon Rosé,Medium
+167079,2576,70347,14.0,Medium-bodied,Red,Varietal/100%,Reserva Cabernet Franc,Medium
+167114,2570,70298,12.2,Full-bodied,Red,Varietal/100%,Tannat,High
+167124,2571,70326,12.5,Full-bodied,Red,Varietal/100%,Puerto Carmelo Tannat,High
+167154,2570,70288,14.5,Full-bodied,Red,Varietal/100%,Reserve Tannat,High
+167186,2574,70337,12.5,Full-bodied,Red,Varietal/100%,Tannat,High
+167190,2574,70338,12.5,Very full-bodied,Red,Varietal/100%,Reserve Cabernet Sauvignon,High
+167263,2581,10215,13.0,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,High
+167265,2570,70269,12.3,Full-bodied,Red,Varietal/100%,Purus Tannat Roble,High
+167418,2058,60469,13.5,Very full-bodied,Red,Varietal/100%,Malbec,High
+167419,2058,60888,13.5,Very full-bodied,Red,Varietal/100%,Malbec,High
+167425,2058,60994,13.9,Very full-bodied,Red,Varietal/100%,Malbec,High
+167429,2058,61307,14.5,Very full-bodied,Red,Varietal/100%,Malbec,High
+167431,2058,60581,13.7,Very full-bodied,Red,Varietal/100%,Trumpeter Malbec,High
+167433,2056,60479,14.0,Very full-bodied,Red,Varietal/100%,De Sangre Lujan de Cuyo Malbec,High
+167439,2058,60974,13.5,Very full-bodied,Red,Varietal/100%,High Altitude Vineyards Malbec,High
+167440,2058,60494,14.0,Very full-bodied,Red,Varietal/100%,Oak Cask Malbec,High
+167443,2058,61307,13.9,Medium-bodied,Red,Varietal/100%,Cabernet Franc,Medium
+167445,2058,60505,14.5,Very full-bodied,Red,Varietal/100%,Malbec,High
+167446,2056,60999,14.5,Very full-bodied,Red,Varietal/100%,Golden Reserve Malbec,High
+167449,2058,60581,13.5,Very full-bodied,Red,Varietal/100%,Malbec,High
+167450,2058,60459,12.5,Very full-bodied,Red,Varietal/100%,Benjamin Malbec,High
+167458,2058,60548,14.5,Full-bodied,Red,Assemblage/Blend,Cocodrilo Red Blend,High
+167460,2058,60974,14.1,Very full-bodied,Red,Varietal/100%,Reserva Malbec,High
+167462,2058,61307,14.0,Full-bodied,White,Varietal/100%,Chardonnay,High
+167463,2058,60974,14.0,Very full-bodied,Red,Varietal/100%,Altos del Plata Malbec,High
+167464,2058,60992,14.5,Full-bodied,Red,Varietal/100%,Los Cardos Malbec,High
+167470,2058,60909,13.7,Very full-bodied,Red,Varietal/100%,Malbec (Clásico),High
+167475,2047,60392,14.0,Very full-bodied,Red,Varietal/100%,Don David Reserve Malbec,High
+167487,2058,60569,13.9,Very full-bodied,Red,Varietal/100%,UNO Malbec,High
+167530,2058,60888,13.5,Full-bodied,White,Varietal/100%,Chardonnay,High
+167592,2066,61627,13.5,Full-bodied,Red,Varietal/100%,Alma Mora Cabernet Sauvignon,High
+167614,2058,60888,13.5,Full-bodied,Red,Assemblage/Blend,Red Blend,Medium
+167634,2058,60706,13.8,Full-bodied,Rosé,Varietal/100%,Rosé of Malbec,Medium
+167767,2056,60479,14.5,Full-bodied,Red,Assemblage/Blend,Finca Los Nobles Field Blend Malbec-Verdot,High
+167810,2058,60878,14.0,Very full-bodied,Red,Varietal/100%,Reserva Malbec,High
+167869,2058,60994,13.8,Medium-bodied,Rosé,Varietal/100%,Rosé de Malbec,Low
+168002,2058,61700,13.5,Very full-bodied,Red,Varietal/100%,Malbec,High
+168128,2058,61293,12.0,Full-bodied,Sparkling,Assemblage/Blend,Brut Rosé,Medium
+168170,2058,60888,13.5,Medium-bodied,Rosé,Varietal/100%,Malbec Rosé,Low
+168182,2056,61449,15.0,Very full-bodied,Red,Varietal/100%,Gran Malbec,Medium
+168186,2066,61627,13.3,Full-bodied,White,Varietal/100%,Las Moras Chardonnay,High
+168273,2056,60479,12.2,Medium-bodied,Rosé,Assemblage/Blend,A Rosé Is A Rosé Is A Rosé,Medium
+168279,2058,61293,12.2,Medium-bodied,Sparkling,Assemblage/Blend,Extra Brut,Medium
+168284,2067,61669,12.3,Medium-bodied,Sparkling,Assemblage/Blend,Cuvée Réserve Brut,Medium
+168457,2058,61293,12.5,Medium-bodied,Sparkling,Assemblage/Blend,Extra Brut Cuvée Spéciale Baron B,Medium
+168694,2060,61553,9.8,Medium-bodied,Sparkling,Varietal/100%,Deseado,Medium
+168827,2060,61557,12.5,Full-bodied,Sparkling,Assemblage/Blend,Extra Brut Pinot Noir-Chardonnay,Medium
+168898,2058,60925,9.5,Medium-bodied,Sparkling,Varietal/100%,Brut Rosé,Medium
+168970,2070,61695,12.5,Medium-bodied,White,Varietal/100%,Sauvignon Blanc,High
+169260,2070,61695,12.5,Medium-bodied,Rosé,Varietal/100%,Malbec Rosé,Medium
+169311,2071,60522,12.5,Full-bodied,Sparkling,Assemblage/Blend,Cuvée Nature,High
+169314,2058,60459,14.1,Medium-bodied,White,Assemblage/Blend,Don Nicanor Chardonnay-Viognier,Medium
+169379,2058,60878,13.0,Full-bodied,White,Varietal/100%,Misterio Chardonnay,High
+169417,2067,61663,11.9,Medium-bodied,White,Assemblage/Blend,Chenin-Chardonnay Roca,Medium
+169463,2058,60517,13.5,Full-bodied,White,Varietal/100%,Reserva Chardonnay,High
+170599,2066,61627,11.5,Medium-bodied,Dessert,Varietal/100%,Late Harvest Viognier,Low
+170982,2602,70653,14.9,Full-bodied,Red,Assemblage/Blend,The Chocolate Block,Medium
+170983,2619,71057,14.4,Full-bodied,Red,Varietal/100%,Rubicon,High
+170984,2619,70911,14.0,Full-bodied,Red,Assemblage/Blend,Kadette Cape Blend,High
+171001,2616,70862,12.5,Light-bodied,White,Varietal/100%,Life from Stone Sauvignon Blanc,High
+171003,2627,71200,15.0,Medium-bodied,Red,Assemblage/Blend,Shiraz-Merlot Special Reserve,Medium
+171062,2619,70457,14.6,Full-bodied,White,Varietal/100%,21 Gables Chenin Blanc,High
+171246,2600,70638,13.9,Light-bodied,White,Varietal/100%,Sauvignon Blanc Reserve Collection Elgin,High
+171256,2619,70966,14.5,Full-bodied,Red,Assemblage/Blend,Proprietor's Blend,Medium
+171266,2619,71130,14.5,Full-bodied,Red,Assemblage/Blend,Frans Malan Cape Blend,High
+171317,2619,70545,13.0,Medium-bodied,Rosé,Varietal/100%,Cabernet Franc Rosé,Medium
+171369,2627,71739,12.9,Medium-bodied,White,Assemblage/Blend,Danger Point Colombard-Chardonnay,Medium
+171399,2616,70422,12.5,Light-bodied,White,Varietal/100%,Sauvignon Blanc,High
+171438,2602,70677,12.5,Medium-bodied,Red,Varietal/100%,Unwooded Pinot Noir,High
+171488,2627,71200,14.0,Medium-bodied,Rosé,Varietal/100%,Pinotage Rosé Special Reserve,Medium
+171552,2616,70422,12.0,Medium-bodied,White,Varietal/100%,Neil's Pick Colombar,Medium
+171639,2589,70445,13.0,Light-bodied,White,Varietal/100%,First Sighting Sauvignon Blanc,High
+171675,2613,70824,12.5,Full-bodied,White,Varietal/100%,Chenin Blanc,High
+171934,2602,70677,12.0,Medium-bodied,Sparkling,Assemblage/Blend,Pierre Jourdan Brut,Medium
+172038,2619,71130,11.8,Medium-bodied,White,Varietal/100%,Gewürztraminer,Medium
+172065,2619,71345,10.0,Medium-bodied,Dessert,Assemblage/Blend,Noble Late Harvest,High
+172117,2627,71503,13.0,Full-bodied,Red,Assemblage/Blend,Cabernet Sauvignon-Shiraz,High
+172209,2620,71229,14.6,Full-bodied,Red,Varietal/100%,Bush Vine Pinotage,High
+172220,2619,71204,13.5,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Cabernet Sauvignon-Merlot,High
+172833,2616,70422,12.0,Full-bodied,Dessert,Varietal/100%,Special Late Harvest Gewürztraminer,High
+172861,3659,70428,13.0,Medium-bodied,Rosé,Assemblage/Blend,Blush Syrah-Viognier,High
+173112,2589,70532,11.0,Medium-bodied,Rosé,Assemblage/Blend,Rosé,Medium
+173232,2620,71229,12.5,Medium-bodied,Rosé,Varietal/100%,Winemaker's Collection Blanc de Noir,Medium
+173289,2627,71587,12.5,Full-bodied,Rosé,Varietal/100%,Pinotage Rosé,Medium
+173331,2627,70437,13.3,Medium-bodied,White,Varietal/100%,Unwooded Chardonnay,Medium
+173413,2619,71081,15.0,Full-bodied,Rosé,Varietal/100%,Pinotage Rosé,Medium
+173765,2586,70411,10.2,Medium-bodied,Dessert,Varietal/100%,Viognier Noble Late Harvest,Low
+174121,2588,70436,17.0,Full-bodied,Dessert,Varietal/100%,White Muscadel Jerepigo,High
+174177,2156,63066,14.0,Very full-bodied,Red,Assemblage/Blend,Koonunga Hill Shiraz-Cabernet,High
+174184,2156,63066,14.5,Very full-bodied,Red,Varietal/100%,Grange,High
+174248,2132,63870,13.5,Full-bodied,White,Varietal/100%,Art Series Chardonnay,High
+174274,2156,64418,13.5,Very full-bodied,Red,Assemblage/Blend,Cabernet Sauvignon-Shiraz,Medium
+174323,2158,63875,13.0,Very full-bodied,Red,Varietal/100%,Mill Cellars Shiraz,High
+174330,2158,64906,15.0,Very full-bodied,Red,Assemblage/Blend,Red Blend (Shiraz-Cabernet Sauvignon),High
+174333,2097,63125,14.0,Very full-bodied,Red,Varietal/100%,The Factor,High
+174372,2158,64809,12.0,Very full-bodied,Red,Varietal/100%,Jammy Red Roo,High
+174403,2105,63257,12.5,Light-bodied,White,Varietal/100%,Polish Hill Riesling,High
+174466,2156,64418,10.5,Medium-bodied,White,Varietal/100%,Sauvignon Blanc,High
+174509,2107,63332,14.0,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,High
+174544,2097,62927,14.5,Full-bodied,Red,Assemblage/Rhône Red Blend,Abednego Shiraz-Grenache-Mourvedre,High
+174545,2097,63074,13.7,Very full-bodied,Red,Varietal/100%,E & E Black Pepper Shiraz,High
+174568,2132,63746,12.5,Medium-bodied,White,Assemblage/Blend,Wallcliffe Sauvignon Blanc-Sémillon,High
+174586,2132,63746,13.5,Full-bodied,White,Assemblage/Blend,Sauvignon Blanc-Sémillon,High
+174651,2156,63051,13.5,Full-bodied,Red,Assemblage/Blend,Hand Picked Shiraz-Viognier,High
+174682,2132,63742,13.5,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Wilyabrup Valley Cabernet Sauvignon-Merlot,High
+174689,2174,65129,13.0,Medium-bodied,Red,Varietal/100%,Applejack Vineyard Pinot Noir,High
+174800,2122,63524,14.2,Very full-bodied,Red,Varietal/100%,Single Vineyard Shiraz,High
+174867,2107,63332,15.0,Very full-bodied,Red,Varietal/100%,Shiraz,High
+174901,2112,63429,13.0,Light-bodied,White,Varietal/100%,Rocky Gully Riesling,High
+174906,2158,64731,14.0,Very full-bodied,Red,Varietal/100%,Reserve Shiraz,High
+175454,2105,63253,14.5,Full-bodied,Red,Varietal/100%,The Visionary Cabernet Sauvignon,Medium
+175514,2133,64021,14.5,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,High
+175540,2132,63784,14.0,Full-bodied,White,Varietal/100%,Chardonnay,High
+175542,2134,64038,13.5,Medium-bodied,Red,Varietal/100%,Ferrous Pinot Noir,High
+175550,2159,65010,13.9,Full-bodied,Red,Varietal/100%,Estate Cabernet Sauvignon,High
+175682,2105,63273,12.5,Light-bodied,White,Varietal/100%,Riesling,High
+175684,2126,63645,13.0,Light-bodied,White,Varietal/100%,Verdelho,Medium
+175701,2174,65231,13.0,Full-bodied,Red,Assemblage/Blend,Dry Red No. 3,Medium
+175704,2145,64285,12.5,Medium-bodied,White,Varietal/100%,Sauvignon Blanc,High
+175754,2112,63429,14.5,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Rocky Gully Cabernets,High
+175814,2156,63875,13.0,Very full-bodied,Red,Assemblage/Blend,Bin 343 Cabernet Sauvignon-Shiraz,High
+175840,2713,63045,14.0,Full-bodied,Red,Varietal/100%,Australia Felix Sagrantino,Medium
+175908,2134,64038,13.5,Medium-bodied,Red,Varietal/100%,Haven Pinot Noir,Medium
+176059,2158,64782,13.5,Full-bodied,Rosé,Varietal/100%,Shiraz Rosé,Medium
+176060,2713,63045,13.5,Very light-bodied,White,Assemblage/Blend,Australia Felix Chardonnay-Viognier,Medium
+176112,2140,63495,12.5,Medium-bodied,White,Assemblage/Blend,Harvest Diary Reserve Sémillon-Chardonnay,Medium
+176135,2132,63852,13.5,Full-bodied,White,Varietal/100%,Burnside Vineyard Chardonnay,High
+176205,2158,64873,12.0,Medium-bodied,White,Varietal/100%,Pinot Grigio,High
+176251,2132,63774,11.0,Medium-bodied,White,Varietal/100%,Cane Cut,High
+176262,2094,62868,13.5,Full-bodied,White,Varietal/100%,Lenswood Vineyard Chardonnay,High
+176380,2134,64038,13.0,Full-bodied,White,Varietal/100%,Faultline Chardonnay,High
+176430,2174,64347,13.2,Full-bodied,White,Assemblage/Blend,Marsanne-Roussanne,Medium
+176591,2132,63839,13.5,Full-bodied,White,Varietal/100%,Chardonnay,High
+177418,2156,63875,11.0,Light-bodied,Rosé,Varietal/100%,The Riddle Shiraz Rosé,Low
+178374,2133,63968,12.0,Full-bodied,Rosé,Varietal/100%,Shiraz Rosé,Medium
+178378,2104,63225,10.5,Light-bodied,Dessert,Varietal/100%,Blackwood Park Botrytis Riesling,High
+179012,1848,56763,14.8,Very full-bodied,Red,Varietal/100%,Cabernet Sauvignon,Medium
+179016,1848,56932,14.5,Full-bodied,Red,Varietal/100%,ARTEMIS Cabernet Sauvignon,Medium
+179021,1763,53846,13.5,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,High
+179024,1763,53846,14.5,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon Aged in Bourbon Barrels,High
+179027,1898,58234,14.0,Medium-bodied,Red,Varietal/100%,Sonoma Coast Pinot Noir,High
+179034,1823,53069,14.5,Very full-bodied,Red,Varietal/100%,Old Vine Zinfandel,High
+179039,1778,54987,12.5,Light-bodied,White,Varietal/100%,Riesling,High
+179040,1814,53362,14.5,Full-bodied,Red,Varietal/100%,Knights Valley Cabernet Sauvignon,High
+179043,1848,56763,14.5,Very full-bodied,Red,Varietal/100%,Special Selection Cabernet Sauvignon,Medium
+179044,1763,53078,13.5,Full-bodied,White,Varietal/100%,Vintner's Reserve Chardonnay,High
+179047,1868,54694,15.0,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,High
+179050,1763,54292,13.5,Full-bodied,Red,Assemblage/Blend,Red,High
+179053,1778,54987,13.5,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,High
+179054,1751,59190,13.8,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,High
+179058,1848,56253,14.5,Very full-bodied,Red,Varietal/100%,Cabernet Sauvignon,Medium
+179059,1848,56881,14.2,Very full-bodied,Red,Varietal/100%,Cabernet Sauvignon,Medium
+179060,1763,54292,13.7,Full-bodied,Red,Assemblage/Blend,Midnight Dark Red Blend,High
+179061,1848,56897,14.5,Full-bodied,Red,Varietal/100%,Insignia,Medium
+179063,1763,53854,13.5,Full-bodied,Red,Varietal/100%,Essential Red,High
+179069,1848,55897,14.5,Full-bodied,Red,Varietal/100%,Napa Valley Merlot,High
+179080,1848,52667,14.5,Very full-bodied,Red,Varietal/100%,Napa Valley Cabernet Sauvignon,Medium
+179084,1885,58468,13.5,Medium-bodied,Red,Varietal/>75%,Pinot Noir Santa Barbara County,High
+179131,1934,57083,14.5,Full-bodied,Red,Varietal/100%,Dominus (Christian Moueix),Medium
+179266,1763,33752,13.9,Medium-bodied,Red,Varietal/100%,Pinot Noir,High
+179386,1925,60094,13.5,Medium-bodied,Red,Varietal/100%,Pinot Noir,High
+179397,1763,54220,10.0,Medium-bodied,Rosé,Varietal/100%,White Zinfandel,Medium
+179508,1763,53073,9.5,Medium-bodied,Rosé,Varietal/100%,White Zinfandel,Medium
+179545,1880,57082,13.5,Very full-bodied,Red,Varietal/100%,Rutherford Cabernet Sauvignon,Medium
+179634,1859,57708,14.7,Very full-bodied,Red,Varietal/100%,Cabernet Sauvignon,Medium
+179667,1855,56963,13.2,Medium-bodied,White,Varietal/100%,Sauvignon Blanc,High
+179690,1754,52761,12.4,Medium-bodied,Sparkling,Assemblage/Blend,Brut,High
+179705,1793,55402,14.0,Medium-bodied,Red,Varietal/100%,Pinot Noir,High
+179805,1910,57304,15.3,Very full-bodied,Red,Varietal/100%,Estate Cabernet Sauvignon,Medium
+179855,1848,54370,13.5,Very full-bodied,Red,Varietal/100%,Cabernet Sauvignon,Medium
+179958,1925,57871,13.5,Medium-bodied,Red,Varietal/100%,Estate Pinot Noir,Medium
+180028,1659,53935,11.0,Very light-bodied,Sparkling,Varietal/100%,Prosecco,High
+180037,1763,53683,14.6,Full-bodied,Red,Assemblage/Blend,Red Blend,High
+180083,1848,59493,14.5,Very full-bodied,Red,Varietal/100%,Cabernet Sauvignon,Medium
+180089,1826,55882,13.9,Medium-bodied,Red,Varietal/100%,Estate Grown Pinot Noir,High
+180152,1842,58341,13.9,Medium-bodied,Rosé,Varietal/100%,Rosé,Medium
+180233,1763,53205,9.5,Medium-bodied,Sparkling,Assemblage/Blend,California Champagne Brut,High
+180260,1848,60279,15.2,Very full-bodied,Red,Varietal/100%,Cabernet Sauvignon,Medium
+180268,1823,55730,13.6,Very full-bodied,Red,Varietal/100%,Old Vine Zinfandel,Medium
+180275,1763,52867,13.5,Full-bodied,White,Varietal/100%,Heritage Reserve Chardonnay,High
+180300,1848,56878,15.5,Very full-bodied,Red,Varietal/>75%,Old Vine Zinfandel,Medium
+180330,1848,57081,15.1,Full-bodied,Red,Assemblage/Blend,IX Estate Red,Medium
+180360,1763,54287,13.5,Full-bodied,White,Varietal/100%,Chardonnay,High
+180405,1924,55204,13.0,Light-bodied,White,Assemblage/Blend,Hot to Trot White Blend,High
+180681,1754,52761,12.0,Medium-bodied,Sparkling,Assemblage/Blend,L'Ermitage Brut,High
+180707,1758,52817,13.2,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,High
+180712,1787,55314,14.2,Very full-bodied,Dessert,Varietal/100%,Dry Creek Valley Zinfandel,Medium
+180750,1925,60009,12.5,Full-bodied,Sparkling,Assemblage/Blend,Brut Vintage,High
+180799,1763,53101,13.5,Full-bodied,Red,Assemblage/Blend,Nighthawk Black Red Blend,High
+180923,1754,52761,12.0,Medium-bodied,Sparkling,Assemblage/Blend,Quartet Brut,High
+181062,1032,53499,20.0,Very full-bodied,Dessert/Port,Assemblage/Port Blend,Tawny Porto 10 Year Old,High
+181199,1788,55339,14.0,Medium-bodied,Red,Varietal/100%,Lauréne Pinot Noir,High
+181203,1879,54014,14.5,Medium-bodied,Red,Varietal/100%,Pinot Noir,High
+181280,1848,56918,14.8,Full-bodied,Red,Assemblage/Blend,Red Blend,Medium
+181447,1763,53449,13.5,Full-bodied,White,Varietal/100%,Chardonnay,High
+181492,1814,55669,15.0,Full-bodied,Red,Assemblage/Blend,L'Esprit Des Pavots,High
+181495,1763,53904,12.9,Medium-bodied,White,Varietal/100%,Pinot Grigio,High
+181762,1802,53729,14.7,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Estate Red Blend,High
+182081,1848,57089,14.5,Very full-bodied,Red,Varietal/100%,Cabernet Sauvignon,Medium
+182169,1848,56259,14.6,Very full-bodied,Red,Varietal/100%,Fortis Cabernet Sauvignon,Medium
+182277,1763,53707,13.9,Full-bodied,White,Varietal/100%,Reserve Chardonnay,High
+182294,1880,58324,14.1,Full-bodied,Red,Varietal/>75%,Rubicon,High
+182386,1768,52867,12.5,Full-bodied,White,Varietal/100%,Private Collection Chardonnay,High
+182711,1848,54372,14.3,Very full-bodied,Red,Varietal/100%,Solari,Medium
+182743,1848,55586,12.5,Full-bodied,Red,Assemblage/Blend,Darwin Red,High
+182850,1925,60098,13.1,Medium-bodied,White,Assemblage/Blend,Cuvée A Amrita,High
+183184,1848,56820,14.5,Very full-bodied,Red,Varietal/100%,Cabernet Sauvignon,Medium
+183229,1751,54287,14.5,Full-bodied,Red,Varietal/100%,Reserve Cabernet Sauvignon,High
+183289,1925,60005,13.5,Medium-bodied,Rosé,Varietal/100%,Whole Cluster Rosé of Pinot Noir,Medium
+183379,1848,57081,14.9,Very full-bodied,Red,Varietal/100%,Tychson Hill Vineyard Cabernet Sauvignon,Medium
+183463,1763,53101,11.5,Full-bodied,Rosé,Assemblage/Blend,Dry Rosé,Medium
+183479,1925,60156,13.6,Medium-bodied,Red,Varietal/100%,Estate Cuvée Pinot Noir,High
+183620,1925,60098,13.8,Medium-bodied,Red,Varietal/100%,Cuvée A Pinot Noir,High
+183771,1826,56621,13.0,Medium-bodied,Red,Varietal/100%,Pinot Noir,High
+183952,1848,56941,14.3,Medium-bodied,Red,Varietal/100%,Cabernet Franc,High
+184116,1848,57167,14.8,Very full-bodied,Red,Varietal/100%,AME Cabernet Sauvignon,Medium
+184122,1777,54959,13.4,Full-bodied,Red,Varietal/100%,Cabernet Sauvignon,Medium
+184423,1754,59508,13.2,Medium-bodied,Rosé,Varietal/100%,Anderson Valley Rosé of Pinot Noir,Medium
+184452,1848,59545,15.4,Very full-bodied,Red,Varietal/100%,Cabernet Sauvignon,Medium
+184497,1753,52752,10.0,Full-bodied,White,Varietal/100%,Moscato,High
+184532,1763,54212,12.8,Full-bodied,White,Varietal/100%,Chardonnay,High
+184540,1848,57214,12.0,Very full-bodied,Red,Varietal/100%,Cabernet Sauvignon,Medium
+184541,1848,56590,12.0,Full-bodied,Red,Varietal/100%,State Lane Vineyard Merlot,High
+184600,1868,58440,15.5,Very full-bodied,Red,Varietal/100%,Rapscallion Zinfandel,High
+184631,1879,59024,14.5,Full-bodied,White,Varietal/100%,Aquarius Ranch Vineyard Chardonnay,High
+184678,1899,58863,12.9,Medium-bodied,Sparkling,Varietal/100%,Blanc de Blancs,High
+184745,1848,57150,14.3,Very full-bodied,Red,Varietal/100%,Cabernet Sauvignon,Medium
+184814,1848,56915,14.5,Full-bodied,Red,Assemblage/Blend,Four Sons Fraternity,High
+184822,1925,60165,13.8,Medium-bodied,Red,Varietal/100%,Pinot Noir,High
+184870,1794,55411,12.0,Medium-bodied,White,Varietal/100%,Dry Riesling,High
+185009,1898,58741,12.5,Medium-bodied,Red,Varietal/100%,Emmaline Ann Vineyard Pinot Noir,High
+185198,1927,60225,11.0,Medium-bodied,White,Varietal/100%,Dry Riesling,High
+185244,1763,54314,12.5,Full-bodied,Red,Varietal/100%,Merlot,High
+185248,1793,55403,12.5,Full-bodied,White,Varietal/100%,Estate Chardonnay,High
+185481,1805,55009,15.5,Full-bodied,Red,Varietal/100%,Coyote Canyon Reserve Syrah,Medium
+185744,1927,60225,10.0,Medium-bodied,White,Varietal/100%,White Riesling,High
+185866,1925,60098,13.4,Medium-bodied,Rosé,Varietal/100%,Rosé of Pinot Noir,High
+185917,1763,53422,13.0,Full-bodied,White,Varietal/100%,Vintage Reserve Chardonnay,High
+186079,1921,59803,12.1,Medium-bodied,Rosé,Assemblage/Blend,Nana's Rosé,Medium
+186159,1901,59105,18.2,Very full-bodied,Dessert/Port,Varietal/100%,Port,Medium
+186843,1823,53785,14.1,Medium-bodied,Red,Varietal/100%,Pinot Noir,Medium
+187359,1846,56298,14.7,Very full-bodied,Red,Varietal/100%,Cabernet Sauvignon,Medium
+187681,1852,52807,12.0,Medium-bodied,White,Varietal/100%,Barrel Select Fumé Blanc,High
+187963,1914,59638,18.5,Full-bodied,Dessert,Varietal/100%,Papa Paulo Private Reserve Port,Medium
+188120,1782,59402,18.0,Very full-bodied,Dessert,Varietal/100%,Triple Cream Sherry,High
+188472,1899,58826,14.6,Medium-bodied,Red,Varietal/100%,Pedroni Vineyard Cabernet Franc,Medium
+189080,1912,59394,11.5,Medium-bodied,Sparkling,Varietal/100%,Diamante Spumante,High
+189939,1875,59895,9.5,Medium-bodied,Dessert,Varietal/100%,Fortunate Sun Late Harvest Chenin Blanc,High
+190485,1826,57593,12.9,Medium-bodied,Dessert,Varietal/100%,Late Harvest Sauvignon Blanc,High
+190621,1846,56229,14.8,Very full-bodied,Red,Varietal/>75%,Premiere Napa Valley Cabernet Sauvignon,High
+191270,1925,60181,12.1,Light-bodied,Rosé,Varietal/100%,Rosé of Pinot Noir,Medium
+192337,2204,65869,9.3,Light-bodied,White,Varietal/100%,Semi-Dry Riesling,High
+192341,2208,65704,13.5,Full-bodied,Red,Varietal/100%,Odyssey Meritage,High
+192356,2209,66150,12.3,Full-bodied,White,Varietal/100%,Chardonnay Unfiltered,High
+192359,2204,65824,11.5,Medium-bodied,White,Assemblage/Blend,Riesling-Gewürztraminer,Medium
+192385,2204,65800,13.0,Medium-bodied,Red,Varietal/100%,Growers Blend Pinot Noir,High
+192413,2204,65800,13.0,Full-bodied,Red,Assemblage/Bordeaux Red Blend,Meritage,High
+192489,3086,65800,12.5,Medium-bodied,Red,Varietal/100%,Quarry Road Vineyard Pinot Noir,High
+192497,3081,65856,13.0,Full-bodied,White,Varietal/100%,Small Lot Chardonnay,High
+192503,2204,65809,13.5,Full-bodied,Red,Varietal/100%,Reserve Syrah,High
+192515,2204,65795,11.0,Light-bodied,White,Varietal/100%,Private Reserve Riesling,High
+192560,2204,65895,11.0,Light-bodied,Dessert,Varietal/100%,Vidal Special Select Late Harvest,High
+192584,2204,65809,14.5,Medium-bodied,Red,Varietal/100%,Reserve Cabernet Franc,High
+192597,2208,66048,14.0,Full-bodied,Red,Varietal/100%,Select Lot Collection Merlot,High
+192645,2208,66001,9.5,Full-bodied,Dessert,Varietal/100%,Riesling Icewine,High
+192666,2204,65800,10.0,Full-bodied,White,Varietal/100%,Riesling Icewine,High
+192711,2204,65816,12.5,Light-bodied,Dessert,Varietal/100%,Indian Summer Select Late Harvest Riesling,High
+192749,2203,65807,13.0,Full-bodied,Dessert,Varietal/100%,Vidal Icewine,High
+192782,2204,66110,12.0,Medium-bodied,Rosé,Varietal/100%,Triomphe Cabernet Franc Rosé,Medium
+193031,2208,66033,14.1,Medium-bodied,Red,Varietal/100%,Pinot Noir,High
+193172,2466,68802,10.0,Full-bodied,Dessert,Varietal/100%,Chenin Blanc Cosecha Tardía,High
+193203,2466,68800,13.0,Full-bodied,White,Varietal/100%,Don Luis Viognier,Medium
+193214,2466,68802,14.0,Full-bodied,Red,Varietal/100%,Calixa Syrah,High
+193263,2466,68844,13.0,Full-bodied,Rosé,Assemblage/Blend,Jaak,Medium
+193347,2466,68800,13.0,Full-bodied,Rosé,Varietal/100%,Cabernet Sauvignon Rosé,High
+193349,2465,68771,12.5,Light-bodied,Red,Assemblage/Blend,Crianza Tinto,High
+193352,2465,68766,12.5,Medium-bodied,Rosé,Assemblage/Blend,Atempo Rosé,Medium
+193371,2463,68755,12.5,Full-bodied,Rosé,Varietal/100%,Sang Bleu Rosado,High
+193478,2434,68431,14.0,Full-bodied,Red,Varietal/100%,Rouge (Gaston Hochar),Medium
+193482,2485,69490,13.1,Light-bodied,White,Varietal/100%,Sauvignon Blanc,High
+193483,2485,68930,12.5,Light-bodied,White,Varietal/100%,Private Bin Sauvignon Blanc,High
+193484,2485,68922,13.0,Light-bodied,White,Varietal/100%,Sauvignon Blanc,High
+193485,2485,69573,12.5,Light-bodied,White,Varietal/100%,Sauvignon Blanc,High
+193486,2485,69201,13.0,Light-bodied,White,Varietal/100%,Sauvignon Blanc,High
+193487,2485,69393,13.0,Light-bodied,White,Varietal/100%,Sauvignon Blanc,High
+193488,2485,68922,12.5,Medium-bodied,Red,Varietal/100%,Pinot Noir,Medium
+193489,2485,69559,12.5,Light-bodied,White,Varietal/100%,Regional Collection Marlborough Sauvignon Blanc,High
+193494,2485,69276,13.5,Light-bodied,White,Varietal/100%,Sauvignon Blanc,High
+193499,2485,69227,12.5,Light-bodied,White,Varietal/100%,Sauvignon Blanc,High
+193530,2485,33752,12.0,Light-bodied,White,Varietal/100%,Sauvignon Blanc,High
+193552,2074,61894,12.5,Medium-bodied,Red,Assemblage/Blend,Burgenland Red,Medium
+193580,2077,62086,12.5,Medium-bodied,White,Varietal/100%,Domaene Gobelsburg Grüner Veltliner,High
+193598,2371,67748,13.2,Medium-bodied,White,Assemblage/Blend,Assyrtiko,High
+193699,2416,68277,13.2,Full-bodied,Red,Varietal/100%,Classic Cabernet Sauvignon,High
+193719,2366,67733,12.0,Light-bodied,White,Varietal/100%,Retsina of Attica,Medium
+193731,2355,67484,12.5,Medium-bodied,White,Assemblage/Blend,Paranga White,High
+193764,2536,60335,13.0,Full-bodied,Red,Varietal/100%,Reserve Cabernet Sauvignon,High
+193765,2536,60334,12.0,Medium-bodied,Red,Varietal/100%,Molodoe (Молодое),High
+193775,2374,67525,14.0,Medium-bodied,Red,Assemblage/Blend,Chateau Porto Carras,Medium
+193783,2536,60334,13.0,Full-bodied,Red,Varietal/100%,Reserve Cabernet,High
+193835,2371,67750,13.5,Medium-bodied,White,Varietal/100%,Santorini Assyrtiko,High
+193855,2485,69388,12.5,Full-bodied,Sparkling,Varietal/100%,Vicar's Choice Sauvignon Blanc Bubbles,High
+193856,2527,60291,14.0,Medium-bodied,Red,Varietal/100%,Красностоп Золотовский (Krasnostop Zolotovskiy),High
+193910,2485,68930,12.5,Full-bodied,Sparkling,Varietal/100%,Lightly Sparkling-Sauvignon Blanc,High
+193914,2485,69290,12.5,Medium-bodied,Sparkling,Varietal/100%,Sparkling Cuvée Brut,Medium
+193941,2525,60285,14.0,Medium-bodied,Red,Varietal/100%,Shiraz,High
+194093,2089,62600,12.0,Medium-bodied,White,Varietal/100%,Federspiel Grüner Veltliner,High
+194113,2434,68445,14.0,Full-bodied,Red,Assemblage/Blend,Rouge,Medium
+194117,2332,67565,13.0,Full-bodied,Red,Varietal/100%,Kotsifali,Medium
+194299,2400,68030,12.0,Full-bodied,Red,Varietal/100%,Egri Bikavér Bulls Blood,High
+194341,2434,68446,12.0,Medium-bodied,Red,Assemblage/Blend,Cuvée De Printemps,Low
+194479,2371,67766,13.0,Medium-bodied,White,Varietal/100%,Santorini,High
+194594,2413,68180,13.5,Medium-bodied,Dessert,Varietal/100%,Tokaji Aszú 3 Puttonyos,High
+194674,2413,68119,10.0,Medium-bodied,Dessert,Varietal/100%,Aszú 6 Puttonyos,High
+194769,2413,68165,10.0,Medium-bodied,Dessert,Varietal/100%,Tokaji Aszú 3 Puttonyos,High
+194776,2371,67772,13.2,Medium-bodied,White,Assemblage/Blend,Santorini,High
+194820,2332,67733,12.5,Medium-bodied,Red,Assemblage/Blend,Vin de Crete Red,Medium
+194848,2492,69677,13.8,Medium-bodied,Red,Assemblage/Blend,Kokoro,High
+194946,2478,69044,13.1,Medium-bodied,Red,Varietal/100%,Tiwha Pinot Noir,High
+195049,2483,69170,13.9,Medium-bodied,Red,Assemblage/Blend,Gravel Pit Merlot-Malbec,High
+195069,2480,69151,14.0,Full-bodied,Red,Varietal/100%,Elspeth Syrah,High
+195170,2478,69017,14.0,Medium-bodied,Red,Varietal/100%,Bendigo Vineyard Pinot Noir,High
+195262,2434,68430,14.0,Light-bodied,Rosé,Varietal/100%,Les Bretèches Rosé,Medium
+195263,2475,68930,14.5,Full-bodied,Red,Varietal/100%,Cellar Selection Syrah,High
+195300,2082,62086,12.5,Medium-bodied,Red,Varietal/100%,Zweigelt,High
+195407,2477,68966,13.2,Medium-bodied,Red,Varietal/100%,Earth Smoke Pinot Noir,High
+195459,2483,69168,13.5,Full-bodied,Red,Varietal/100%,Woodthorpe Vineyard Syrah,High
+195476,2536,60337,12.5,Medium-bodied,Sparkling,Varietal/>75%,Cuvée Alexander Rose de Pinot Extra Brut,High
+195548,2483,69078,13.2,Full-bodied,Red,Varietal/100%,Syrah,High
+195560,2457,68629,13.0,Full-bodied,Red,Varietal/100%,Syrah,High
+195607,2413,68161,14.0,Medium-bodied,White,Varietal/100%,Úrágya Tokaji Furmint,High
+195646,2490,69631,12.0,Medium-bodied,Sparkling,Assemblage/Blend,Special Reserve Brut Cuvée,Medium
+195679,2564,70214,13.0,Full-bodied,Red,Varietal/100%,Manastir,High
+195821,2077,62078,14.0,Medium-bodied,White,Varietal/100%,Maximum Grüner Veltliner,High
+195831,2328,67523,14.1,Full-bodied,Red,Assemblage/Blend,Kormilitsa Red,Medium
+195869,2082,62400,13.0,Full-bodied,Red,Varietal/100%,Zweigelt Classic,High
+195882,2457,68629,13.0,Medium-bodied,Red,Varietal/100%,Merlot,Medium
+195939,2483,69124,9.5,Medium-bodied,Dessert,Varietal/100%,Late Harvest Sémillon,High
+195958,2483,69091,14.0,Medium-bodied,Red,Assemblage/Bordeaux Red Blend,Merlot-Cabernet Franc,High
+196087,2074,61849,12.5,Light-bodied,White,Assemblage/Blend,Gemischter Satz,High
+196091,2413,68177,11.4,Medium-bodied,Dessert,Varietal/100%,Tokaji Muscat Lunel Aszu 6 Puttonyos,High
+196197,2090,62425,13.4,Medium-bodied,White,Varietal/100%,Riesling Wagramterrassen,High
+196249,2080,62201,13.5,Full-bodied,White,Varietal/100%,Chardonnay,High
+196255,2083,62450,11.5,Medium-bodied,White,Varietal/100%,Gelber Muskateller,Medium
+196273,2457,68634,12.5,Medium-bodied,Red,Varietal/100%,Merlot,Medium
+196313,2457,68629,12.5,Medium-bodied,White,Varietal/100%,Chardonnay,Medium
+196323,2539,70091,14.5,Medium-bodied,White,Varietal/100%,Sauvignon Blanc,High
+196531,2413,68180,10.0,Medium-bodied,Dessert,Varietal/100%,Tokaji Aszú 6 Puttonyos,High
+196602,2295,66953,13.0,Medium-bodied,Red,Varietal/100%,Zweigeltrebe,Medium
+196626,2330,67551,14.0,Medium-bodied,Red,Varietal/100%,Syrah,Medium
+196663,2077,62078,14.0,Medium-bodied,White,Varietal/100%,Maximum Reserve Grüner Veltliner,High
+196687,2387,67844,13.0,Medium-bodied,White,Varietal/100%,Pošip,High
+196710,2478,69028,13.5,Light-bodied,Rosé,Varietal/100%,The Soloist Pinot Rosé,Medium
+196718,2536,60334,12.5,Medium-bodied,Sparkling,Assemblage/Blend,Select Rosé Brut,High
+196838,2344,67626,13.0,Full-bodied,White,Assemblage/Blend,Kallisto,High
+196894,2352,67654,14.5,Medium-bodied,Red,Varietal/100%,Merlot,Medium
+196920,2449,68548,13.5,Full-bodied,Rosé,Varietal/100%,Cabernet Sauvignon Rosé,Medium
+196946,2415,68212,14.0,Light-bodied,Red,Varietal/100%,Villányi Pinot Noir,Medium
+196988,2295,66953,11.5,Medium-bodied,Rosé,Varietal/100%,Cabernet Sauvignon Rosé,Medium
+197511,2481,69058,13.2,Light-bodied,Rosé,Varietal/100%,Single Vineyard Pinot Rosé,Medium
+197580,2457,68634,12.5,Medium-bodied,Rosé,Varietal/100%,Grenache Rosé,Medium
+197673,2082,62442,13.2,Full-bodied,Red,Varietal/100%,St. Laurent Reserve,Medium
+197701,2083,62456,12.0,Light-bodied,White,Varietal/100%,Sauvignon Blanc,High
+197934,2082,62276,13.2,Medium-bodied,White,Varietal/100%,Riesling Reserve Stratzinger Sunogeln 1ÖTW,High
+198014,2517,69923,14.0,Full-bodied,White,Varietal/100%,Limited Edition Barrel Fermented Chardonnay,Medium
+198061,2251,66671,13.0,Medium-bodied,White,Varietal/100%,Petite Arvine,Medium
+198088,2483,69124,13.0,Full-bodied,Rosé,Varietal/100%,Cellar Selection Cabernet Franc Rosé,High
+198090,2508,69859,11.5,Light-bodied,Red,Varietal/100%,Pinot Noir,Medium
+198479,2238,66408,12.0,Light-bodied,White,Varietal/100%,Vieilles Vignes Chasselas,Medium
+198580,2485,69205,13.0,Medium-bodied,White,Varietal/100%,The Falcon Pinot Gris,High
+198885,2219,66420,12.0,Light-bodied,White,Varietal/100%,Chasselas,Medium
+199204,2486,69578,11.8,Light-bodied,Dessert,Varietal/100%,Late Harvest Riesling,High
+199306,2485,69205,9.5,Light-bodied,Dessert,Varietal/100%,Sweet Beak Late Harvest Riesling,High
+199360,2090,62400,13.5,Medium-bodied,White,Varietal/100%,Grüner Veltliner Alte Reben,High
+199408,2251,66662,13.5,Medium-bodied,White,Varietal/100%,Petite Arvine,High
+199481,2079,62148,14.0,Medium-bodied,Red,Varietal/100%,St. Laurent Reserve,High
+199533,2086,62556,12.2,Full-bodied,White,Varietal/100%,Mariengarten Chardonnay,High
+199885,2089,62656,12.2,Medium-bodied,White,Varietal/100%,Grüner Veltliner Federspiel Ried Kreuzberg,High
+200139,2490,69643,13.0,Full-bodied,Rosé,Varietal/100%,Drama Queen Rosé,Medium

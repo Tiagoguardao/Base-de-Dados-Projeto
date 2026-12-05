@@ -1,0 +1,4200 @@
+WineID,Harmonization
+100001,Pork
+100001,Rich Fish
+100001,Shellfish
+100002,Barbecue
+100002,Beef
+100002,Cheese
+100002,Codfish
+100002,Pasta
+100002,Pizza
+100003,Beef
+100003,Lamb
+100003,Poultry
+100005,Beef
+100005,Game Meat
+100005,Lamb
+100005,Poultry
+100007,Pork
+100007,Rich Fish
+100007,Shellfish
+100008,Beef
+100008,Lamb
+100008,Poultry
+100010,Beef
+100010,Lamb
+100010,Poultry
+100010,Veal
+100012,Appetizer
+100012,Shellfish
+100012,Snack
+100012,Vegetarian
+100013,Beef
+100013,Hard Cheese
+100013,Maturated Cheese
+100014,Beef
+100014,Hard Cheese
+100014,Maturated Cheese
+100016,Beef
+100016,Game Meat
+100016,Lamb
+100016,Poultry
+100016,Spicy Food
+100017,Appetizer
+100017,Snack
+100017,Sweet Dessert
+100018,Beef
+100018,Lamb
+100018,Poultry
+100019,Beef
+100019,Hard Cheese
+100019,Lamb
+100019,Maturated Cheese
+100019,Mushrooms
+100019,Veal
+100021,Beef
+100021,Lamb
+100021,Veal
+100022,Pork
+100022,Rich Fish
+100022,Shellfish
+100025,Pork
+100025,Rich Fish
+100025,Shellfish
+100046,Beef
+100046,Game Meat
+100046,Lamb
+100046,Poultry
+100049,Beef
+100049,Game Meat
+100049,Lamb
+100049,Poultry
+100052,Beef
+100052,Lamb
+100052,Pasta
+100052,Soft Cheese
+100055,Beef
+100055,Lamb
+100055,Poultry
+100056,Pork
+100056,Rich Fish
+100056,Shellfish
+100060,Beef
+100061,Pork
+100061,Rich Fish
+100061,Shellfish
+100062,Beef
+100062,Grilled
+100062,Lamb
+100062,Pasta
+100062,Pizza
+100062,Veal
+100063,Beef
+100063,Hard Cheese
+100063,Maturated Cheese
+100064,Pork
+100064,Rich Fish
+100064,Shellfish
+100067,Pork
+100067,Rich Fish
+100067,Shellfish
+100073,Pork
+100073,Rich Fish
+100073,Shellfish
+100080,Beef
+100080,Lamb
+100080,Pasta
+100080,Poultry
+100080,Veal
+100086,Pork
+100086,Poultry
+100086,Rich Fish
+100086,Vegetarian
+100088,Rich Fish
+100088,Shellfish
+100088,Snack
+100088,Soufflé
+100092,Pork
+100092,Rich Fish
+100092,Shellfish
+100097,Pork
+100097,Rich Fish
+100097,Shellfish
+100108,Appetizer
+100108,Snack
+100108,Sweet Dessert
+100114,Beef
+100114,Game Meat
+100114,Lamb
+100114,Poultry
+100120,Beef
+100120,Lamb
+100120,Poultry
+100125,Pork
+100125,Rich Fish
+100125,Shellfish
+100129,Game Meat
+100129,Pork
+100129,Poultry
+100129,Rich Fish
+100129,Veal
+100135,Pork
+100135,Rich Fish
+100135,Shellfish
+100191,Poultry
+100191,Rich Fish
+100191,Risotto
+100191,Seafood
+100191,Vegetarian
+100207,Beef
+100207,Game Meat
+100207,Hard Cheese
+100207,Lamb
+100207,Maturated Cheese
+100207,Poultry
+100207,Spicy Food
+100305,Pork
+100305,Rich Fish
+100305,Shellfish
+100523,Pork
+100523,Rich Fish
+100523,Shellfish
+100556,Cheese
+100556,Fish
+100556,Fruit
+100556,Poultry
+100556,Salad
+100565,Pasta
+100565,Poultry
+100565,Rich Fish
+100565,Seafood
+100565,Vegetarian
+100841,Beef
+100841,Lamb
+100841,Poultry
+100841,Spicy Food
+101008,Cheese
+101008,Chicken
+101008,Pasta
+101052,Appetizer
+101052,Lean Fish
+101052,Shellfish
+101052,Snack
+101154,Beef
+101154,Ham
+101154,Lamb
+101154,Poultry
+101154,Salad
+101213,Beef
+101213,Ham
+101213,Lamb
+101213,Poultry
+101213,Salad
+101424,Beef
+101424,Game Meat
+101539,Sweet Dessert
+101563,Beef
+101563,Lamb
+101563,Poultry
+101563,Veal
+101566,Beef
+101566,Lamb
+101566,Poultry
+101566,Veal
+101567,Beef
+101567,Pasta
+101567,Poultry
+101567,Veal
+101570,Beef
+101570,Game Meat
+101570,Lamb
+101570,Pasta
+101576,Beef
+101576,Game Meat
+101576,Lamb
+101576,Poultry
+101584,Beef
+101584,Game Meat
+101584,Lamb
+101584,Pasta
+101586,Beef
+101586,Pork
+101592,Beef
+101592,Game Meat
+101592,Lamb
+101592,Pasta
+101595,Beef
+101595,Lamb
+101595,Poultry
+101595,Veal
+101610,Beef
+101610,Soft Cheese
+101610,Sweet Dessert
+101617,Beef
+101617,Game Meat
+101617,Lamb
+101617,Pasta
+101632,Appetizer
+101632,Shellfish
+101632,Snack
+101632,Vegetarian
+101635,Appetizer
+101635,Shellfish
+101635,Snack
+101635,Vegetarian
+101644,Beef
+101644,Game Meat
+101644,Lamb
+101644,Pasta
+101651,Beef
+101651,Lamb
+101651,Poultry
+101651,Veal
+101660,Beef
+101660,Hard Cheese
+101660,Maturated Cheese
+101677,Beef
+101677,Game Meat
+101677,Lamb
+101677,Pasta
+101678,Beef
+101678,Game Meat
+101678,Lamb
+101678,Pasta
+101693,Beef
+101693,Game Meat
+101693,Lamb
+101693,Pasta
+101701,Beef
+101701,Lamb
+101701,Poultry
+101701,Veal
+101713,Beef
+101713,Lamb
+101713,Poultry
+101713,Veal
+101783,Beef
+101783,Game Meat
+101783,Lamb
+101783,Poultry
+101847,Appetizer
+101847,Blue Cheese
+101847,Sweet Dessert
+101874,Beef
+101874,Game Meat
+101874,Lamb
+101874,Pasta
+101970,Beef
+101970,Game Meat
+101970,Lamb
+101970,Poultry
+102051,Appetizer
+102051,Shellfish
+102051,Snack
+102051,Vegetarian
+102055,Cake
+102055,Fruit
+102055,Soft Cheese
+102055,Sweet Dessert
+102079,Appetizer
+102079,Fish
+102079,Shellfish
+102079,Snack
+102079,Vegetarian
+102126,Beef
+102126,Pasta
+102126,Poultry
+102126,Veal
+102280,Appetizer
+102280,Shellfish
+102280,Snack
+102280,Vegetarian
+102292,Beef
+102292,Hard Cheese
+102292,Lamb
+102292,Maturated Cheese
+102292,Spicy Food
+102304,Chocolate
+102304,Soft Cheese
+102304,Sweet Dessert
+102341,Cake
+102341,Fruit
+102341,Soft Cheese
+102341,Sweet Dessert
+102392,Beef
+102392,Hard Cheese
+102392,Maturated Cheese
+102448,Beef
+102448,Hard Cheese
+102448,Maturated Cheese
+102466,Beef
+102466,Lamb
+102466,Poultry
+102466,Veal
+102547,Pork
+102547,Poultry
+102547,Rich Fish
+102547,Vegetarian
+102645,Appetizer
+102645,Rich Fish
+102645,Shellfish
+102645,Soft Cheese
+102902,Beef
+102902,Game Meat
+102902,Lamb
+102902,Maturated Cheese
+102902,Veal
+102950,Beef
+102950,Game Meat
+102950,Lamb
+102950,Pasta
+103003,Grilled
+103003,Lean Fish
+103003,Pasta
+103003,Shellfish
+103070,Beef
+103070,Game Meat
+103070,Lamb
+103070,Poultry
+103423,Appetizer
+103423,Cured Meat
+103423,Hard Cheese
+103423,Maturated Cheese
+103423,Snack
+103433,Beef
+103433,Game Meat
+103433,Lamb
+103433,Poultry
+103435,Beef
+103435,Game Meat
+103435,Lamb
+103435,Pasta
+103471,Beef
+103471,Hard Cheese
+103471,Maturated Cheese
+103474,Beef
+103474,Pasta
+103474,Poultry
+103474,Veal
+103637,Beef
+103637,Game Meat
+103637,Lamb
+103637,Pasta
+103667,Beef
+103667,Hard Cheese
+103667,Maturated Cheese
+103667,Tomato Dishes
+103923,Appetizer
+103923,Shellfish
+103923,Snack
+103923,Vegetarian
+103989,Beef
+103989,Game Meat
+103989,Lamb
+103989,Pasta
+104000,Appetizer
+104000,Cured Meat
+104000,Lean Fish
+104000,Shellfish
+104000,Snack
+104005,Lean Fish
+104005,Pasta
+104005,Pork
+104005,Shellfish
+104026,Beef
+104026,Hard Cheese
+104026,Maturated Cheese
+104580,Beef
+104580,Hard Cheese
+104580,Maturated Cheese
+104585,Lean Fish
+104585,Pasta
+104585,Pork
+104585,Shellfish
+104616,Appetizer
+104616,Shellfish
+104616,Snack
+104616,Vegetarian
+104706,Appetizer
+104706,Cured Meat
+104706,Lean Fish
+104706,Shellfish
+104706,Snack
+104797,Beef
+104797,Hard Cheese
+104797,Maturated Cheese
+104821,Beef
+104821,Hard Cheese
+104821,Maturated Cheese
+104878,Beef
+104878,Hard Cheese
+104878,Maturated Cheese
+104976,Beef
+104976,Blue Cheese
+104976,Sweet Dessert
+105004,Beef
+105004,Hard Cheese
+105004,Maturated Cheese
+105032,Appetizer
+105032,Cured Meat
+105032,Lean Fish
+105032,Shellfish
+105032,Snack
+105141,Appetizer
+105141,Cured Meat
+105141,Hard Cheese
+105141,Maturated Cheese
+105141,Snack
+105364,Appetizer
+105364,Cured Meat
+105364,Hard Cheese
+105364,Maturated Cheese
+105364,Snack
+105488,Beef
+105488,Game Meat
+105488,Lamb
+105488,Pasta
+105585,Beef
+105585,Game Meat
+105585,Lamb
+105585,Poultry
+105599,Light Stews
+105599,Poultry
+105599,Salad
+105599,Snack
+105656,Appetizer
+105656,Shellfish
+105656,Snack
+105656,Vegetarian
+105727,Beef
+105727,Hard Cheese
+105727,Maturated Cheese
+105748,Cake
+105748,Fruit
+105748,Soft Cheese
+105748,Sweet Dessert
+105763,Beef
+105763,Hard Cheese
+105763,Maturated Cheese
+105770,Beef
+105770,Hard Cheese
+105770,Maturated Cheese
+105787,Beef
+105787,Game Meat
+105787,Lamb
+105787,Pasta
+105911,Aperitif
+105911,Blue Cheese
+105911,Sweet Dessert
+105969,Beef
+105969,Hard Cheese
+105969,Maturated Cheese
+106004,Beef
+106004,Game Meat
+106004,Lamb
+106004,Pasta
+106091,Beef
+106091,Game Meat
+106091,Lamb
+106091,Poultry
+106468,Appetizer
+106468,Blue Cheese
+106468,Snack
+106468,Sweet Dessert
+106530,Cured Meat
+106530,Pork
+106530,Poultry
+106530,Shellfish
+106530,Spicy Food
+106531,Cured Meat
+106531,Pork
+106531,Poultry
+106531,Shellfish
+106531,Spicy Food
+106534,Cured Meat
+106534,Pork
+106534,Poultry
+106534,Shellfish
+106534,Spicy Food
+106536,Cured Meat
+106536,Pork
+106536,Poultry
+106536,Shellfish
+106536,Spicy Food
+106537,Cured Meat
+106537,Pork
+106537,Poultry
+106537,Shellfish
+106537,Spicy Food
+106540,Cured Meat
+106540,Pork
+106540,Poultry
+106540,Shellfish
+106540,Spicy Food
+106541,Cured Meat
+106541,Pork
+106541,Poultry
+106541,Shellfish
+106541,Spicy Food
+106542,Cured Meat
+106542,Pork
+106542,Poultry
+106542,Shellfish
+106542,Spicy Food
+106544,Game Meat
+106544,Pork
+106544,Poultry
+106544,Rich Fish
+106544,Veal
+106552,Cured Meat
+106552,Pork
+106552,Poultry
+106552,Shellfish
+106552,Spicy Food
+106553,Cured Meat
+106553,Pork
+106553,Poultry
+106553,Shellfish
+106553,Spicy Food
+106629,Beef
+106629,Game Meat
+106629,Poultry
+106629,Veal
+106635,Beef
+106635,Game Meat
+106635,Poultry
+106635,Veal
+106639,Game Meat
+106639,Pork
+106639,Poultry
+106639,Rich Fish
+106639,Veal
+106668,Beef
+106668,Game Meat
+106668,Poultry
+106668,Veal
+106669,Beef
+106669,Game Meat
+106669,Poultry
+106669,Veal
+106681,Game Meat
+106681,Pork
+106681,Poultry
+106681,Rich Fish
+106681,Veal
+106688,Beef
+106688,Game Meat
+106688,Poultry
+106688,Veal
+106748,Beef
+106748,Game Meat
+106748,Poultry
+106748,Veal
+106752,Beef
+106752,Game Meat
+106752,Poultry
+106752,Veal
+106803,Beef
+106803,Game Meat
+106803,Poultry
+106803,Veal
+106831,Beef
+106831,Game Meat
+106831,Poultry
+106831,Veal
+106867,Pasta
+106867,Pork
+106867,Poultry
+106867,Veal
+106889,Beef
+106889,Game Meat
+106889,Lamb
+106889,Pork
+106889,Poultry
+106889,Soft Cheese
+106889,Spicy Food
+107023,Cured Meat
+107023,Pork
+107023,Poultry
+107023,Shellfish
+107023,Spicy Food
+107030,Cured Meat
+107030,Pork
+107030,Poultry
+107030,Shellfish
+107030,Spicy Food
+107044,Cured Meat
+107044,Pork
+107044,Poultry
+107044,Shellfish
+107044,Spicy Food
+107183,Cured Meat
+107183,Pork
+107183,Poultry
+107183,Shellfish
+107183,Spicy Food
+107214,Cured Meat
+107214,Pork
+107214,Poultry
+107214,Shellfish
+107214,Spicy Food
+107320,Vegetarian
+107674,Cured Meat
+107674,Pork
+107674,Poultry
+107674,Shellfish
+107674,Spicy Food
+107691,Cured Meat
+107691,Pork
+107691,Poultry
+107691,Shellfish
+107691,Spicy Food
+107846,Cured Meat
+107846,Rich Fish
+107846,Shellfish
+107846,Soft Cheese
+108188,Cured Meat
+108188,Pork
+108188,Poultry
+108188,Shellfish
+108188,Spicy Food
+108242,Cured Meat
+108242,Hard Cheese
+108242,Lean Fish
+108242,Maturated Cheese
+108242,Pasta
+108242,Shellfish
+108329,Cured Meat
+108329,Pork
+108329,Poultry
+108329,Shellfish
+108329,Spicy Food
+108360,Cured Meat
+108360,Pork
+108360,Poultry
+108360,Shellfish
+108360,Spicy Food
+108681,Cured Meat
+108681,Pork
+108681,Poultry
+108681,Shellfish
+108681,Spicy Food
+108705,Vegetarian
+108966,Cured Meat
+108966,Pork
+108966,Poultry
+108966,Shellfish
+108966,Spicy Food
+108974,Barbecue
+108974,Beef
+108974,Lamb
+108974,Veal
+108976,Cured Meat
+108976,Pork
+108976,Poultry
+108976,Shellfish
+108976,Spicy Food
+109250,Cured Meat
+109250,Pork
+109250,Poultry
+109250,Shellfish
+109250,Spicy Food
+109349,Cured Meat
+109349,Pork
+109349,Poultry
+109349,Shellfish
+109349,Spicy Food
+109547,Beef
+109547,Game Meat
+109547,Poultry
+109547,Veal
+109705,Beef
+109705,Pasta
+109705,Poultry
+109705,Veal
+109826,Beef
+109826,Pasta
+109826,Pizza
+109826,Poultry
+109847,Cured Meat
+109847,Pork
+109847,Poultry
+109847,Shellfish
+109847,Spicy Food
+109954,Beef
+109954,Game Meat
+109954,Maturated Cheese
+109954,Pork
+110034,Lean Fish
+110034,Pork
+110034,Poultry
+110034,Veal
+110034,Vegetarian
+110109,Appetizer
+110109,Lean Fish
+110109,Poultry
+110109,Snack
+110334,Beef
+110334,Game Meat
+110334,Poultry
+110334,Veal
+110680,Cured Meat
+110680,Pork
+110680,Poultry
+110680,Shellfish
+110680,Spicy Food
+111328,Cured Meat
+111328,Pork
+111328,Poultry
+111328,Shellfish
+111328,Spicy Food
+111395,Beef
+111395,Game Meat
+111395,Lamb
+111395,Poultry
+111398,Beef
+111398,Game Meat
+111398,Lamb
+111415,Beef
+111415,Game Meat
+111415,Lamb
+111415,Poultry
+111417,Beef
+111417,Game Meat
+111417,Lamb
+111417,Poultry
+111420,Pasta
+111420,Pork
+111420,Poultry
+111420,Veal
+111421,Lamb
+111421,Pork
+111421,Poultry
+111422,Beef
+111422,Game Meat
+111422,Lamb
+111422,Poultry
+111429,Beef
+111429,Game Meat
+111429,Lamb
+111429,Poultry
+111431,Beef
+111431,Game Meat
+111431,Lamb
+111431,Poultry
+111433,Beef
+111433,Game Meat
+111433,Lamb
+111433,Poultry
+111434,Beef
+111434,Game Meat
+111434,Lamb
+111434,Poultry
+111445,Beef
+111445,Game Meat
+111445,Poultry
+111445,Veal
+111448,Pork
+111448,Rich Fish
+111448,Shellfish
+111448,Soft Cheese
+111454,Pork
+111454,Poultry
+111454,Rich Fish
+111454,Shellfish
+111455,Cured Meat
+111455,Hard Cheese
+111455,Maturated Cheese
+111455,Pork
+111455,Poultry
+111455,Rich Fish
+111457,Lamb
+111457,Pork
+111457,Poultry
+111458,Beef
+111458,Game Meat
+111458,Lamb
+111458,Poultry
+111461,Pork
+111461,Rich Fish
+111461,Shellfish
+111461,Soft Cheese
+111466,Cured Meat
+111466,Pasta
+111466,Rich Fish
+111466,Shellfish
+111466,Soft Cheese
+111468,Pork
+111468,Rich Fish
+111468,Shellfish
+111468,Soft Cheese
+111471,Cured Meat
+111471,Pork
+111471,Rich Fish
+111471,Spicy Food
+111471,Vegetarian
+111475,Beef
+111475,Game Meat
+111475,Lamb
+111475,Poultry
+111478,Blue Cheese
+111478,Fruit Dessert
+111479,Pork
+111479,Rich Fish
+111479,Shellfish
+111479,Soft Cheese
+111484,Pork
+111484,Rich Fish
+111484,Shellfish
+111484,Soft Cheese
+111495,Beef
+111495,Game Meat
+111495,Lamb
+111495,Poultry
+111503,Cured Meat
+111503,Hard Cheese
+111503,Maturated Cheese
+111503,Pork
+111503,Poultry
+111503,Rich Fish
+111516,Beef
+111516,Game Meat
+111516,Lamb
+111516,Poultry
+111521,Pork
+111521,Rich Fish
+111521,Shellfish
+111521,Soft Cheese
+111524,Beef
+111524,Game Meat
+111524,Poultry
+111524,Veal
+111538,Beef
+111538,Pasta
+111538,Veal
+111544,Pork
+111544,Rich Fish
+111544,Shellfish
+111544,Soft Cheese
+111558,Lamb
+111558,Pork
+111558,Poultry
+111587,Beef
+111587,Game Meat
+111587,Lamb
+111587,Poultry
+111590,Beef
+111590,Game Meat
+111590,Lamb
+111590,Poultry
+111621,Goat Cheese
+111621,Pork
+111621,Shellfish
+111621,Spicy Food
+111621,Vegetarian
+111624,Pork
+111624,Rich Fish
+111624,Shellfish
+111624,Soft Cheese
+111641,Beef
+111641,Pasta
+111641,Veal
+111645,Beef
+111645,Game Meat
+111645,Lamb
+111645,Poultry
+111648,Goat Cheese
+111648,Pork
+111648,Shellfish
+111648,Spicy Food
+111648,Vegetarian
+111657,Pork
+111657,Poultry
+111657,Shellfish
+111657,Vegetarian
+111667,Beef
+111667,Game Meat
+111667,Lamb
+111667,Poultry
+111679,Rich Fish
+111679,Shellfish
+111679,Vegetarian
+111687,Beef
+111687,Game Meat
+111687,Poultry
+111687,Veal
+111692,Pasta
+111692,Pork
+111692,Poultry
+111692,Veal
+111713,Cured Meat
+111713,Pasta
+111713,Rich Fish
+111713,Shellfish
+111713,Soft Cheese
+111715,Beef
+111715,Game Meat
+111715,Poultry
+111715,Veal
+111729,Beef
+111729,Game Meat
+111729,Lamb
+111729,Poultry
+111740,Pork
+111740,Rich Fish
+111740,Shellfish
+111740,Soft Cheese
+111755,Beef
+111755,Lamb
+111755,Poultry
+111763,Cured Meat
+111763,Pasta
+111763,Rich Fish
+111763,Shellfish
+111763,Soft Cheese
+111765,Beef
+111765,Game Meat
+111765,Poultry
+111765,Veal
+111773,Beef
+111773,Game Meat
+111773,Lamb
+111773,Poultry
+111792,Fish
+111792,Poultry
+111792,Soft Cheese
+111803,Cured Meat
+111803,Pasta
+111803,Vegetarian
+111829,Beef
+111829,Game Meat
+111829,Poultry
+111829,Veal
+111834,Pork
+111834,Rich Fish
+111834,Shellfish
+111834,Soft Cheese
+111845,Beef
+111845,Game Meat
+111845,Poultry
+111845,Veal
+111872,Beef
+111872,Game Meat
+111872,Poultry
+111872,Veal
+111907,Beef
+111907,Lamb
+111907,Poultry
+111927,Pork
+111927,Rich Fish
+111927,Shellfish
+111927,Soft Cheese
+111932,Beef
+111932,Game Meat
+111932,Lamb
+111932,Poultry
+111951,Beef
+111951,Game Meat
+111951,Poultry
+111951,Veal
+111961,Beef
+111961,Game Meat
+111961,Lamb
+111961,Poultry
+111967,Beef
+111967,Game Meat
+111967,Lamb
+111967,Poultry
+111973,Beef
+111973,Game Meat
+111973,Poultry
+111973,Veal
+111987,Beef
+111987,Game Meat
+111987,Lamb
+111987,Poultry
+112001,Goat Cheese
+112001,Pork
+112001,Shellfish
+112001,Spicy Food
+112001,Vegetarian
+112010,Beef
+112010,Game Meat
+112010,Poultry
+112010,Veal
+112028,Pork
+112028,Rich Fish
+112028,Shellfish
+112028,Soft Cheese
+112039,Beef
+112039,Game Meat
+112039,Lamb
+112039,Poultry
+112084,Pork
+112084,Rich Fish
+112084,Shellfish
+112084,Soft Cheese
+112089,Beef
+112089,Game Meat
+112089,Lamb
+112089,Poultry
+112094,Beef
+112094,Game Meat
+112094,Lamb
+112094,Poultry
+112125,Beef
+112125,Game Meat
+112125,Lamb
+112125,Poultry
+112149,Appetizer
+112149,Lean Fish
+112149,Pork
+112149,Poultry
+112149,Snack
+112149,Vegetarian
+112171,Goat Cheese
+112171,Pork
+112171,Shellfish
+112171,Spicy Food
+112171,Vegetarian
+112185,Appetizer
+112185,Lean Fish
+112185,Pasta
+112185,Snack
+112185,Vegetarian
+112201,Appetizer
+112201,Lean Fish
+112201,Pork
+112201,Poultry
+112201,Snack
+112201,Vegetarian
+112229,Beef
+112229,Game Meat
+112229,Lamb
+112229,Poultry
+112237,Beef
+112237,Game Meat
+112237,Lamb
+112237,Poultry
+112243,Beef
+112243,Game Meat
+112243,Lamb
+112243,Poultry
+112247,Beef
+112247,Game Meat
+112247,Lamb
+112247,Poultry
+112251,Cured Meat
+112251,Pasta
+112251,Rich Fish
+112251,Shellfish
+112251,Soft Cheese
+112255,Cured Meat
+112255,Pasta
+112255,Rich Fish
+112255,Shellfish
+112255,Soft Cheese
+112341,Beef
+112341,Game Meat
+112341,Lamb
+112341,Poultry
+112353,Beef
+112353,Game Meat
+112353,Lamb
+112353,Poultry
+112381,Beef
+112381,Game Meat
+112381,Lamb
+112381,Poultry
+112454,Beef
+112454,Game Meat
+112454,Lamb
+112454,Poultry
+112483,Beef
+112483,Game Meat
+112483,Poultry
+112483,Veal
+112511,Beef
+112511,Game Meat
+112511,Lamb
+112511,Poultry
+112526,Beef
+112526,Game Meat
+112526,Lamb
+112526,Poultry
+112578,Beef
+112578,Game Meat
+112578,Poultry
+112578,Veal
+112582,Pork
+112582,Rich Fish
+112582,Shellfish
+112582,Soft Cheese
+112592,Beef
+112592,Game Meat
+112592,Lamb
+112592,Poultry
+112596,Beef
+112596,Game Meat
+112596,Lamb
+112596,Poultry
+112616,Lamb
+112616,Pork
+112616,Poultry
+112641,Appetizer
+112641,Lean Fish
+112641,Poultry
+112641,Shellfish
+112641,Snack
+112664,Cured Meat
+112664,Pasta
+112664,Rich Fish
+112664,Shellfish
+112664,Soft Cheese
+112689,Beef
+112689,Game Meat
+112689,Lamb
+112689,Poultry
+112695,Beef
+112695,Game Meat
+112695,Lamb
+112695,Poultry
+112711,Goat Cheese
+112711,Pork
+112711,Shellfish
+112711,Spicy Food
+112711,Vegetarian
+112716,Beef
+112716,Game Meat
+112716,Lamb
+112716,Poultry
+112727,Beef
+112727,Game Meat
+112727,Lamb
+112732,Beef
+112732,Game Meat
+112732,Poultry
+112732,Veal
+112756,Cured Meat
+112756,Pasta
+112756,Rich Fish
+112756,Shellfish
+112756,Soft Cheese
+112777,Pork
+112777,Rich Fish
+112777,Shellfish
+112777,Soft Cheese
+112790,Lamb
+112790,Pork
+112790,Poultry
+112809,Beef
+112809,Game Meat
+112809,Lamb
+112809,Poultry
+112830,Beef
+112830,Hard Cheese
+112830,Maturated Cheese
+112834,Pork
+112834,Rich Fish
+112834,Shellfish
+112834,Soft Cheese
+112861,Goat Cheese
+112861,Pork
+112861,Shellfish
+112861,Spicy Food
+112861,Vegetarian
+112862,Beef
+112862,Pasta
+112862,Veal
+112872,Appetizer
+112872,Lean Fish
+112872,Poultry
+112872,Shellfish
+112872,Snack
+112875,Beef
+112875,Game Meat
+112875,Poultry
+112875,Veal
+112879,Pork
+112879,Rich Fish
+112879,Shellfish
+112879,Soft Cheese
+112923,Lamb
+112923,Pork
+112923,Poultry
+112948,Beef
+112948,Game Meat
+112948,Poultry
+112948,Veal
+112950,Cured Meat
+112950,Pasta
+112950,Rich Fish
+112950,Shellfish
+112950,Soft Cheese
+112963,Appetizer
+112963,Lean Fish
+112963,Pork
+112963,Poultry
+112963,Snack
+112963,Vegetarian
+112987,Beef
+112987,Game Meat
+112987,Poultry
+112987,Veal
+113011,Cured Meat
+113011,Pasta
+113011,Rich Fish
+113011,Shellfish
+113011,Soft Cheese
+113050,Beef
+113050,Game Meat
+113050,Poultry
+113050,Veal
+113095,Pasta
+113095,Pork
+113095,Poultry
+113095,Veal
+113101,Cured Meat
+113101,Hard Cheese
+113101,Maturated Cheese
+113101,Pork
+113101,Poultry
+113101,Rich Fish
+113116,Appetizer
+113116,Lean Fish
+113116,Pork
+113116,Poultry
+113116,Snack
+113116,Vegetarian
+113142,Beef
+113142,Game Meat
+113142,Poultry
+113142,Veal
+113154,Beef
+113154,Game Meat
+113154,Poultry
+113154,Veal
+113191,Appetizer
+113191,Lean Fish
+113191,Pork
+113191,Poultry
+113191,Snack
+113191,Vegetarian
+113193,Beef
+113193,Game Meat
+113193,Lamb
+113193,Poultry
+113211,Pasta
+113211,Pork
+113211,Poultry
+113211,Veal
+113226,Goat Cheese
+113226,Pork
+113226,Shellfish
+113226,Spicy Food
+113226,Vegetarian
+113240,Beef
+113240,Game Meat
+113240,Poultry
+113240,Veal
+113265,Beef
+113265,Game Meat
+113265,Lamb
+113265,Poultry
+113284,Beef
+113284,Game Meat
+113284,Lamb
+113284,Poultry
+113288,Pork
+113288,Rich Fish
+113288,Shellfish
+113288,Soft Cheese
+113321,Pork
+113321,Rich Fish
+113321,Shellfish
+113321,Soft Cheese
+113332,Pork
+113332,Rich Fish
+113332,Shellfish
+113332,Soft Cheese
+113344,Pork
+113344,Rich Fish
+113344,Shellfish
+113344,Soft Cheese
+113421,Pork
+113421,Rich Fish
+113421,Shellfish
+113421,Soft Cheese
+113452,Goat Cheese
+113452,Pork
+113452,Shellfish
+113452,Spicy Food
+113452,Vegetarian
+113462,Cured Meat
+113462,Pasta
+113462,Rich Fish
+113462,Shellfish
+113462,Soft Cheese
+113489,Pork
+113489,Rich Fish
+113489,Shellfish
+113489,Soft Cheese
+113600,Pork
+113600,Rich Fish
+113600,Shellfish
+113600,Soft Cheese
+113638,Pork
+113638,Poultry
+113638,Shellfish
+113638,Vegetarian
+113690,Appetizer
+113690,Lean Fish
+113690,Poultry
+113690,Shellfish
+113690,Snack
+113695,Blue Cheese
+113695,Fruit Dessert
+113730,Beef
+113730,Game Meat
+113730,Poultry
+113730,Veal
+113754,Beef
+113754,Lamb
+113754,Poultry
+113754,Veal
+113811,Appetizer
+113811,Lean Fish
+113811,Poultry
+113811,Shellfish
+113811,Snack
+113913,Pork
+113913,Rich Fish
+113913,Shellfish
+113913,Soft Cheese
+113916,Appetizer
+113916,Lean Fish
+113916,Poultry
+113916,Shellfish
+113916,Snack
+114025,Beef
+114025,Hard Cheese
+114025,Maturated Cheese
+114265,Pork
+114265,Poultry
+114265,Shellfish
+114265,Vegetarian
+114325,Pork
+114325,Poultry
+114325,Shellfish
+114325,Vegetarian
+114606,Pork
+114606,Rich Fish
+114606,Shellfish
+114606,Soft Cheese
+114717,Poultry
+114717,Seafood
+114717,Shellfish
+114717,Tomato Dishes
+114717,Vegetarian
+114932,Beef
+114932,Game Meat
+114932,Lamb
+114932,Pasta
+114973,Aperitif
+114973,Salad
+114973,Snack
+114973,Vegetarian
+115171,Beef
+115171,Game Meat
+115171,Lamb
+115171,Poultry
+115171,Veal
+115267,Pork
+115267,Poultry
+115267,Rich Fish
+115267,Vegetarian
+115365,Pork
+115365,Rich Fish
+115365,Shellfish
+115365,Soft Cheese
+115628,Pork
+115628,Rich Fish
+115628,Shellfish
+115628,Soft Cheese
+115984,Pork
+115984,Rich Fish
+115984,Shellfish
+115984,Soft Cheese
+116149,Pork
+116149,Rich Fish
+116149,Shellfish
+116149,Soft Cheese
+116213,Beef
+116213,Pork
+116213,Poultry
+116213,Rich Fish
+116213,Vegetarian
+116266,Pork
+116266,Rich Fish
+116266,Shellfish
+116266,Soft Cheese
+116418,Beef
+116418,Game Meat
+116418,Lamb
+116418,Poultry
+116893,Pork
+116893,Poultry
+116893,Rich Fish
+116893,Vegetarian
+116995,Pork
+116995,Rich Fish
+116995,Shellfish
+116995,Soft Cheese
+117009,Beef
+117009,Game Meat
+117009,Poultry
+117009,Veal
+118457,Beef
+118457,Lamb
+118457,Maturated Cheese
+118457,Pasta
+118457,Veal
+118927,Beef
+118927,Game Meat
+118927,Poultry
+118927,Veal
+119803,Appetizer
+119803,Chicken
+119803,Pasta
+119803,Snack
+119803,Vegetarian
+120737,Beef
+120737,Game Meat
+120737,Lamb
+122630,Beef
+122630,Game Meat
+122630,Lamb
+122630,Poultry
+125387,Beef
+125387,Game Meat
+125387,Lamb
+125387,Pasta
+125387,Poultry
+125678,Beef
+125678,Game Meat
+125678,Poultry
+125678,Veal
+126285,Fruit Dessert
+126285,Poultry
+126285,Rich Fish
+126285,Soft Cheese
+126285,Vegetarian
+126510,Appetizer
+126510,Chicken
+126510,Pasta
+126510,Snack
+126510,Vegetarian
+127658,Cured Meat
+127658,Pork
+127658,Rich Fish
+127658,Spicy Food
+127658,Vegetarian
+128544,Pork
+128544,Rich Fish
+128544,Shellfish
+128544,Soft Cheese
+131656,Beef
+131656,Pasta
+131656,Poultry
+131656,Veal
+131787,Beef
+131787,Game Meat
+131787,Lamb
+131787,Poultry
+132977,Beef
+132977,Hard Cheese
+132977,Lamb
+132977,Maturated Cheese
+132977,Veal
+133447,Chicken
+133447,Pasta
+133447,Rich Fish
+133447,Shellfish
+133447,Soft Cheese
+135859,Beef
+135859,Game Meat
+135859,Lamb
+135859,Pasta
+135860,Beef
+135860,Game Meat
+135860,Lamb
+135860,Poultry
+135861,Appetizer
+135861,Mushrooms
+135861,Shellfish
+135861,Vegetarian
+135867,Beef
+135867,Cured Meat
+135867,Lamb
+135867,Poultry
+135867,Veal
+135871,Beef
+135871,Game Meat
+135871,Lamb
+135871,Pasta
+135885,Beef
+135885,Game Meat
+135885,Lamb
+135885,Pasta
+135893,Beef
+135893,Lamb
+135893,Pasta
+135893,Poultry
+135922,Beef
+135922,Cured Meat
+135922,Lamb
+135922,Poultry
+135922,Veal
+135962,Beef
+135962,Hard Cheese
+135962,Maturated Cheese
+135962,Poultry
+135962,Spicy Food
+135982,Beef
+135982,Game Meat
+135982,Lamb
+135982,Poultry
+136054,Pork
+136054,Poultry
+136054,Rich Fish
+136054,Vegetarian
+136136,Beef
+136136,Pasta
+136136,Poultry
+136136,Veal
+136180,Appetizer
+136180,Cured Meat
+136180,Shellfish
+136180,Snack
+136180,Vegetarian
+136233,Beef
+136233,Cured Meat
+136233,Lamb
+136233,Poultry
+136233,Veal
+136246,Appetizer
+136246,Mushrooms
+136246,Shellfish
+136246,Vegetarian
+136522,Game Meat
+136522,Pasta
+136522,Pork
+136522,Poultry
+136522,Veal
+136646,Beef
+136646,Pasta
+136646,Poultry
+136646,Veal
+136668,Beef
+136668,Game Meat
+136668,Lamb
+136668,Poultry
+136825,Cured Meat
+136825,Hard Cheese
+136825,Lean Fish
+136825,Maturated Cheese
+136825,Pasta
+136825,Shellfish
+136932,Beef
+136932,Poultry
+136932,Veal
+136982,Appetizer
+136982,Cured Meat
+136982,Shellfish
+136982,Snack
+136982,Vegetarian
+137010,Beef
+137010,Game Meat
+137010,Lamb
+137010,Poultry
+137015,Beef
+137015,Game Meat
+137015,Veal
+137060,Beef
+137060,Lamb
+137060,Pasta
+137062,Appetizer
+137062,Cured Meat
+137062,Lean Fish
+137062,Pasta
+137062,Shellfish
+137062,Snack
+137103,Appetizer
+137103,Mushrooms
+137103,Shellfish
+137103,Vegetarian
+137143,Beef
+137143,Game Meat
+137143,Lamb
+137143,Poultry
+137224,Beef
+137224,Game Meat
+137224,Lamb
+137224,Poultry
+137457,Beef
+137457,Game Meat
+137457,Lamb
+137457,Maturated Cheese
+137457,Pasta
+137763,Game Meat
+137763,Pasta
+137763,Pork
+137763,Poultry
+137763,Veal
+137893,Beef
+137893,Lamb
+137893,Pasta
+137905,Beef
+137905,Poultry
+137905,Veal
+137907,Appetizer
+137907,Cured Meat
+137907,Shellfish
+137907,Snack
+137907,Vegetarian
+137981,Cured Meat
+137981,Hard Cheese
+137981,Maturated Cheese
+137981,Pork
+137981,Poultry
+137981,Rich Fish
+138040,Beef
+138040,Poultry
+138040,Veal
+138069,Beef
+138069,Blue Cheese
+138069,Game Meat
+138069,Lamb
+138071,Appetizer
+138071,Cured Meat
+138071,Lean Fish
+138071,Pasta
+138071,Snack
+138071,Vegetarian
+138096,Beef
+138096,Lamb
+138096,Pasta
+138128,Beef
+138128,Game Meat
+138128,Lamb
+138128,Poultry
+138299,Blue Cheese
+138299,Fish
+138299,Mushrooms
+138299,Poultry
+138299,Tomato Dishes
+138409,Beef
+138409,Game Meat
+138409,Lamb
+138409,Pasta
+138475,Beef
+138475,Cured Meat
+138475,Lamb
+138475,Poultry
+138475,Veal
+138479,Beef
+138479,Pasta
+138479,Pork
+138479,Veal
+138538,Cured Meat
+138538,Hard Cheese
+138538,Lean Fish
+138538,Maturated Cheese
+138538,Pasta
+138538,Shellfish
+138622,Beef
+138622,Game Meat
+138622,Grilled
+138622,Lamb
+138622,Maturated Cheese
+138622,Pasta
+138625,Game Meat
+138625,Pasta
+138625,Pork
+138625,Poultry
+138625,Veal
+138765,Beef
+138765,Game Meat
+138765,Lamb
+138765,Poultry
+138829,Beef
+138829,Game Meat
+138829,Hard Cheese
+138829,Lamb
+138829,Maturated Cheese
+138829,Pork
+138829,Poultry
+138829,Spicy Food
+138829,Veal
+139162,Beef
+139162,Pasta
+139162,Poultry
+139162,Veal
+139210,Appetizer
+139210,Cured Meat
+139210,Lean Fish
+139210,Pasta
+139210,Snack
+139210,Vegetarian
+139340,Appetizer
+139340,Fruit Dessert
+139384,Beef
+139384,Game Meat
+139384,Lamb
+139384,Pasta
+139388,Appetizer
+139388,Mushrooms
+139388,Pasta
+139388,Shellfish
+139388,Vegetarian
+139618,Beef
+139618,Poultry
+139618,Veal
+139693,Beef
+139693,Lamb
+139693,Pasta
+139693,Veal
+139770,Beef
+139770,Game Meat
+139770,Poultry
+139770,Veal
+139913,Beef
+139913,Game Meat
+139913,Veal
+140010,Beef
+140010,Cured Meat
+140010,Lamb
+140010,Poultry
+140010,Veal
+140114,Aperitif
+140114,Beef
+140114,Pasta
+140114,Salad
+140114,Seafood
+140114,Shellfish
+140140,Beef
+140140,Game Meat
+140140,Lamb
+140140,Pasta
+140147,Appetizer
+140147,Cured Meat
+140147,Lean Fish
+140147,Pasta
+140147,Snack
+140147,Vegetarian
+140262,Appetizer
+140262,Risotto
+140262,Seafood
+140262,Snack
+140262,Vegetarian
+140273,Beef
+140273,Poultry
+140273,Veal
+140410,Beef
+140410,Game Meat
+140410,Lamb
+140410,Pasta
+140422,Appetizer
+140422,Shellfish
+140422,Snack
+140422,Vegetarian
+140694,Beef
+140694,Cured Meat
+140694,Lamb
+140694,Poultry
+140694,Veal
+140773,Appetizer
+140773,Fruit Dessert
+140817,Game Meat
+140817,Pasta
+140817,Pork
+140817,Poultry
+140817,Veal
+140819,Beef
+140819,Game Meat
+140819,Lamb
+140819,Pasta
+140831,Game Meat
+140831,Pasta
+140831,Pork
+140831,Poultry
+140831,Veal
+140962,Beef
+140962,Blue Cheese
+140962,Game Meat
+140962,Lamb
+141176,Appetizer
+141176,Shellfish
+141176,Snack
+141176,Vegetarian
+141193,Appetizer
+141193,Cake
+141193,Cream
+141193,Fruit
+141193,Snack
+141236,Beef
+141236,Cured Meat
+141236,Lamb
+141236,Poultry
+141236,Veal
+141426,Beef
+141426,Game Meat
+141426,Lamb
+141426,Pasta
+141462,Beef
+141462,Cured Meat
+141462,Lamb
+141462,Poultry
+141462,Veal
+141586,Game Meat
+141586,Pasta
+141586,Pork
+141586,Poultry
+141586,Veal
+141799,Beef
+141799,Game Meat
+141799,Lamb
+141799,Pasta
+141805,Game Meat
+141805,Pork
+141805,Poultry
+141805,Rich Fish
+141805,Veal
+141829,Beef
+141829,Hard Cheese
+141829,Lamb
+141829,Maturated Cheese
+141829,Mushrooms
+141829,Pork
+141829,Poultry
+141829,Soft Cheese
+141829,Spicy Food
+141829,Veal
+141869,Appetizer
+141869,Fruit Dessert
+141879,Game Meat
+141879,Pasta
+141879,Pork
+141879,Poultry
+141879,Veal
+141987,Beef
+141987,Cured Meat
+141987,Lamb
+141987,Poultry
+141987,Veal
+142170,Beef
+142170,Cured Meat
+142170,Lamb
+142170,Poultry
+142170,Veal
+142211,Beef
+142211,Lamb
+142211,Pasta
+142211,Poultry
+142639,Beef
+142639,Game Meat
+142639,Lamb
+142639,Pasta
+142692,Beef
+142692,Game Meat
+142692,Lamb
+142692,Pasta
+142747,Appetizer
+142747,Cured Meat
+142747,Lean Fish
+142747,Pasta
+142747,Shellfish
+142747,Snack
+142875,Beef
+142875,Lamb
+142875,Pork
+142875,Poultry
+142875,Rich Fish
+142875,Spicy Food
+142875,Vegetarian
+142957,Game Meat
+142957,Pasta
+142957,Pork
+142957,Poultry
+142957,Veal
+142975,Beef
+142975,Poultry
+142975,Veal
+143050,Beef
+143050,Blue Cheese
+143050,Game Meat
+143050,Lamb
+143080,Beef
+143080,Blue Cheese
+143080,Game Meat
+143080,Lamb
+143130,Beef
+143130,Game Meat
+143130,Lamb
+143130,Poultry
+143158,Beef
+143158,Game Meat
+143158,Lamb
+143158,Pasta
+143169,Beef
+143169,Poultry
+143169,Veal
+143191,Appetizer
+143191,Shellfish
+143191,Snack
+143191,Vegetarian
+143222,Appetizer
+143222,Cake
+143222,Fruit Dessert
+143287,Appetizer
+143287,Cured Meat
+143287,Lean Fish
+143287,Pasta
+143287,Snack
+143287,Vegetarian
+143348,Beef
+143348,Lamb
+143348,Pasta
+143618,Beef
+143618,Poultry
+143618,Veal
+143800,Beef
+143800,Game Meat
+143800,Lamb
+143800,Pasta
+143806,Appetizer
+143806,Fruit Dessert
+143806,Soft Cheese
+143949,Beef
+143949,Pasta
+143949,Poultry
+143949,Veal
+143965,Beef
+143965,Game Meat
+143965,Lamb
+143965,Pasta
+144009,Beef
+144009,Game Meat
+144009,Lamb
+144009,Pasta
+144081,Game Meat
+144081,Pasta
+144081,Pork
+144081,Poultry
+144081,Veal
+144083,Cured Meat
+144083,Hard Cheese
+144083,Lean Fish
+144083,Maturated Cheese
+144083,Pasta
+144083,Shellfish
+144337,Beef
+144337,Game Meat
+144337,Lamb
+144337,Pasta
+144468,Game Meat
+144468,Pasta
+144468,Pork
+144468,Poultry
+144468,Veal
+144632,Beef
+144632,Lamb
+144632,Poultry
+144632,Spicy Food
+144668,Beef
+144668,Game Meat
+144668,Lamb
+144668,Pasta
+144734,Game Meat
+144734,Pasta
+144734,Pork
+144734,Poultry
+144734,Veal
+144931,Beef
+144931,Game Meat
+144931,Lamb
+144931,Pasta
+145359,Beef
+145359,Spicy Food
+146235,Cured Meat
+146235,Hard Cheese
+146235,Lean Fish
+146235,Maturated Cheese
+146235,Pasta
+146235,Shellfish
+146904,Appetizer
+146904,Mushrooms
+146904,Shellfish
+146904,Vegetarian
+146941,Cured Meat
+146941,Hard Cheese
+146941,Lean Fish
+146941,Maturated Cheese
+146941,Pasta
+146941,Shellfish
+147123,Beef
+147123,Lamb
+147123,Pork
+147123,Spicy Food
+147453,Pasta
+147453,Poultry
+147453,Soft Cheese
+147976,Appetizer
+147976,Mushrooms
+147976,Shellfish
+147976,Vegetarian
+148270,Appetizer
+148270,Cured Meat
+148270,Shellfish
+148270,Snack
+148270,Vegetarian
+148530,Appetizer
+148530,Shellfish
+148530,Snack
+148530,Vegetarian
+148642,Cured Meat
+148642,Hard Cheese
+148642,Lean Fish
+148642,Maturated Cheese
+148642,Pasta
+148642,Shellfish
+149121,Appetizer
+149121,Lean Fish
+149121,Shellfish
+149121,Snack
+149121,Spicy Food
+149121,Vegetarian
+149375,Cured Meat
+149375,Hard Cheese
+149375,Lean Fish
+149375,Maturated Cheese
+149375,Pasta
+149375,Shellfish
+149407,Appetizer
+149407,Cured Meat
+149407,Lean Fish
+149407,Maturated Cheese
+149407,Pizza
+149550,Beef
+149550,Game Meat
+149550,Hard Cheese
+149550,Lamb
+149550,Pasta
+149765,Beef
+149765,Game Meat
+149765,Lamb
+149765,Pasta
+150384,Beef
+150384,Game Meat
+150384,Lamb
+150384,Pasta
+150820,Appetizer
+150820,Seafood
+150820,Snack
+150820,Vegetarian
+151255,Pork
+151255,Poultry
+151255,Rich Fish
+151255,Vegetarian
+151328,Beef
+151328,Game Meat
+151328,Lamb
+151328,Pasta
+151878,Beef
+151878,Hard Cheese
+151878,Lamb
+151878,Maturated Cheese
+151878,Mushrooms
+151878,Veal
+152976,Appetizer
+152976,Cured Meat
+152976,Shellfish
+152976,Snack
+152976,Vegetarian
+153536,Chocolate
+153536,Sweet Dessert
+153611,Appetizer
+153611,Fruit
+153611,Lean Fish
+153611,Snack
+153810,Cured Meat
+153810,Ham
+153810,Hard Cheese
+153810,Maturated Cheese
+154979,Chocolate
+154979,Fruit
+154979,Sweet Dessert
+155174,Beef
+155174,Hard Cheese
+155174,Lamb
+155174,Maturated Cheese
+155174,Pork
+155183,Lean Fish
+155183,Poultry
+155183,Shellfish
+155183,Soft Cheese
+155183,Spicy Food
+155249,Beef
+155249,Hard Cheese
+155249,Lamb
+155249,Maturated Cheese
+155249,Pork
+155266,Beef
+155266,Game Meat
+155266,Hard Cheese
+155266,Lamb
+155266,Maturated Cheese
+155266,Pork
+155266,Spicy Food
+155308,Beef
+155308,Lamb
+155308,Poultry
+155308,Veal
+155334,Beef
+155334,Game Meat
+155334,Lamb
+155334,Poultry
+155339,Beef
+155339,Lamb
+155339,Poultry
+155350,Beef
+155350,Lamb
+155350,Poultry
+155350,Veal
+155353,Game Meat
+155353,Poultry
+155353,Veal
+155368,Beef
+155368,Game Meat
+155368,Lamb
+155375,Appetizer
+155375,Cured Meat
+155375,Lean Fish
+155375,Shellfish
+155375,Snack
+155438,Beef
+155438,Game Meat
+155438,Lamb
+155438,Poultry
+155443,Appetizer
+155443,Cured Meat
+155443,Lean Fish
+155443,Shellfish
+155443,Snack
+155565,Appetizer
+155565,Cured Meat
+155565,Lean Fish
+155565,Shellfish
+155565,Snack
+155618,Beef
+155618,Game Meat
+155618,Lamb
+155618,Pork
+155618,Spicy Food
+155623,Beef
+155623,Lamb
+155623,Poultry
+155623,Veal
+155628,Blue Cheese
+155628,Sweet Dessert
+155647,Beef
+155647,Game Meat
+155647,Lamb
+155647,Pork
+155647,Spicy Food
+155674,Beef
+155674,Lamb
+155674,Poultry
+155674,Veal
+155807,Beef
+155807,Hard Cheese
+155807,Lamb
+155807,Maturated Cheese
+155807,Pork
+156277,Beef
+156277,Lamb
+156277,Poultry
+156277,Veal
+156732,Beef
+156732,Lamb
+156732,Poultry
+156732,Veal
+157189,Beef
+157189,Lamb
+157189,Poultry
+157189,Veal
+157220,Cured Meat
+157220,Pork
+157220,Shellfish
+157220,Vegetarian
+157307,Beef
+157307,Poultry
+157307,Veal
+157620,Beef
+157620,Game Meat
+157620,Lamb
+157643,Beef
+157643,Hard Cheese
+157643,Maturated Cheese
+157974,Beef
+157974,Lamb
+157974,Poultry
+157974,Veal
+158087,Beef
+158087,Game Meat
+158087,Lamb
+158087,Pork
+158087,Spicy Food
+158353,Beef
+158353,Lamb
+158353,Poultry
+158353,Veal
+158374,Beef
+158374,Lamb
+158374,Poultry
+158374,Veal
+158901,Pork
+158901,Poultry
+158901,Rich Fish
+158901,Spicy Food
+158901,Sweet Dessert
+158901,Vegetarian
+159125,Beef
+159125,Lamb
+159125,Poultry
+159125,Veal
+159275,Blue Cheese
+159275,Sweet Dessert
+159758,Beef
+159758,Hard Cheese
+159758,Lamb
+159758,Maturated Cheese
+159758,Pork
+159763,Cured Meat
+159763,Hard Cheese
+159763,Lean Fish
+159763,Maturated Cheese
+159763,Pasta
+159763,Shellfish
+160065,Beef
+160065,Game Meat
+160065,Lamb
+160065,Poultry
+160271,Appetizer
+160271,Fruit Dessert
+160271,Hard Cheese
+160271,Maturated Cheese
+160271,Snack
+160277,Blue Cheese
+160277,Cold Cuts
+160277,Lean Fish
+160277,Sweet Dessert
+160710,Beef
+160710,Lamb
+160710,Poultry
+160710,Spicy Food
+161471,Appetizer
+161471,Cured Meat
+161471,Hard Cheese
+161471,Maturated Cheese
+161471,Snack
+162391,Appetizer
+162391,Lean Fish
+162391,Pasta
+162391,Shellfish
+162391,Snack
+162391,Vegetarian
+162417,Lean Fish
+162417,Pork
+162417,Poultry
+162417,Rich Fish
+162417,Shellfish
+162417,Vegetarian
+162455,Spicy Food
+162455,Sweet Dessert
+162456,Beef
+162456,Game Meat
+162456,Lamb
+162456,Poultry
+162456,Spicy Food
+162457,Dessert
+162457,Fruit
+162467,Game Meat
+162467,Pork
+162467,Poultry
+162467,Rich Fish
+162467,Veal
+162497,Beef
+162497,Game Meat
+162497,Lamb
+162497,Poultry
+162502,Beef
+162502,Game Meat
+162502,Lamb
+162502,Poultry
+162505,Beef
+162505,Lamb
+162505,Maturated Cheese
+162505,Pasta
+162505,Poultry
+162506,Beef
+162506,Lamb
+162506,Pasta
+162506,Poultry
+162507,Beef
+162507,Game Meat
+162507,Hard Cheese
+162507,Lamb
+162507,Maturated Cheese
+162507,Pork
+162514,Beef
+162514,Lamb
+162514,Pasta
+162514,Poultry
+162519,Beef
+162519,Game Meat
+162519,Lamb
+162519,Poultry
+162525,Beef
+162525,Lamb
+162525,Pasta
+162525,Poultry
+162530,Beef
+162530,Game Meat
+162530,Lamb
+162530,Poultry
+162611,Beef
+162611,Lamb
+162611,Pasta
+162611,Poultry
+162684,Beef
+162684,Lamb
+162684,Pasta
+162684,Poultry
+162721,Beef
+162721,Pasta
+162721,Poultry
+162721,Veal
+162738,Beef
+162738,Lamb
+162738,Veal
+162743,Beef
+162743,Game Meat
+162743,Lamb
+162743,Poultry
+162748,Beef
+162748,Lamb
+162748,Pasta
+162748,Poultry
+162756,Beef
+162756,Lamb
+162756,Pasta
+162756,Poultry
+162764,Beef
+162764,Lamb
+162764,Pasta
+162764,Poultry
+162824,Goat Cheese
+162824,Shellfish
+162824,Vegetarian
+162841,Beef
+162841,Spicy Food
+162894,Beef
+162894,Lamb
+162894,Pasta
+162894,Poultry
+162912,Goat Cheese
+162912,Shellfish
+162912,Vegetarian
+162948,Beef
+162948,Game Meat
+162948,Lamb
+162948,Poultry
+163025,Beef
+163025,Game Meat
+163025,Lamb
+163025,Poultry
+163039,Beef
+163039,Lamb
+163039,Pasta
+163039,Poultry
+163101,Goat Cheese
+163101,Shellfish
+163101,Vegetarian
+163162,Beef
+163162,Game Meat
+163162,Lamb
+163162,Poultry
+163177,Beef
+163177,Lamb
+163177,Pasta
+163177,Poultry
+163305,Beef
+163305,Game Meat
+163305,Lamb
+163305,Poultry
+163306,Beef
+163306,Game Meat
+163306,Lamb
+163306,Poultry
+163315,Goat Cheese
+163315,Shellfish
+163315,Vegetarian
+163332,Beef
+163332,Hard Cheese
+163332,Lamb
+163332,Maturated Cheese
+163332,Poultry
+163332,Spicy Food
+163343,Beef
+163343,Spicy Food
+163359,Beef
+163359,Lamb
+163359,Pasta
+163359,Poultry
+163365,Spicy Food
+163365,Sweet Dessert
+163383,Beef
+163383,Lamb
+163383,Pasta
+163383,Poultry
+163388,Goat Cheese
+163388,Shellfish
+163388,Vegetarian
+163465,Beef
+163465,Lamb
+163465,Pasta
+163465,Poultry
+163490,Beef
+163490,Game Meat
+163490,Lamb
+163490,Poultry
+163493,Beef
+163493,Lamb
+163493,Pasta
+163493,Poultry
+163544,Beef
+163544,Lamb
+163544,Veal
+163557,Beef
+163557,Lamb
+163557,Pasta
+163557,Poultry
+163633,Beef
+163633,Game Meat
+163633,Lamb
+163633,Poultry
+163659,Beef
+163659,Hard Cheese
+163659,Lamb
+163659,Maturated Cheese
+163659,Poultry
+163659,Spicy Food
+163663,Beef
+163663,Game Meat
+163663,Lamb
+163663,Poultry
+163695,Pork
+163695,Poultry
+163695,Rich Fish
+163695,Vegetarian
+163835,Pork
+163835,Poultry
+163835,Rich Fish
+163835,Vegetarian
+163839,Beef
+163839,Game Meat
+163839,Poultry
+163839,Veal
+163842,Beef
+163842,Lamb
+163842,Veal
+163876,Chicken
+163876,Grilled
+163876,Salad
+163876,Seafood
+163876,Shellfish
+163877,Beef
+163877,Lamb
+163877,Pasta
+163877,Poultry
+163888,Goat Cheese
+163888,Shellfish
+163888,Vegetarian
+163965,Beef
+163965,Lamb
+163965,Veal
+164005,Beef
+164005,Lamb
+164005,Pasta
+164005,Poultry
+164220,Appetizer
+164220,Lean Fish
+164220,Pork
+164220,Poultry
+164220,Snack
+164220,Vegetarian
+164250,Pork
+164250,Poultry
+164250,Rich Fish
+164250,Vegetarian
+164257,Goat Cheese
+164257,Shellfish
+164257,Vegetarian
+164279,Goat Cheese
+164279,Shellfish
+164279,Vegetarian
+164440,Appetizer
+164440,Fruit Dessert
+164440,Shellfish
+164440,Snack
+164440,Spicy Food
+164489,Goat Cheese
+164489,Shellfish
+164489,Vegetarian
+164598,Beef
+164598,Hard Cheese
+164598,Lamb
+164598,Maturated Cheese
+164598,Poultry
+164598,Spicy Food
+164604,Goat Cheese
+164604,Shellfish
+164604,Vegetarian
+164927,Beef
+164927,Hard Cheese
+164927,Maturated Cheese
+164927,Poultry
+164927,Spicy Food
+164945,Goat Cheese
+164945,Shellfish
+164945,Vegetarian
+164987,Beef
+164987,Game Meat
+165143,Beef
+165143,Game Meat
+165143,Maturated Cheese
+165143,Pork
+165143,Spicy Food
+165555,Beef
+165555,Lamb
+165555,Poultry
+165555,Spicy Food
+165674,Cake
+165674,Fish
+165674,Shellfish
+166040,Beef
+166040,Hard Cheese
+166040,Lamb
+166040,Maturated Cheese
+166040,Poultry
+166040,Spicy Food
+166134,Beef
+166134,Lamb
+166134,Poultry
+166134,Spicy Food
+167079,Beef
+167079,Game Meat
+167079,Pork
+167079,Poultry
+167079,Soft Cheese
+167114,Beef
+167114,Game Meat
+167114,Lamb
+167124,Beef
+167124,Game Meat
+167124,Lamb
+167154,Beef
+167154,Game Meat
+167154,Lamb
+167186,Beef
+167186,Game Meat
+167186,Lamb
+167190,Beef
+167190,Lamb
+167190,Poultry
+167263,Beef
+167263,Lamb
+167263,Poultry
+167265,Beef
+167265,Game Meat
+167265,Lamb
+167418,Beef
+167418,Lamb
+167418,Poultry
+167419,Beef
+167419,Lamb
+167419,Poultry
+167425,Beef
+167425,Lamb
+167425,Poultry
+167429,Beef
+167429,Lamb
+167429,Poultry
+167431,Beef
+167431,Lamb
+167431,Poultry
+167433,Beef
+167433,Lamb
+167433,Poultry
+167439,Beef
+167439,Lamb
+167439,Poultry
+167440,Beef
+167440,Lamb
+167440,Poultry
+167443,Beef
+167443,Game Meat
+167443,Pork
+167443,Poultry
+167443,Soft Cheese
+167445,Beef
+167445,Lamb
+167445,Poultry
+167446,Beef
+167446,Lamb
+167446,Poultry
+167449,Beef
+167449,Lamb
+167449,Poultry
+167450,Beef
+167450,Lamb
+167450,Poultry
+167458,Beef
+167458,Game Meat
+167458,Lamb
+167458,Poultry
+167460,Beef
+167460,Lamb
+167460,Poultry
+167462,Pork
+167462,Poultry
+167462,Rich Fish
+167462,Vegetarian
+167463,Beef
+167463,Lamb
+167463,Poultry
+167464,Beef
+167464,French Fries
+167464,Lamb
+167464,Poultry
+167470,Beef
+167470,Lamb
+167470,Poultry
+167475,Beef
+167475,Lamb
+167475,Poultry
+167487,Beef
+167487,Lamb
+167487,Poultry
+167530,Pork
+167530,Poultry
+167530,Rich Fish
+167530,Vegetarian
+167592,Beef
+167592,Lamb
+167592,Poultry
+167614,Beef
+167614,Hard Cheese
+167614,Maturated Cheese
+167614,Poultry
+167614,Spicy Food
+167634,Beef
+167634,Hard Cheese
+167634,Maturated Cheese
+167634,Poultry
+167634,Spicy Food
+167767,Beef
+167767,Lamb
+167767,Pasta
+167767,Poultry
+167810,Beef
+167810,Lamb
+167810,Poultry
+167869,Beef
+167869,Hard Cheese
+167869,Maturated Cheese
+167869,Poultry
+167869,Spicy Food
+168002,Beef
+168002,Lamb
+168002,Poultry
+168128,Beef
+168128,Game Meat
+168128,Hard Cheese
+168128,Maturated Cheese
+168128,Pork
+168128,Poultry
+168128,Rich Fish
+168128,Shellfish
+168128,Spicy Food
+168128,Sweet Dessert
+168128,Veal
+168128,Vegetarian
+168170,Beef
+168170,Hard Cheese
+168170,Maturated Cheese
+168170,Poultry
+168170,Spicy Food
+168182,Beef
+168182,Lamb
+168182,Poultry
+168186,Pork
+168186,Poultry
+168186,Rich Fish
+168186,Vegetarian
+168273,Game Meat
+168273,Hard Cheese
+168273,Maturated Cheese
+168273,Pork
+168273,Poultry
+168273,Rich Fish
+168273,Shellfish
+168273,Veal
+168279,Game Meat
+168279,Pork
+168279,Poultry
+168279,Rich Fish
+168279,Shellfish
+168279,Sweet Dessert
+168279,Veal
+168279,Vegetarian
+168284,Game Meat
+168284,Pork
+168284,Poultry
+168284,Rich Fish
+168284,Veal
+168284,Vegetarian
+168457,Fish
+168457,Pork
+168457,Poultry
+168457,Vegetarian
+168694,Cured Meat
+168694,Pork
+168694,Rich Fish
+168694,Spicy Food
+168827,Beef
+168827,Lamb
+168827,Pork
+168827,Poultry
+168827,Rich Fish
+168827,Vegetarian
+168898,Pork
+168898,Poultry
+168898,Soft Cheese
+168898,Spicy Food
+168970,Goat Cheese
+168970,Shellfish
+168970,Vegetarian
+169260,Beef
+169260,Hard Cheese
+169260,Maturated Cheese
+169260,Poultry
+169260,Spicy Food
+169311,Game Meat
+169311,Pork
+169311,Poultry
+169311,Rich Fish
+169311,Veal
+169311,Vegetarian
+169314,Game Meat
+169314,Pork
+169314,Poultry
+169314,Rich Fish
+169314,Shellfish
+169314,Soft Cheese
+169314,Spicy Food
+169314,Vegetarian
+169379,Pork
+169379,Poultry
+169379,Rich Fish
+169379,Vegetarian
+169417,Fruit Dessert
+169417,Lean Fish
+169417,Pork
+169417,Poultry
+169417,Rich Fish
+169417,Shellfish
+169417,Vegetarian
+169463,Pork
+169463,Poultry
+169463,Rich Fish
+169463,Vegetarian
+170599,Pork
+170599,Poultry
+170599,Rich Fish
+170599,Spicy Food
+170982,Game Meat
+170982,Pork
+170982,Poultry
+170982,Shellfish
+170982,Soft Cheese
+170982,Spicy Food
+170983,Beef
+170983,Game Meat
+170983,Lamb
+170983,Poultry
+170984,Beef
+170984,Game Meat
+170984,Poultry
+171001,Goat Cheese
+171001,Shellfish
+171001,Vegetarian
+171003,Beef
+171003,Game Meat
+171062,Lean Fish
+171062,Shellfish
+171062,Soft Cheese
+171062,Spicy Food
+171246,Goat Cheese
+171246,Shellfish
+171246,Vegetarian
+171256,Beef
+171256,Lamb
+171256,Poultry
+171256,Spicy Food
+171266,Beef
+171266,Game Meat
+171266,Poultry
+171317,Beef
+171317,Game Meat
+171317,Pork
+171317,Poultry
+171317,Soft Cheese
+171369,Pork
+171369,Poultry
+171369,Rich Fish
+171369,Vegetarian
+171399,Goat Cheese
+171399,Shellfish
+171399,Vegetarian
+171438,Beef
+171438,Game Meat
+171438,Poultry
+171438,Veal
+171488,Game Meat
+171488,Poultry
+171552,Duck
+171552,Light Stews
+171552,Poultry
+171639,Goat Cheese
+171639,Shellfish
+171639,Vegetarian
+171675,Lean Fish
+171675,Shellfish
+171675,Soft Cheese
+171675,Spicy Food
+171934,Game Meat
+171934,Pork
+171934,Poultry
+171934,Rich Fish
+171934,Veal
+171934,Vegetarian
+172038,Poultry
+172038,Rich Fish
+172038,Soft Cheese
+172038,Spicy Food
+172038,Sweet Dessert
+172065,Beef
+172065,Game Meat
+172065,Lamb
+172065,Pork
+172065,Poultry
+172065,Rich Fish
+172065,Shellfish
+172065,Spicy Food
+172065,Vegetarian
+172117,Beef
+172117,Lamb
+172117,Poultry
+172209,Beef
+172209,Game Meat
+172209,Poultry
+172220,Beef
+172220,Game Meat
+172220,Lamb
+172220,Poultry
+172833,Poultry
+172833,Rich Fish
+172833,Soft Cheese
+172833,Spicy Food
+172833,Sweet Dessert
+172861,Beef
+172861,Game Meat
+172861,Hard Cheese
+172861,Lamb
+172861,Maturated Cheese
+172861,Pork
+172861,Poultry
+172861,Shellfish
+172861,Soft Cheese
+172861,Spicy Food
+173112,Beef
+173112,Game Meat
+173112,Lamb
+173112,Poultry
+173112,Spicy Food
+173232,Game Meat
+173232,Poultry
+173289,Game Meat
+173289,Poultry
+173331,Pork
+173331,Poultry
+173331,Soft Cheese
+173331,Vegetarian
+173413,Game Meat
+173413,Poultry
+173765,Pork
+173765,Poultry
+173765,Rich Fish
+173765,Spicy Food
+174121,Beef
+174121,Hard Cheese
+174121,Lamb
+174121,Maturated Cheese
+174121,Spicy Food
+174177,Beef
+174177,Lamb
+174177,Poultry
+174184,Beef
+174184,Game Meat
+174184,Lamb
+174184,Poultry
+174248,Pork
+174248,Poultry
+174248,Rich Fish
+174248,Vegetarian
+174274,Beef
+174274,Lamb
+174274,Poultry
+174323,Beef
+174323,Game Meat
+174323,Lamb
+174323,Poultry
+174330,Beef
+174330,Lamb
+174330,Poultry
+174333,Beef
+174333,Game Meat
+174333,Lamb
+174333,Poultry
+174372,Beef
+174372,Lamb
+174372,Poultry
+174403,Appetizer
+174403,Cured Meat
+174403,Pork
+174403,Poultry
+174403,Shellfish
+174403,Snack
+174466,Goat Cheese
+174466,Shellfish
+174466,Vegetarian
+174509,Beef
+174509,Lamb
+174509,Poultry
+174544,Beef
+174544,Game Meat
+174544,Lamb
+174544,Pasta
+174545,Beef
+174545,Game Meat
+174545,Lamb
+174545,Poultry
+174568,Poultry
+174568,Rich Fish
+174568,Shellfish
+174568,Sweet Dessert
+174568,Vegetarian
+174586,Poultry
+174586,Rich Fish
+174586,Shellfish
+174586,Sweet Dessert
+174651,Beef
+174651,Game Meat
+174651,Lamb
+174651,Poultry
+174682,Beef
+174682,Game Meat
+174682,Lamb
+174682,Pasta
+174682,Poultry
+174689,Beef
+174689,Game Meat
+174689,Poultry
+174689,Veal
+174800,Beef
+174800,Game Meat
+174800,Lamb
+174800,Poultry
+174867,Beef
+174867,Game Meat
+174867,Lamb
+174867,Poultry
+174901,Appetizer
+174901,Cured Meat
+174901,Pork
+174901,Poultry
+174901,Shellfish
+174901,Snack
+174906,Beef
+174906,Game Meat
+174906,Lamb
+174906,Poultry
+175454,Beef
+175454,Lamb
+175454,Poultry
+175454,Veal
+175514,Beef
+175514,Lamb
+175514,Poultry
+175540,Pork
+175540,Poultry
+175540,Rich Fish
+175540,Vegetarian
+175542,Beef
+175542,Game Meat
+175542,Poultry
+175542,Veal
+175550,Beef
+175550,Lamb
+175550,Poultry
+175682,Appetizer
+175682,Cured Meat
+175682,Pork
+175682,Poultry
+175682,Shellfish
+175682,Snack
+175684,Lean Fish
+175684,Pasta
+175684,Pork
+175684,Shellfish
+175701,Beef
+175701,Hard Cheese
+175701,Maturated Cheese
+175704,Goat Cheese
+175704,Shellfish
+175704,Vegetarian
+175754,Beef
+175754,Game Meat
+175754,Lamb
+175754,Pasta
+175814,Beef
+175814,Lamb
+175814,Poultry
+175840,Beef
+175840,Cured Meat
+175840,Lamb
+175840,Poultry
+175840,Veal
+175908,Beef
+175908,Game Meat
+175908,Poultry
+175908,Veal
+176059,Beef
+176059,Hard Cheese
+176059,Lamb
+176059,Maturated Cheese
+176059,Spicy Food
+176060,Pork
+176060,Poultry
+176060,Rich Fish
+176060,Vegetarian
+176112,Pork
+176112,Poultry
+176112,Rich Fish
+176112,Shellfish
+176112,Sweet Dessert
+176112,Vegetarian
+176135,Pork
+176135,Poultry
+176135,Rich Fish
+176135,Vegetarian
+176205,Cured Meat
+176205,Mushrooms
+176205,Pork
+176205,Spicy Food
+176251,Poultry
+176251,Rich Fish
+176251,Shellfish
+176251,Sweet Dessert
+176262,Pork
+176262,Poultry
+176262,Rich Fish
+176262,Vegetarian
+176380,Pork
+176380,Poultry
+176380,Rich Fish
+176380,Vegetarian
+176430,Pork
+176430,Shellfish
+176591,Pork
+176591,Poultry
+176591,Rich Fish
+176591,Vegetarian
+177418,Beef
+177418,Hard Cheese
+177418,Lamb
+177418,Maturated Cheese
+177418,Spicy Food
+178374,Beef
+178374,Hard Cheese
+178374,Lamb
+178374,Maturated Cheese
+178374,Spicy Food
+178378,Appetizer
+178378,Cured Meat
+178378,Pork
+178378,Poultry
+178378,Shellfish
+178378,Snack
+179012,Beef
+179012,Game Meat
+179012,Hard Cheese
+179012,Lamb
+179012,Maturated Cheese
+179012,Poultry
+179016,Beef
+179016,Game Meat
+179016,Hard Cheese
+179016,Lamb
+179016,Maturated Cheese
+179016,Poultry
+179021,Beef
+179021,Game Meat
+179021,Lamb
+179021,Poultry
+179024,Beef
+179024,Game Meat
+179024,Lamb
+179024,Poultry
+179027,Beef
+179027,Game Meat
+179027,Poultry
+179027,Veal
+179034,Beef
+179034,Lamb
+179034,Poultry
+179039,Cured Meat
+179039,Pork
+179039,Poultry
+179039,Shellfish
+179039,Spicy Food
+179040,Beef
+179040,Game Meat
+179040,Lamb
+179040,Poultry
+179043,Beef
+179043,Game Meat
+179043,Hard Cheese
+179043,Lamb
+179043,Maturated Cheese
+179043,Poultry
+179044,Pork
+179044,Poultry
+179044,Rich Fish
+179044,Vegetarian
+179047,Beef
+179047,Game Meat
+179047,Lamb
+179047,Poultry
+179050,Beef
+179050,Lamb
+179050,Poultry
+179050,Veal
+179053,Beef
+179053,Game Meat
+179053,Lamb
+179053,Poultry
+179054,Beef
+179054,Game Meat
+179054,Lamb
+179054,Poultry
+179058,Beef
+179058,Game Meat
+179058,Hard Cheese
+179058,Lamb
+179058,Maturated Cheese
+179058,Poultry
+179059,Beef
+179059,Game Meat
+179059,Hard Cheese
+179059,Lamb
+179059,Maturated Cheese
+179059,Poultry
+179060,Beef
+179060,Lamb
+179060,Poultry
+179060,Veal
+179061,Beef
+179061,Game Meat
+179061,Lamb
+179061,Poultry
+179063,Beef
+179063,Lamb
+179063,Poultry
+179063,Veal
+179069,Beef
+179069,Lamb
+179069,Veal
+179080,Beef
+179080,Game Meat
+179080,Hard Cheese
+179080,Lamb
+179080,Maturated Cheese
+179080,Poultry
+179084,Beef
+179084,Game Meat
+179084,Poultry
+179084,Veal
+179131,Beef
+179131,Game Meat
+179131,Lamb
+179131,Poultry
+179266,Beef
+179266,Game Meat
+179266,Poultry
+179266,Veal
+179386,Beef
+179386,Chicken
+179386,Game Meat
+179386,Veal
+179397,Appetizer
+179397,Fruit Dessert
+179397,Shellfish
+179397,Snack
+179397,Spicy Food
+179508,Appetizer
+179508,Fruit Dessert
+179508,Shellfish
+179508,Snack
+179508,Spicy Food
+179545,Beef
+179545,Game Meat
+179545,Hard Cheese
+179545,Lamb
+179545,Maturated Cheese
+179545,Poultry
+179634,Beef
+179634,Game Meat
+179634,Hard Cheese
+179634,Lamb
+179634,Maturated Cheese
+179634,Poultry
+179667,Goat Cheese
+179667,Shellfish
+179667,Vegetarian
+179690,Appetizer
+179690,Lean Fish
+179690,Shellfish
+179690,Snack
+179705,Beef
+179705,Game Meat
+179705,Poultry
+179705,Veal
+179805,Beef
+179805,Game Meat
+179805,Hard Cheese
+179805,Lamb
+179805,Maturated Cheese
+179805,Poultry
+179855,Beef
+179855,Game Meat
+179855,Hard Cheese
+179855,Lamb
+179855,Maturated Cheese
+179855,Poultry
+179958,Beef
+179958,Game Meat
+179958,Poultry
+179958,Veal
+180028,Appetizer
+180028,Cured Meat
+180028,Shellfish
+180028,Snack
+180028,Vegetarian
+180037,Beef
+180037,Lamb
+180037,Poultry
+180037,Veal
+180083,Beef
+180083,Game Meat
+180083,Hard Cheese
+180083,Lamb
+180083,Maturated Cheese
+180083,Poultry
+180089,Beef
+180089,Game Meat
+180089,Poultry
+180089,Veal
+180152,Appetizer
+180152,Fruit Dessert
+180152,Shellfish
+180152,Snack
+180152,Spicy Food
+180233,Appetizer
+180233,Lean Fish
+180233,Shellfish
+180233,Snack
+180260,Beef
+180260,Game Meat
+180260,Hard Cheese
+180260,Lamb
+180260,Maturated Cheese
+180260,Poultry
+180268,Beef
+180268,Lamb
+180268,Poultry
+180268,Veal
+180275,Pork
+180275,Poultry
+180275,Rich Fish
+180275,Vegetarian
+180300,Beef
+180300,Game Meat
+180300,Lamb
+180300,Maturated Cheese
+180330,Beef
+180330,Game Meat
+180330,Lamb
+180330,Poultry
+180360,Pork
+180360,Poultry
+180360,Rich Fish
+180360,Vegetarian
+180405,Pork
+180405,Poultry
+180405,Rich Fish
+180405,Spicy Food
+180405,Sweet Dessert
+180405,Vegetarian
+180681,Aperitif
+180681,Appetizer
+180681,Lean Fish
+180681,Shellfish
+180681,Snack
+180707,Beef
+180707,Game Meat
+180707,Lamb
+180707,Poultry
+180712,Beef
+180712,Lamb
+180712,Poultry
+180750,Game Meat
+180750,Pork
+180750,Poultry
+180750,Rich Fish
+180750,Veal
+180750,Vegetarian
+180799,Beef
+180799,Lamb
+180799,Poultry
+180799,Veal
+180923,Appetizer
+180923,Lean Fish
+180923,Shellfish
+180923,Snack
+181062,Beef
+181062,Hard Cheese
+181062,Maturated Cheese
+181199,Beef
+181199,Game Meat
+181199,Poultry
+181199,Veal
+181203,Beef
+181203,Game Meat
+181203,Poultry
+181203,Veal
+181280,Beef
+181280,Game Meat
+181280,Lamb
+181280,Poultry
+181447,Pork
+181447,Poultry
+181447,Rich Fish
+181447,Vegetarian
+181492,Beef
+181492,Game Meat
+181492,Lamb
+181492,Poultry
+181495,Cured Meat
+181495,Mushrooms
+181495,Pork
+181495,Spicy Food
+181762,Beef
+181762,Game Meat
+181762,Lamb
+181762,Poultry
+182081,Beef
+182081,Game Meat
+182081,Hard Cheese
+182081,Lamb
+182081,Maturated Cheese
+182081,Poultry
+182169,Beef
+182169,Game Meat
+182169,Hard Cheese
+182169,Lamb
+182169,Maturated Cheese
+182169,Poultry
+182277,Pork
+182277,Poultry
+182277,Rich Fish
+182277,Vegetarian
+182294,Beef
+182294,Lamb
+182294,Poultry
+182294,Veal
+182386,Pork
+182386,Poultry
+182386,Rich Fish
+182386,Vegetarian
+182711,Beef
+182711,Game Meat
+182711,Hard Cheese
+182711,Lamb
+182711,Maturated Cheese
+182711,Poultry
+182743,Beef
+182743,Lamb
+182743,Poultry
+182743,Veal
+182850,Poultry
+182850,Rich Fish
+182850,Shellfish
+182850,Soft Cheese
+182850,Spicy Food
+182850,Sweet Dessert
+182850,Vegetarian
+183184,Beef
+183184,Game Meat
+183184,Hard Cheese
+183184,Lamb
+183184,Maturated Cheese
+183184,Poultry
+183229,Beef
+183229,Game Meat
+183229,Lamb
+183229,Poultry
+183289,Game Meat
+183289,Pork
+183289,Poultry
+183289,Rich Fish
+183289,Veal
+183379,Beef
+183379,Game Meat
+183379,Hard Cheese
+183379,Lamb
+183379,Maturated Cheese
+183379,Poultry
+183463,Appetizer
+183463,Fruit Dessert
+183463,Shellfish
+183463,Snack
+183463,Spicy Food
+183479,Beef
+183479,Game Meat
+183479,Poultry
+183479,Veal
+183620,Beef
+183620,Game Meat
+183620,Poultry
+183620,Veal
+183771,Beef
+183771,Game Meat
+183771,Poultry
+183771,Veal
+183952,Beef
+183952,Game Meat
+183952,Pork
+183952,Poultry
+184116,Beef
+184116,Game Meat
+184116,Hard Cheese
+184116,Lamb
+184116,Maturated Cheese
+184116,Poultry
+184122,Beef
+184122,Lamb
+184122,Poultry
+184122,Spicy Food
+184423,Appetizer
+184423,Fruit Dessert
+184423,Shellfish
+184423,Snack
+184423,Spicy Food
+184452,Beef
+184452,Game Meat
+184452,Hard Cheese
+184452,Lamb
+184452,Maturated Cheese
+184452,Poultry
+184497,Sweet Dessert
+184532,Pork
+184532,Poultry
+184532,Rich Fish
+184532,Vegetarian
+184540,Beef
+184540,Game Meat
+184540,Hard Cheese
+184540,Lamb
+184540,Maturated Cheese
+184540,Poultry
+184541,Beef
+184541,Lamb
+184541,Veal
+184600,Beef
+184600,Lamb
+184600,Poultry
+184631,Pork
+184631,Poultry
+184631,Rich Fish
+184631,Vegetarian
+184678,Appetizer
+184678,Lean Fish
+184678,Shellfish
+184678,Snack
+184745,Beef
+184745,Game Meat
+184745,Hard Cheese
+184745,Lamb
+184745,Maturated Cheese
+184745,Poultry
+184814,Beef
+184814,Lamb
+184814,Poultry
+184814,Veal
+184822,Beef
+184822,Game Meat
+184822,Poultry
+184822,Veal
+184870,Pork
+184870,Poultry
+184870,Rich Fish
+184870,Spicy Food
+184870,Sweet Dessert
+184870,Vegetarian
+185009,Beef
+185009,Game Meat
+185009,Poultry
+185009,Veal
+185198,Pork
+185198,Poultry
+185198,Rich Fish
+185198,Spicy Food
+185198,Sweet Dessert
+185198,Vegetarian
+185244,Beef
+185244,Lamb
+185244,Veal
+185248,Pork
+185248,Poultry
+185248,Rich Fish
+185248,Vegetarian
+185481,Beef
+185481,Game Meat
+185481,Lamb
+185481,Poultry
+185744,Pork
+185744,Poultry
+185744,Rich Fish
+185744,Spicy Food
+185744,Sweet Dessert
+185744,Vegetarian
+185866,Goat Cheese
+185866,Poultry
+185866,Rich Fish
+185866,Salad
+185866,Shellfish
+185917,Pork
+185917,Poultry
+185917,Rich Fish
+185917,Vegetarian
+186079,Beef
+186079,Game Meat
+186079,Lamb
+186079,Poultry
+186079,Spicy Food
+186159,Beef
+186159,Hard Cheese
+186159,Lamb
+186159,Maturated Cheese
+186159,Spicy Food
+186843,Beef
+186843,Chicken
+186843,Game Meat
+186843,Veal
+187359,Beef
+187359,Game Meat
+187359,Hard Cheese
+187359,Lamb
+187359,Maturated Cheese
+187681,Goat Cheese
+187681,Shellfish
+187681,Vegetarian
+187963,Cake
+187963,Fruit
+187963,Soft Cheese
+187963,Sweet Dessert
+188120,Appetizer
+188120,Cured Meat
+188120,Hard Cheese
+188120,Maturated Cheese
+188120,Snack
+188472,Beef
+188472,Chicken
+188472,Game Meat
+188472,Maturated Cheese
+188472,Veal
+189080,Appetizer
+189080,Lean Fish
+189080,Shellfish
+189080,Snack
+189939,Fruit Dessert
+189939,Lean Fish
+189939,Shellfish
+190485,Rich Fish
+190485,Shellfish
+190485,Vegetarian
+190621,Beef
+190621,Game Meat
+190621,Hard Cheese
+190621,Lamb
+190621,Maturated Cheese
+190621,Veal
+191270,Game Meat
+191270,Pork
+191270,Poultry
+191270,Rich Fish
+191270,Veal
+192337,Cured Meat
+192337,Pork
+192337,Poultry
+192337,Shellfish
+192337,Spicy Food
+192341,Beef
+192341,Game Meat
+192341,Lamb
+192356,Pork
+192356,Poultry
+192356,Rich Fish
+192356,Vegetarian
+192359,Pork
+192359,Poultry
+192359,Rich Fish
+192359,Soft Cheese
+192359,Spicy Food
+192359,Sweet Dessert
+192359,Vegetarian
+192385,Beef
+192385,Game Meat
+192385,Poultry
+192385,Veal
+192413,Beef
+192413,Game Meat
+192413,Lamb
+192489,Beef
+192489,Game Meat
+192489,Poultry
+192489,Veal
+192497,Pork
+192497,Poultry
+192497,Rich Fish
+192497,Vegetarian
+192503,Beef
+192503,Game Meat
+192503,Lamb
+192503,Poultry
+192515,Cold Cuts
+192515,Goat Cheese
+192515,Veal
+192560,Soft Cheese
+192560,Sweet Dessert
+192584,Beef
+192584,Game Meat
+192584,Pork
+192584,Poultry
+192597,Beef
+192597,Lamb
+192597,Veal
+192645,Soft Cheese
+192645,Sweet Dessert
+192666,Soft Cheese
+192666,Sweet Dessert
+192711,Cured Meat
+192711,Pork
+192711,Poultry
+192711,Shellfish
+192711,Spicy Food
+192749,Soft Cheese
+192749,Sweet Dessert
+192782,Beef
+192782,Game Meat
+192782,Pork
+192782,Poultry
+192782,Soft Cheese
+193031,Beef
+193031,Game Meat
+193031,Poultry
+193031,Veal
+193172,Fruit Dessert
+193172,Lean Fish
+193172,Shellfish
+193203,Game Meat
+193203,Pork
+193203,Poultry
+193203,Shellfish
+193203,Soft Cheese
+193203,Spicy Food
+193214,Beef
+193214,Game Meat
+193214,Lamb
+193214,Poultry
+193263,Beef
+193263,Goat Cheese
+193263,Hard Cheese
+193263,Lamb
+193263,Maturated Cheese
+193263,Pork
+193263,Spicy Food
+193347,Beef
+193347,Lamb
+193347,Poultry
+193347,Spicy Food
+193349,Beef
+193349,Game Meat
+193349,Hard Cheese
+193349,Lamb
+193349,Maturated Cheese
+193349,Pork
+193349,Spicy Food
+193352,Beef
+193352,Game Meat
+193352,Lamb
+193352,Pork
+193352,Spicy Food
+193371,Appetizer
+193371,Lean Fish
+193371,Pasta
+193371,Snack
+193371,Vegetarian
+193478,Beef
+193478,Lamb
+193478,Poultry
+193478,Spicy Food
+193482,Goat Cheese
+193482,Shellfish
+193482,Vegetarian
+193483,Goat Cheese
+193483,Shellfish
+193483,Vegetarian
+193484,Goat Cheese
+193484,Shellfish
+193484,Vegetarian
+193485,Goat Cheese
+193485,Shellfish
+193485,Vegetarian
+193486,Goat Cheese
+193486,Shellfish
+193486,Vegetarian
+193487,Goat Cheese
+193487,Shellfish
+193487,Vegetarian
+193488,Beef
+193488,Game Meat
+193488,Poultry
+193488,Veal
+193489,Goat Cheese
+193489,Shellfish
+193489,Vegetarian
+193494,Goat Cheese
+193494,Shellfish
+193494,Vegetarian
+193499,Goat Cheese
+193499,Shellfish
+193499,Vegetarian
+193530,Goat Cheese
+193530,Shellfish
+193530,Vegetarian
+193552,Blue Cheese
+193552,Hard Cheese
+193552,Lamb
+193552,Maturated Cheese
+193552,Mushrooms
+193552,Pork
+193552,Rich Fish
+193580,Cured Meat
+193580,Lean Fish
+193580,Pork
+193580,Poultry
+193580,Vegetarian
+193598,Lean Fish
+193598,Shellfish
+193699,Beef
+193699,Lamb
+193699,Poultry
+193719,Spicy Food
+193719,Sweet Dessert
+193731,Hard Cheese
+193731,Lean Fish
+193731,Maturated Cheese
+193731,Pasta
+193731,Poultry
+193731,Vegetarian
+193764,Beef
+193764,Lamb
+193764,Poultry
+193764,Spicy Food
+193765,Blue Cheese
+193765,Fruit Dessert
+193775,Beef
+193775,Game Meat
+193775,Lamb
+193775,Pork
+193775,Poultry
+193775,Soft Cheese
+193775,Spicy Food
+193783,Beef
+193783,Lamb
+193783,Poultry
+193783,Spicy Food
+193835,Lean Fish
+193835,Shellfish
+193855,Rich Fish
+193855,Shellfish
+193855,Vegetarian
+193856,Beef
+193856,Game Meat
+193856,Hard Cheese
+193856,Lamb
+193856,Maturated Cheese
+193856,Poultry
+193910,Rich Fish
+193910,Shellfish
+193910,Vegetarian
+193914,Pork
+193914,Poultry
+193914,Rich Fish
+193914,Vegetarian
+193941,Beef
+193941,Game Meat
+193941,Hard Cheese
+193941,Lamb
+193941,Maturated Cheese
+193941,Poultry
+194093,Cured Meat
+194093,Lean Fish
+194093,Pork
+194093,Poultry
+194093,Vegetarian
+194113,Beef
+194113,Game Meat
+194113,Hard Cheese
+194113,Lamb
+194113,Maturated Cheese
+194113,Poultry
+194113,Spicy Food
+194117,Beef
+194117,Hard Cheese
+194117,Lamb
+194117,Maturated Cheese
+194117,Spicy Food
+194299,Beef
+194299,Lamb
+194341,Beef
+194341,Game Meat
+194341,Lamb
+194341,Pork
+194341,Spicy Food
+194479,Lean Fish
+194479,Shellfish
+194594,Blue Cheese
+194594,Sweet Dessert
+194674,Blue Cheese
+194674,Sweet Dessert
+194769,Blue Cheese
+194769,Sweet Dessert
+194776,Lean Fish
+194776,Shellfish
+194820,Beef
+194820,Hard Cheese
+194820,Lamb
+194820,Maturated Cheese
+194820,Spicy Food
+194848,Beef
+194848,Pasta
+194848,Poultry
+194848,Veal
+194946,Beef
+194946,Game Meat
+194946,Poultry
+194946,Veal
+195049,Beef
+195049,Pasta
+195049,Poultry
+195049,Veal
+195069,Beef
+195069,Game Meat
+195069,Lamb
+195069,Poultry
+195170,Beef
+195170,Game Meat
+195170,Poultry
+195170,Veal
+195262,Appetizer
+195262,Fruit Dessert
+195262,Shellfish
+195262,Snack
+195262,Spicy Food
+195263,Beef
+195263,Game Meat
+195263,Lamb
+195263,Poultry
+195300,Beef
+195300,Game Meat
+195300,Lamb
+195300,Pork
+195407,Beef
+195407,Game Meat
+195407,Poultry
+195407,Veal
+195459,Beef
+195459,Game Meat
+195459,Lamb
+195459,Poultry
+195476,Appetizer
+195476,Rich Fish
+195476,Shellfish
+195476,Snack
+195548,Beef
+195548,Game Meat
+195548,Lamb
+195548,Poultry
+195560,Beef
+195560,Hard Cheese
+195560,Lamb
+195560,Maturated Cheese
+195560,Spicy Food
+195607,Maturated Cheese
+195607,Salad
+195607,Seafood
+195607,Shellfish
+195646,Game Meat
+195646,Pork
+195646,Poultry
+195646,Rich Fish
+195646,Veal
+195646,Vegetarian
+195679,Beef
+195679,Game Meat
+195679,Hard Cheese
+195679,Lamb
+195679,Maturated Cheese
+195679,Poultry
+195679,Spicy Food
+195821,Cured Meat
+195821,Lean Fish
+195821,Pork
+195821,Poultry
+195821,Vegetarian
+195831,Beef
+195831,Lamb
+195831,Poultry
+195831,Spicy Food
+195869,Beef
+195869,Game Meat
+195869,Lamb
+195882,Beef
+195882,Game Meat
+195939,Poultry
+195939,Rich Fish
+195939,Shellfish
+195939,Sweet Dessert
+195958,Beef
+195958,Pasta
+195958,Poultry
+195958,Veal
+196087,Goat Cheese
+196087,Lean Fish
+196087,Pork
+196087,Rich Fish
+196087,Shellfish
+196087,Soft Cheese
+196087,Vegetarian
+196091,Blue Cheese
+196091,Sweet Dessert
+196197,Cured Meat
+196197,Pork
+196197,Poultry
+196197,Shellfish
+196197,Spicy Food
+196249,Pork
+196249,Poultry
+196249,Rich Fish
+196249,Vegetarian
+196255,Cured Meat
+196255,Hard Cheese
+196255,Lean Fish
+196255,Maturated Cheese
+196255,Pasta
+196255,Shellfish
+196273,Beef
+196273,Game Meat
+196313,Pork
+196313,Poultry
+196313,Rich Fish
+196313,Vegetarian
+196323,Rich Fish
+196323,Shellfish
+196323,Vegetarian
+196531,Blue Cheese
+196531,Sweet Dessert
+196602,Blue Cheese
+196602,Hard Cheese
+196602,Lamb
+196602,Maturated Cheese
+196602,Pork
+196626,Beef
+196626,Hard Cheese
+196626,Lamb
+196626,Maturated Cheese
+196626,Spicy Food
+196663,Cured Meat
+196663,Lean Fish
+196663,Pork
+196663,Poultry
+196663,Vegetarian
+196687,Appetizer
+196687,Cured Meat
+196687,Lean Fish
+196687,Pasta
+196687,Snack
+196687,Vegetarian
+196710,Game Meat
+196710,Pork
+196710,Poultry
+196710,Rich Fish
+196710,Veal
+196718,Appetizer
+196718,Lean Fish
+196718,Shellfish
+196718,Snack
+196838,Blue Cheese
+196838,Lean Fish
+196838,Poultry
+196838,Shellfish
+196894,Beef
+196894,Game Meat
+196920,Beef
+196920,Lamb
+196920,Poultry
+196920,Spicy Food
+196946,Game Meat
+196946,Pork
+196946,Poultry
+196946,Rich Fish
+196946,Veal
+196988,Beef
+196988,Lamb
+196988,Poultry
+196988,Spicy Food
+197511,Game Meat
+197511,Pork
+197511,Poultry
+197511,Rich Fish
+197511,Veal
+197580,Beef
+197580,Hard Cheese
+197580,Maturated Cheese
+197673,Beef
+197673,Game Meat
+197673,Lamb
+197701,Goat Cheese
+197701,Shellfish
+197701,Vegetarian
+197934,Cured Meat
+197934,Pork
+197934,Poultry
+197934,Shellfish
+197934,Spicy Food
+198014,Pork
+198014,Poultry
+198014,Rich Fish
+198014,Vegetarian
+198061,Cured Meat
+198061,Hard Cheese
+198061,Lean Fish
+198061,Maturated Cheese
+198061,Pasta
+198061,Shellfish
+198088,Beef
+198088,Game Meat
+198088,Pork
+198088,Poultry
+198088,Soft Cheese
+198090,Game Meat
+198090,Pork
+198090,Poultry
+198090,Rich Fish
+198090,Veal
+198479,Appetizer
+198479,Lean Fish
+198479,Poultry
+198479,Soft Cheese
+198580,Mushrooms
+198580,Pork
+198580,Spicy Food
+198580,Vegetarian
+198885,Appetizer
+198885,Lean Fish
+198885,Poultry
+198885,Soft Cheese
+199204,Cured Meat
+199204,Pork
+199204,Poultry
+199204,Shellfish
+199204,Spicy Food
+199306,Pork
+199306,Poultry
+199306,Rich Fish
+199306,Spicy Food
+199306,Sweet Dessert
+199306,Vegetarian
+199360,Cured Meat
+199360,Lean Fish
+199360,Pork
+199360,Poultry
+199360,Vegetarian
+199408,Cured Meat
+199408,Hard Cheese
+199408,Lean Fish
+199408,Maturated Cheese
+199408,Pasta
+199408,Shellfish
+199481,Beef
+199481,Game Meat
+199481,Lamb
+199533,Pork
+199533,Poultry
+199533,Rich Fish
+199533,Vegetarian
+199885,Cured Meat
+199885,Lean Fish
+199885,Pork
+199885,Poultry
+199885,Vegetarian
+200139,Beef
+200139,Hard Cheese
+200139,Lamb
+200139,Maturated Cheese
+200139,Spicy Food

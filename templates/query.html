@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Query {{ number }}</h1>
+
+<h2>Pergunta</h2>
+<p>{{ question }}</p>
+
+<h2>Query SQL</h2>
+<pre><code>{{ query }}</code></pre>
+
+<h2>Resultado ({{ rows|length }})</h2>
+{% if rows %}
+<table>
+  <tr>
+    {% for column in columns %}
+    <th>{{ column }}</th>
+    {% endfor %}
+  </tr>
+  {% for row in rows %}
+  <tr>
+    {% for value in row %}
+    <td>{{ value }}</td>
+    {% endfor %}
+  </tr>
+  {% endfor %}
+</table>
+{% else %}
+<p>A query não devolveu resultados.</p>
+{% endif %}
+
+<p><a href="{{ url_for('list_queries') }}">Voltar às 10 queries</a></p>
+{% endblock %}

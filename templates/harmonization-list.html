@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Pratos</h1>
+
+<p>Número de pratos: {{ dishes|length }}</p>
+
+<table>
+  <tr>
+    <th>Prato</th>
+    <th>Vinhos</th>
+  </tr>
+  {% for d in dishes %}
+  <tr>
+    <td><a href="/HARMONIZATION/{{ d.Harmonization|urlencode }}">{{ d.Harmonization }}</a></td>
+    <td>{{ d.n }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

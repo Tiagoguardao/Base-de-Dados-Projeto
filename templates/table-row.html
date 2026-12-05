@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>{{ title }}: {{ primary_key }}</h1>
+
+<p>Tabela {{ database_table }}</p>
+
+<table>
+  <tr>
+    {% for column in columns %}
+    <th>{{ column }}</th>
+    {% endfor %}
+  </tr>
+  <tr>
+    {% for cell in row %}
+    <td>
+      {% if cell.target_table %}
+      <a href="{{ url_for('get_table_row', table_name=cell.target_table, primary_key=cell.target_key) }}">{{ cell.value }}</a>
+      {% elif cell.value is none %}
+      NULL
+      {% else %}
+      {{ cell.value }}
+      {% endif %}
+    </td>
+    {% endfor %}
+  </tr>
+</table>
+
+<p><a href="{{ url_for('list_table', table_name=table_name) }}">Voltar à tabela {{ database_table }}</a></p>
+{% endblock %}
