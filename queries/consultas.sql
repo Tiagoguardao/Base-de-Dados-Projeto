@@ -1,6 +1,7 @@
 -- 1. Listagem simples
 -- Apresente o código e o nome de todos os países, ordenados alfabeticamente
 -- pelo nome do país.
+-- Ligação: CODIGO (e PAIS) -> /countries/<code>
 SELECT Code AS CODIGO,
        Country AS PAIS
 FROM COUNTRY
@@ -11,8 +12,10 @@ ORDER BY Country;
 -- Quais são os vinhos tintos com teor alcoólico entre 14% e 15%, inclusive?
 -- Apresente o nome e o ABV, ordenados primeiro por ABV de forma decrescente
 -- e depois pelo nome do vinho.
+-- Ligação: WineID (VINHO) -> /wines/<id>
 SELECT WineName AS VINHO,
-       ABV
+       ABV,
+       WineID
 FROM WINE
 WHERE Type = 'Red'
   AND ABV BETWEEN 14 AND 15
@@ -22,10 +25,16 @@ ORDER BY ABV DESC, WineName;
 -- 3. Junção de quatro tabelas
 -- Quais são os vinhos produzidos em Portugal? Apresente o nome do vinho,
 -- a adega, a região e o ABV. Ordene por região e depois pelo nome do vinho.
+-- Ligações: WineID (VINHO) -> /wines/<id>,
+-- WineryID (ADEGA) -> /wineries/<id>,
+-- RegionID (REGIAO) -> /regions/<id>
 SELECT w.WineName AS VINHO,
        wy.WineryName AS ADEGA,
        r.RegionName AS REGIAO,
-       w.ABV
+       w.ABV,
+       w.WineID,
+       wy.WineryID,
+       r.RegionID
 FROM WINE AS w
 JOIN WINERY AS wy ON wy.WineryID = w.WineryID
 JOIN REGION AS r ON r.RegionID = w.RegionID
@@ -38,14 +47,18 @@ ORDER BY r.RegionName, w.WineName;
 -- Quais são os vinhos feitos com Cabernet Sauvignon e recomendados para
 -- acompanhar Beef? Apresente, sem repetições, o vinho e a respetiva adega,
 -- ordenados pelo nome do vinho e da adega.
+-- Ligações: WineID (VINHO) -> /wines/<id>,
+-- WineryID (ADEGA) -> /wineries/<id>
 SELECT DISTINCT w.WineName AS VINHO,
-                wy.WineryName AS ADEGA
+                wy.WineryName AS ADEGA,
+                w.WineID,
+                wy.WineryID
 FROM WINE AS w
 JOIN WINERY AS wy ON wy.WineryID = w.WineryID
-JOIN WINE_GRAPE AS wg ON wg.WineID = w.WineID
-JOIN WINE_HARMONIZATION AS wh ON wh.WineID = w.WineID
-WHERE wg.Grape = 'Cabernet Sauvignon'
-  AND wh.Harmonization = 'Beef'
+JOIN "WINE-GRAPE" AS wg ON wg.WineID = w.WineID
+JOIN "WINE-HARMONIZATION" AS wh ON wh.WineID = w.WineID
+WHERE wg.Grapes = 'Cabernet Sauvignon'
+  AND wh.Harmonize = 'Beef'
 ORDER BY w.WineName, wy.WineryName;
 
 
@@ -53,9 +66,11 @@ ORDER BY w.WineName, wy.WineryName;
 -- Para cada país com pelo menos 20 vinhos, apresente o país, o número de
 -- vinhos (NUM_VINHOS) e o ABV médio arredondado a duas casas decimais
 -- (ABV_MEDIO). Ordene por número de vinhos decrescente e depois por país.
+-- Ligação: Code (PAIS) -> /countries/<code>
 SELECT c.Country AS PAIS,
        COUNT(*) AS NUM_VINHOS,
-       ROUND(AVG(w.ABV), 2) AS ABV_MEDIO
+       ROUND(AVG(w.ABV), 2) AS ABV_MEDIO,
+       c.Code
 FROM COUNTRY AS c
 JOIN REGION AS r ON r.Code = c.Code
 JOIN WINE AS w ON w.RegionID = r.RegionID
@@ -69,20 +84,23 @@ ORDER BY NUM_VINHOS DESC, c.Country;
 -- o número de vinhos distintos (NUM_VINHOS) e o ABV médio desses vinhos
 -- (ABV_MEDIO), arredondado a duas casas decimais. Ordene por número de vinhos
 -- decrescente e depois por casta.
-SELECT wg.Grape AS CASTA,
+-- Ligação: CASTA (chave e nome visível) -> /grapes/<name>
+SELECT wg.Grapes AS CASTA,
        COUNT(DISTINCT wg.WineID) AS NUM_VINHOS,
        ROUND(AVG(w.ABV), 2) AS ABV_MEDIO
-FROM WINE_GRAPE AS wg
+FROM "WINE-GRAPE" AS wg
 JOIN WINE AS w ON w.WineID = wg.WineID
-GROUP BY wg.Grape
+GROUP BY wg.Grapes
 HAVING COUNT(DISTINCT wg.WineID) >= 20
-ORDER BY NUM_VINHOS DESC, wg.Grape;
+ORDER BY NUM_VINHOS DESC, wg.Grapes;
 
 
 -- 7. Ausência de registos relacionados
 -- Quais são os países que não têm nenhum vinho do tipo Sparkling?
 -- Apresente o nome dos países por ordem alfabética.
-SELECT c.Country AS PAIS
+-- Ligação: Code (PAIS) -> /countries/<code>
+SELECT c.Country AS PAIS,
+       c.Code
 FROM COUNTRY AS c
 WHERE NOT EXISTS (
     SELECT 1
@@ -98,6 +116,7 @@ ORDER BY c.Country;
 -- Quais são as adegas cujo número de vinhos é superior à média do número de
 -- vinhos por adega? Apresente a adega e o número de vinhos (NUM_VINHOS),
 -- ordenados por número decrescente e depois pelo nome da adega.
+-- Ligação: WineryID (ADEGA) -> /wineries/<id>
 WITH VINHOS_POR_ADEGA AS (
     SELECT WineryID,
            COUNT(*) AS NUM_VINHOS
@@ -105,7 +124,8 @@ WITH VINHOS_POR_ADEGA AS (
     GROUP BY WineryID
 )
 SELECT wy.WineryName AS ADEGA,
-       v.NUM_VINHOS
+       v.NUM_VINHOS,
+       wy.WineryID
 FROM VINHOS_POR_ADEGA AS v
 JOIN WINERY AS wy ON wy.WineryID = v.WineryID
 WHERE v.NUM_VINHOS > (
@@ -118,14 +138,18 @@ ORDER BY v.NUM_VINHOS DESC, wy.WineryName;
 -- 9. Quantificação universal sobre um conjunto de valores
 -- Quais são os vinhos recomendados para acompanhar simultaneamente Beef,
 -- Lamb e Poultry? Apresente o vinho e a adega, ordenados pelo vinho e adega.
+-- Ligações: WineID (VINHO) -> /wines/<id>,
+-- WineryID (ADEGA) -> /wineries/<id>
 SELECT w.WineName AS VINHO,
-       wy.WineryName AS ADEGA
+       wy.WineryName AS ADEGA,
+       w.WineID,
+       wy.WineryID
 FROM WINE AS w
 JOIN WINERY AS wy ON wy.WineryID = w.WineryID
-JOIN WINE_HARMONIZATION AS wh ON wh.WineID = w.WineID
-WHERE wh.Harmonization IN ('Beef', 'Lamb', 'Poultry')
+JOIN "WINE-HARMONIZATION" AS wh ON wh.WineID = w.WineID
+WHERE wh.Harmonize IN ('Beef', 'Lamb', 'Poultry')
 GROUP BY w.WineID, w.WineName, wy.WineryName
-HAVING COUNT(DISTINCT wh.Harmonization) = 3
+HAVING COUNT(DISTINCT wh.Harmonize) = 3
 ORDER BY w.WineName, wy.WineryName;
 
 
@@ -135,11 +159,21 @@ ORDER BY w.WineName, wy.WineryName;
 -- mesmo conjunto de castas e exatamente o mesmo conjunto de harmonizações.
 -- Cada par deve aparecer apenas uma vez. Apresente país, vinhos e adegas,
 -- ordenados pelo país e pelos nomes dos vinhos.
+-- Ligações: Code (PAIS) -> /countries/<code>,
+-- WineID_1 (VINHO_1) -> /wines/<id>,
+-- WineryID_1 (ADEGA_1) -> /wineries/<id>,
+-- WineID_2 (VINHO_2) -> /wines/<id>,
+-- WineryID_2 (ADEGA_2) -> /wineries/<id>
 SELECT c1.Country AS PAIS,
        w1.WineName AS VINHO_1,
        wy1.WineryName AS ADEGA_1,
        w2.WineName AS VINHO_2,
-       wy2.WineryName AS ADEGA_2
+       wy2.WineryName AS ADEGA_2,
+       c1.Code,
+       w1.WineID AS WineID_1,
+       wy1.WineryID AS WineryID_1,
+       w2.WineID AS WineID_2,
+       wy2.WineryID AS WineryID_2
 FROM WINE AS w1
 JOIN WINE AS w2 ON w1.WineID < w2.WineID
 JOIN REGION AS r1 ON r1.RegionID = w1.RegionID
@@ -156,46 +190,46 @@ WHERE w1.WineryID <> w2.WineryID
   AND w1.ABV = w2.ABV
   AND NOT EXISTS (
       SELECT 1
-      FROM WINE_GRAPE AS g1
+      FROM "WINE-GRAPE" AS g1
       WHERE g1.WineID = w1.WineID
         AND NOT EXISTS (
             SELECT 1
-            FROM WINE_GRAPE AS g2
+            FROM "WINE-GRAPE" AS g2
             WHERE g2.WineID = w2.WineID
-              AND g2.Grape = g1.Grape
+              AND g2.Grapes = g1.Grapes
         )
   )
   AND NOT EXISTS (
       SELECT 1
-      FROM WINE_GRAPE AS g2
+      FROM "WINE-GRAPE" AS g2
       WHERE g2.WineID = w2.WineID
         AND NOT EXISTS (
             SELECT 1
-            FROM WINE_GRAPE AS g1
+            FROM "WINE-GRAPE" AS g1
             WHERE g1.WineID = w1.WineID
-              AND g1.Grape = g2.Grape
+              AND g1.Grapes = g2.Grapes
         )
   )
   AND NOT EXISTS (
       SELECT 1
-      FROM WINE_HARMONIZATION AS h1
+      FROM "WINE-HARMONIZATION" AS h1
       WHERE h1.WineID = w1.WineID
         AND NOT EXISTS (
             SELECT 1
-            FROM WINE_HARMONIZATION AS h2
+            FROM "WINE-HARMONIZATION" AS h2
             WHERE h2.WineID = w2.WineID
-              AND h2.Harmonization = h1.Harmonization
+              AND h2.Harmonize = h1.Harmonize
         )
   )
   AND NOT EXISTS (
       SELECT 1
-      FROM WINE_HARMONIZATION AS h2
+      FROM "WINE-HARMONIZATION" AS h2
       WHERE h2.WineID = w2.WineID
         AND NOT EXISTS (
             SELECT 1
-            FROM WINE_HARMONIZATION AS h1
+            FROM "WINE-HARMONIZATION" AS h1
             WHERE h1.WineID = w1.WineID
-              AND h1.Harmonization = h2.Harmonization
+              AND h1.Harmonize = h2.Harmonize
         )
   )
 ORDER BY c1.Country, w1.WineName, w2.WineName;
