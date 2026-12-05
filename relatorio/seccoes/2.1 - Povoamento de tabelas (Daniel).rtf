@@ -9,12 +9,12 @@
 
 \f0\fs26 \cf0 \
 \pard\pardeftab560\slleading20\pardirnatural\partightenfactor0
-\cf0 Relativamente ao CSV, o CSV tem uma linha por vinho (1007 vinhos, 17 colunas). Para passar para tabelas, era preciso resolver dois problemas. As colunas grapes, harmonize e vintages guardavam listas numa s\'f3 c\'e9lula o que vai contra a 1\'baforma normal pois uma bd s\'f3 poder ter um valor, e o pa\'eds, a regi\'e3o e o produtor repetiam-se em todas as linhas.\uc0\u8232 Para limpar o CSV temos de usar o script clean_data.py onde basicamente converte o texto de cada lista numa true list onde os elementos ficam separados e isso vai fazer com que fique apenas um item por linha, e com isto vai guardar apenas uma vez os elementos repetidos dentro da mesma linha\
-uma coisa importante \'e9 que ele descarta o valor N.V na tabela vintages, isto \'e9, vinhos sem data vintage(s\'e3o 98 no total), isto pode acontecer porque \'e9 uma coluna num\'e9rica e faz parte da chave prim\'e1ria\
+\cf0 Relativamente ao TSV, o TSV tem uma linha por vinho (1007 vinhos, 17 colunas). Para passar para tabelas, era preciso resolver dois problemas. As colunas grapes, harmonize e vintages guardavam listas numa s\'f3 c\'e9lula o que vai contra a 1\'baforma normal pois uma bd s\'f3 poder ter um valor, e o pa\'eds, a regi\'e3o e o produtor repetiam-se em todas as linhas.\uc0\u8232 Para limpar o TSV temos de usar o script data/build_database.py onde basicamente converte o texto de cada lista numa true list onde os elementos ficam separados e isso vai fazer com que fique apenas um item por linha, e com isto vai guardar apenas uma vez os elementos repetidos dentro da mesma linha\
+uma coisa importante \'e9 que ele mant\'e9m o valor N.V. na tabela VINTAGE, isto \'e9, vinhos sem data vintage (ocorre em 98 vinhos). A coluna Vintages faz parte da chave prim\'e1ria e \'e9 TEXT no data/schema.sql para guardar os anos e N.V.\
 relativamente ao texto os espa\'e7os no in\'edcio e no fim s\'e3o retirados, um website em falta fica vazio e na bd passa a NULL\uc0\u8232 \
-Relativamente \'e0 convers\'e3o de tabelas. Os dados repetidos(pa\'eds, regi\'e3o e produtor) passam para as suas pr\'f3prias tabelas, e a tabela wine fica s\'f3 com os IDs da regi\'e3o e do produtor. Cada  lista separada d\'e1 uma tabela de liga\'e7\'e3o: wine_grape, wine_harmonization, vintage. Os valores distintos de castas e pratos formam grape e harmonization. O scrip escreve um CSV por tabela (9 no total).\
-O schema.sql cria a bd SQLite vazia, com chaves prim\'e1rias e externas, e os CSV v\'e3o ser todos importados por ordem das tabelas, de modo a que n\'e3o haja problema com as chaves externas.\
-A tabela wine ficou com 1007 linhas, nenhum item das listas se perdeu(dos 30251 anos de vintage apenas 98 ficaram de fora que s\'e3o os N.V(non-vintage)) e o PRAGMA foreign_key_check n\'e3o devolveu nenhum erro\uc0\u8232 \u8232 \
+Relativamente \'e0 convers\'e3o de tabelas. Os dados repetidos(pa\'eds, regi\'e3o e produtor) passam para as suas pr\'f3prias tabelas, e a tabela WINE fica s\'f3 com os IDs da regi\'e3o e do produtor. Cada  lista separada d\'e1 uma tabela: WINE-GRAPE e WINE-HARMONIZATION s\'e3o tabelas de liga\'e7\'e3o, e as colheitas ficam em VINTAGE. Os valores distintos de castas e pratos formam GRAPE e HARMONIZATION. O scrip escreve um CSV por tabela (9 no total).\
+O data/build_database.py cria a bd SQLite a entregar (data/Wines.db). Usa o data/schema.sql para criar as tabelas com chaves prim\'e1rias e externas. Depois preenche as tabelas diretamente a partir dos dados limpos em mem\'f3ria, por ordem das tabelas, de modo a que n\'e3o haja problema com as chaves externas.\
+A tabela WINE ficou com 1007 linhas, nenhum item das listas se perdeu (os 30 251 registos da tabela VINTAGE incluem os 98 valores N.V. (non-vintage)) e o PRAGMA foreign_key_check n\'e3o devolveu nenhum erro\uc0\u8232 \u8232 \
 
 \itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
 \clvertalt \clshdrawnil \clbrdrt\brdrs\brdrw20\brdrcf2 \clbrdrl\brdrs\brdrw20\brdrcf2 \clbrdrb\brdrs\brdrw20\brdrcf2 \clbrdrr\brdrs\brdrw20\brdrcf2 \clpadt20 \clpadl100 \clpadb20 \clpadr100 \gaph\cellx4320
@@ -109,7 +109,7 @@ A tabela wine ficou com 1007 linhas, nenhum item das listas se perdeu(dos 30251 
 \f2\fs24 \cell 
 \pard\intbl\itap1\pardeftab560\slleading20\qr\partightenfactor0
 
-\f0\fs26 \cf0 30 153
+\f0\fs26 \cf0 30 251
 \f2\fs24 \cell \row
 
 \itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
@@ -117,7 +117,7 @@ A tabela wine ficou com 1007 linhas, nenhum item das listas se perdeu(dos 30251 
 \clvertalt \clshdrawnil \clbrdrt\brdrs\brdrw20\brdrcf2 \clbrdrl\brdrs\brdrw20\brdrcf2 \clbrdrb\brdrs\brdrw20\brdrcf2 \clbrdrr\brdrs\brdrw20\brdrcf2 \clpadt20 \clpadl100 \clpadb20 \clpadr100 \gaph\cellx8640
 \pard\intbl\itap1\pardeftab560\slleading20\partightenfactor0
 
-\f0\fs26 \cf0 WINE_GRAPE
+\f0\fs26 \cf0 WINE-GRAPE
 \f2\fs24 \cell 
 \pard\intbl\itap1\pardeftab560\slleading20\qr\partightenfactor0
 
@@ -129,7 +129,7 @@ A tabela wine ficou com 1007 linhas, nenhum item das listas se perdeu(dos 30251 
 \clvertalt \clshdrawnil \clbrdrt\brdrs\brdrw20\brdrcf2 \clbrdrl\brdrs\brdrw20\brdrcf2 \clbrdrb\brdrs\brdrw20\brdrcf2 \clbrdrr\brdrs\brdrw20\brdrcf2 \clpadt20 \clpadl100 \clpadb20 \clpadr100 \gaph\cellx8640
 \pard\intbl\itap1\pardeftab560\slleading20\partightenfactor0
 
-\f0\fs26 \cf0 WINE_HARMONIZATION
+\f0\fs26 \cf0 WINE-HARMONIZATION
 \f2\fs24 \cell 
 \pard\intbl\itap1\pardeftab560\slleading20\qr\partightenfactor0
 
