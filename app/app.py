@@ -18,8 +18,11 @@ def index():
 @APP.route("/wines")
 def list_wines():
     wines = db.execute("""
-        SELECT WineID, WineName, Type, ABV
+        SELECT WineID, WineName, Type, ABV,
+               WINE.WineryID, WineryName, WINE.RegionID, RegionName
         FROM WINE
+        JOIN WINERY ON WINERY.WineryID = WINE.WineryID
+        JOIN REGION ON REGION.RegionID = WINE.RegionID
         ORDER BY WineName COLLATE NOCASE, WineID
     """).fetchall()
     return render_template("wine-list.html", wines=wines)
