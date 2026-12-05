@@ -27,14 +27,14 @@ As somas SHA-256 completas estão em [`MATERIAL.sha256`](MATERIAL.sha256).
 | --- | --- | --- |
 | `Modelos/fontes/Wines- modelo ER.drawio` | Fonte editável do modelo ER | 2026-11-07 |
 | `Modelos/fontes/Wines- modelo relacional.drawio` | Fonte editável do modelo relacional | 2026-11-09 |
-| `Modelos/historico/Wines- modelo relacional-final.jpg` | Relacional com 9 tabelas (antes da validação) | 2026-11-09 |
-| `Modelos/historico/Wines- modelo ER- FINAL.jpg` | ER com GRAPE, HARMONIZATION e VINTAGE como entidades | 2026-11-10 |
-| `Modelos/historico/Wines- modelo ER- apos.jpg` | ER "após" validação: Vintages, Grapes e Harmonize como atributos multivalor | 2026-11-12 |
-| `Modelos/historico/Wines- modelo relacional- apos.jpg` | Relacional "após" validação (6 tabelas) | 2026-11-17 |
+| `Modelos/historico/Wines- modelo relacional-final.jpg` | Relacional com 9 tabelas (modelo validado) | 2026-11-09 |
+| `Modelos/historico/Wines- modelo ER- FINAL.jpg` | ER com GRAPE, HARMONIZATION e VINTAGE como entidades (modelo validado) | 2026-11-10 |
+| `Modelos/historico/Wines- modelo ER- apos.jpg` | ER "após": Vintages, Grapes e Harmonize como atributos multivalor (não usado) | 2026-11-12 |
+| `Modelos/historico/Wines- modelo relacional- apos.jpg` | Relacional "após" (6 tabelas; não usado) | 2026-11-17 |
 | `Modelos/WhatsApp Image 2026-11-12 at 18.49.54.jpeg` | Cópia recomprimida do ER "após" (já existia no repositório) | 2026-11-12 |
 | `Modelos/Wines- modelo relacional.jpg.png` | Relacional com 9 tabelas usado como referência visual | — |
 | `Modelos/X-Wines-modelo-relacional.svg` / `.png` | Relacional de 9 tabelas com os nomes de `data/schema.sql` | 2026-12-05 |
-| `relatorio/seccoes/1 - Modelação ER e Modelação Relacional (rascunho Salomé).docx` | Rascunho da secção 1 (anterior à validação; contém notas "DUVIDA") | 2026-11-09 |
+| `relatorio/seccoes/Modelação ER e Modelação Relacional.docx` | Secção 1 da Salomé, com o nome original do Drive (última versão existente) | 2026-11-09 |
 
 ## Base de dados e povoamento (Daniel)
 
