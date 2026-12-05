@@ -64,11 +64,11 @@ TABLE_COLUMNS = {
         "WineName",
         "Acidity",
     ],
-    "GRAPE": ["Grape"],
-    "HARMONIZATION": ["Harmonization"],
-    "VINTAGE": ["WineID", "Vintage"],
-    "WINE_GRAPE": ["WineID", "Grape"],
-    "WINE_HARMONIZATION": ["WineID", "Harmonization"],
+    "GRAPE": ["Grapes"],
+    "HARMONIZATION": ["Harmonizes"],
+    "VINTAGE": ["WineID", "Vintages"],
+    "WINE-GRAPE": ["WineID", "Grapes"],
+    "WINE-HARMONIZATION": ["WineID", "Harmonize"],
 }
 
 
@@ -235,26 +235,27 @@ def normalize(frame: pd.DataFrame) -> dict[str, pd.DataFrame]:
     )
 
     wine_grape = explode_list(
-        frame, "Grapes", "Grape", normalized_text_item
-    ).sort_values(["WineID", "Grape"], ignore_index=True)
+        frame, "Grapes", "Grapes", normalized_text_item
+    ).sort_values(["WineID", "Grapes"], ignore_index=True)
     grapes = (
-        wine_grape[["Grape"]]
+        wine_grape[["Grapes"]]
         .drop_duplicates()
-        .sort_values("Grape", ignore_index=True)
+        .sort_values("Grapes", ignore_index=True)
     )
 
     wine_harmonization = explode_list(
-        frame, "Harmonize", "Harmonization", normalized_text_item
-    ).sort_values(["WineID", "Harmonization"], ignore_index=True)
+        frame, "Harmonize", "Harmonize", normalized_text_item
+    ).sort_values(["WineID", "Harmonize"], ignore_index=True)
     harmonizations = (
-        wine_harmonization[["Harmonization"]]
+        wine_harmonization[["Harmonize"]]
+        .rename(columns={"Harmonize": "Harmonizes"})
         .drop_duplicates()
-        .sort_values("Harmonization", ignore_index=True)
+        .sort_values("Harmonizes", ignore_index=True)
     )
 
     vintages = explode_list(
-        frame, "Vintages", "Vintage", normalized_vintage
-    ).sort_values(["WineID", "Vintage"], ignore_index=True)
+        frame, "Vintages", "Vintages", normalized_vintage
+    ).sort_values(["WineID", "Vintages"], ignore_index=True)
 
     return {
         "COUNTRY": countries,
@@ -264,8 +265,8 @@ def normalize(frame: pd.DataFrame) -> dict[str, pd.DataFrame]:
         "GRAPE": grapes,
         "HARMONIZATION": harmonizations,
         "VINTAGE": vintages,
-        "WINE_GRAPE": wine_grape,
-        "WINE_HARMONIZATION": wine_harmonization,
+        "WINE-GRAPE": wine_grape,
+        "WINE-HARMONIZATION": wine_harmonization,
     }
 
 
@@ -307,7 +308,7 @@ def create_database(
 
             counts = {
                 table_name: connection.execute(
-                    f"SELECT COUNT(*) FROM {table_name}"
+                    f'SELECT COUNT(*) FROM "{table_name}"'
                 ).fetchone()[0]
                 for table_name in TABLE_COLUMNS
             }

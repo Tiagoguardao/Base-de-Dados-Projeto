@@ -26,8 +26,8 @@ Snapshot verified on 2026-12-05:
   - `GRAPE`: 188
   - `HARMONIZATION`: 46
   - `VINTAGE`: 30251
-  - `WINE_GRAPE`: 1584
-  - `WINE_HARMONIZATION`: 4199
+  - `"WINE-GRAPE"`: 1584
+  - `"WINE-HARMONIZATION"`: 4199
 
 Generated artifacts currently include `data/Wines.db` and the `data/csv/` directory.
 Treat these as build outputs unless a task explicitly requires committing them.
@@ -66,8 +66,8 @@ Known problems in that file:
 - It uses `csv.DictReader` with the default comma delimiter, so it does not
   correctly read `data/4-XWines/X-Wines.tsv`.
 - Its default input is the nonexistent root-level `X-Wines.csv`.
-- Its `TABLES` mapping uses stale column names such as `Winery`, `Grapes`,
-  `Harmonizes`, and `Vintages`, which do not match `data/schema.sql`.
+- Its `TABLES` mapping uses legacy link table names and legacy identifiers
+  for the winery key and the harmonization link column.
 - It discards `N.V.` values, whereas the current schema deliberately stores
   `N.V.` as a valid vintage.
 
@@ -78,25 +78,26 @@ into full agreement with `data/build_database.py` and `data/schema.sql`.
 
 The database contains these tables and relationships:
 
-- `COUNTRY(Code PK, Country)`
+- `COUNTRY(Code PK NOT NULL, Country)`
 - `REGION(RegionID PK, Code FK -> COUNTRY.Code, RegionName)`
 - `WINERY(WineryID PK, Website NULL, WineryName)`
 - `WINE(WineID PK, RegionID FK -> REGION.RegionID, WineryID FK ->
   WINERY.WineryID, ABV, Body, Type, Elaborate, WineName, Acidity)`
-- `GRAPE(Grape PK)`
-- `HARMONIZATION(Harmonization PK)`
-- `VINTAGE(WineID PK/FK -> WINE.WineID, Vintage PK)`
-- `WINE_GRAPE(WineID PK/FK -> WINE.WineID, Grape PK/FK -> GRAPE.Grape)`
-- `WINE_HARMONIZATION(WineID PK/FK -> WINE.WineID, Harmonization PK/FK ->
-  HARMONIZATION.Harmonization)`
+- `GRAPE(Grapes PK NOT NULL)`
+- `HARMONIZATION(Harmonizes PK NOT NULL)`
+- `VINTAGE(WineID PK/FK -> WINE.WineID, Vintages PK)`
+- `"WINE-GRAPE"(WineID PK/FK -> WINE.WineID, Grapes PK/FK -> GRAPE.Grapes)`
+- `"WINE-HARMONIZATION"(WineID PK/FK -> WINE.WineID, Harmonize PK/FK ->
+  HARMONIZATION.Harmonizes)`
 
-The link tables implement the many-to-many relationships. `Website` is
-nullable. `ABV` is constrained to 0 through 100. `Vintage` is text because
+The link tables implement the many-to-many relationships; SQL must quote
+`"WINE-GRAPE"` and `"WINE-HARMONIZATION"` with double quotes. `Website` is
+nullable. `ABV` is constrained to 0 through 100. `Vintages` is text because
 the source domain contains four-digit years and the special value `N.V.`.
 
 Indexes exist for foreign-key and commonly searched columns. Foreign-key
-cascades are defined from `VINTAGE`, `WINE_GRAPE`, and
-`WINE_HARMONIZATION` to `WINE`.
+cascades are defined from `VINTAGE`, `"WINE-GRAPE"`, and
+`"WINE-HARMONIZATION"` to `WINE`.
 
 ## Data cleaning and normalization rules
 
@@ -195,8 +196,8 @@ files are:
 - editable source: `Modelos/X-Wines-modelo-relacional.svg`
 - rendered image: `Modelos/X-Wines-modelo-relacional.png`
 
-The corrected names include `WINE_GRAPE`, `WINE_HARMONIZATION`, `Grape`,
-`Harmonization`, and `Vintage`, matching `data/schema.sql`.
+The diagram identifiers include `WINE-GRAPE`, `WINE-HARMONIZATION`, `Grapes`,
+`Harmonize`, `Harmonizes`, and `Vintages`, matching `data/schema.sql`.
 
 If the schema changes, update both diagram files and verify the PNG visually.
 

@@ -37,3 +37,8 @@ python3 data/build_database.py
 
 Os caminhos predefinidos do pipeline apontam para os ficheiros dentro de
 `data/`, independentemente da diretoria atual.
+
+O esquema (`data/schema.sql`) define as nove tabelas `COUNTRY`, `REGION`,
+`WINERY`, `WINE`, `VINTAGE`, `GRAPE`, `"WINE-GRAPE"`, `HARMONIZATION` e
+`"WINE-HARMONIZATION"` (em SQL, os nomes com hífen requerem aspas duplas),
+com um ficheiro CSV correspondente por tabela em `data/csv/`.
