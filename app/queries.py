@@ -143,7 +143,7 @@ QUERIES = (
         ),
     ),
     Query(
-        "Quais são as adegas cujo número de vinhos é superior à média por adega?",
+        "Quais são as adegas cujo número de vinhos é superior à média do número de vinhos por adega?",
         """
         WITH VINHOS_POR_ADEGA AS (
             SELECT WineryID,
