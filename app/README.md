@@ -16,10 +16,10 @@ distinct internal link and representative 404 responses, run
 dataset, including the individual vintage pages.
 
 - `server.py` starts Flask. `app.py` maps URLs to views, runs SQL and sends rows to Jinja.
-- `db.py` abre `Wines.db` ao lado de `app.py` em modo de leitura e fecha a
-  ligação após cada pedido. O ficheiro é uma cópia da base de dados
-  reconstruída em `data/Wines.db`.
+- `db.py` opens `Wines.db` beside `app.py` in read-only mode and closes the
+  connection after each request. The file is a copy of the rebuilt database
+  at `data/Wines.db`.
 - `templates/` contains the layout, the home page and the individual page templates. `static/style.css` styles the generated HTML.
 - Daniel's grape and dish views are integrated in `app.py`. The app retains his original route paths and links to the lowercase routes from the plan.
-- `queries.py` contém as dez interrogações finais do Diogo a partir de
-  `queries/consultas.sql`, com os parâmetros e as ligações dos resultados.
+- `queries.py` contains Diogo's ten final queries from `queries/consultas.sql`,
+  with their parameters and result links.

@@ -138,6 +138,7 @@ Run with the defaults:
 
 ```bash
 python3 data/build_database.py
+cp data/Wines.db app/Wines.db
 ```
 
 The defaults are:

@@ -189,8 +189,6 @@ def show_query(number):
 
 def query_link(target, row):
     key_column, endpoint, parameter = target
-    if row[key_column] is None:
-        return None
     return url_for(endpoint, **{parameter: row[key_column]})
 
 

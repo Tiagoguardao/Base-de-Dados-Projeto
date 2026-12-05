@@ -14,7 +14,7 @@ class Query:
 
 QUERIES = (
     Query(
-        "Listagem simples",
+        "Quais são os códigos e os nomes dos países?",
         """
         SELECT Code AS CODIGO,
                Country AS PAIS
@@ -23,11 +23,10 @@ QUERIES = (
         """,
         links=(
             ("PAIS", "CODIGO", "get_country", "code"),
-            ("CODIGO", "CODIGO", "get_country", "code"),
         ),
     ),
     Query(
-        "Seleção e ordenação",
+        "Quais são os vinhos tintos com ABV entre 14% e 15%, inclusive?",
         """
         SELECT WineName AS VINHO,
                ABV,
@@ -40,11 +39,10 @@ QUERIES = (
         ("Red", 14, 15),
         (
             ("VINHO", "WineID", "get_wine", "wine_id"),
-            ("WineID", "WineID", "get_wine", "wine_id"),
         ),
     ),
     Query(
-        "Junções",
+        "Quais são os vinhos produzidos em Portugal?",
         """
         SELECT w.WineName AS VINHO,
                wy.WineryName AS ADEGA,
@@ -63,15 +61,12 @@ QUERIES = (
         ("Portugal",),
         (
             ("VINHO", "WineID", "get_wine", "wine_id"),
-            ("WineID", "WineID", "get_wine", "wine_id"),
             ("ADEGA", "WineryID", "get_winery", "winery_id"),
-            ("WineryID", "WineryID", "get_winery", "winery_id"),
             ("REGIAO", "RegionID", "get_region", "region_id"),
-            ("RegionID", "RegionID", "get_region", "region_id"),
         ),
     ),
     Query(
-        "Relações muitos-para-muitos",
+        "Quais são os vinhos feitos com Cabernet Sauvignon e recomendados para acompanhar Beef?",
         """
         SELECT DISTINCT w.WineName AS VINHO,
                         wy.WineryName AS ADEGA,
@@ -88,17 +83,15 @@ QUERIES = (
         ("Cabernet Sauvignon", "Beef"),
         (
             ("VINHO", "WineID", "get_wine", "wine_id"),
-            ("WineID", "WineID", "get_wine", "wine_id"),
             ("ADEGA", "WineryID", "get_winery", "winery_id"),
-            ("WineryID", "WineryID", "get_winery", "winery_id"),
         ),
     ),
     Query(
-        "Agregação por país",
+        "Qual é o número de vinhos e o ABV médio por país, para países com pelo menos 20 vinhos?",
         """
         SELECT c.Country AS PAIS,
                COUNT(*) AS NUM_VINHOS,
-               ROUND(AVG(w.ABV), ?) AS ABV_MEDIO,
+               ROUND(AVG(w.ABV), 2) AS ABV_MEDIO,
                c.Code
         FROM COUNTRY AS c
         JOIN REGION AS r ON r.Code = c.Code
@@ -107,37 +100,36 @@ QUERIES = (
         HAVING COUNT(*) >= ?
         ORDER BY NUM_VINHOS DESC, c.Country;
         """,
-        (2, 20),
+        (20,),
         (
             ("PAIS", "Code", "get_country", "code"),
-            ("Code", "Code", "get_country", "code"),
         ),
     ),
     Query(
-        "Agregação sobre castas",
+        "Quais são as castas utilizadas em pelo menos 20 vinhos?",
         """
         SELECT wg.Grapes AS CASTA,
                COUNT(DISTINCT wg.WineID) AS NUM_VINHOS,
-               ROUND(AVG(w.ABV), ?) AS ABV_MEDIO
+               ROUND(AVG(w.ABV), 2) AS ABV_MEDIO
         FROM "WINE-GRAPE" AS wg
         JOIN WINE AS w ON w.WineID = wg.WineID
         GROUP BY wg.Grapes
         HAVING COUNT(DISTINCT wg.WineID) >= ?
         ORDER BY NUM_VINHOS DESC, wg.Grapes;
         """,
-        (2, 20),
+        (20,),
         (
             ("CASTA", "CASTA", "get_grape", "name"),
         ),
     ),
     Query(
-        "Ausência",
+        "Quais são os países que não têm nenhum vinho do tipo Sparkling?",
         """
         SELECT c.Country AS PAIS,
                c.Code
         FROM COUNTRY AS c
         WHERE NOT EXISTS (
-            SELECT ?
+            SELECT 1
             FROM REGION AS r
             JOIN WINE AS w ON w.RegionID = r.RegionID
             WHERE r.Code = c.Code
@@ -145,14 +137,13 @@ QUERIES = (
         )
         ORDER BY c.Country;
         """,
-        (1, "Sparkling"),
+        ("Sparkling",),
         (
             ("PAIS", "Code", "get_country", "code"),
-            ("Code", "Code", "get_country", "code"),
         ),
     ),
     Query(
-        "Comparação com uma média",
+        "Quais são as adegas cujo número de vinhos é superior à média por adega?",
         """
         WITH VINHOS_POR_ADEGA AS (
             SELECT WineryID,
@@ -173,11 +164,10 @@ QUERIES = (
         """,
         links=(
             ("ADEGA", "WineryID", "get_winery", "winery_id"),
-            ("WineryID", "WineryID", "get_winery", "winery_id"),
         ),
     ),
     Query(
-        "Quantificação universal",
+        "Quais são os vinhos recomendados para acompanhar simultaneamente Beef, Lamb e Poultry?",
         """
         SELECT w.WineName AS VINHO,
                wy.WineryName AS ADEGA,
@@ -188,19 +178,17 @@ QUERIES = (
         JOIN "WINE-HARMONIZATION" AS wh ON wh.WineID = w.WineID
         WHERE wh.Harmonize IN (?, ?, ?)
         GROUP BY w.WineID, w.WineName, wy.WineryName
-        HAVING COUNT(DISTINCT wh.Harmonize) = ?
+        HAVING COUNT(DISTINCT wh.Harmonize) = 3
         ORDER BY w.WineName, wy.WineryName;
         """,
-        ("Beef", "Lamb", "Poultry", 3),
+        ("Beef", "Lamb", "Poultry"),
         (
             ("VINHO", "WineID", "get_wine", "wine_id"),
-            ("WineID", "WineID", "get_wine", "wine_id"),
             ("ADEGA", "WineryID", "get_winery", "winery_id"),
-            ("WineryID", "WineryID", "get_winery", "winery_id"),
         ),
     ),
     Query(
-        "Igualdade exata de conjuntos",
+        "Que pares de vinhos de adegas diferentes do mesmo país têm o mesmo perfil e os mesmos conjuntos de castas e harmonizações?",
         """
         SELECT c1.Country AS PAIS,
                w1.WineName AS VINHO_1,
@@ -227,44 +215,44 @@ QUERIES = (
           AND w1.Acidity = w2.Acidity
           AND w1.ABV = w2.ABV
           AND NOT EXISTS (
-              SELECT ?
+              SELECT 1
               FROM "WINE-GRAPE" AS g1
               WHERE g1.WineID = w1.WineID
                 AND NOT EXISTS (
-                    SELECT ?
+                    SELECT 1
                     FROM "WINE-GRAPE" AS g2
                     WHERE g2.WineID = w2.WineID
                       AND g2.Grapes = g1.Grapes
                 )
           )
           AND NOT EXISTS (
-              SELECT ?
+              SELECT 1
               FROM "WINE-GRAPE" AS g2
               WHERE g2.WineID = w2.WineID
                 AND NOT EXISTS (
-                    SELECT ?
+                    SELECT 1
                     FROM "WINE-GRAPE" AS g1
                     WHERE g1.WineID = w1.WineID
                       AND g1.Grapes = g2.Grapes
                 )
           )
           AND NOT EXISTS (
-              SELECT ?
+              SELECT 1
               FROM "WINE-HARMONIZATION" AS h1
               WHERE h1.WineID = w1.WineID
                 AND NOT EXISTS (
-                    SELECT ?
+                    SELECT 1
                     FROM "WINE-HARMONIZATION" AS h2
                     WHERE h2.WineID = w2.WineID
                       AND h2.Harmonize = h1.Harmonize
                 )
           )
           AND NOT EXISTS (
-              SELECT ?
+              SELECT 1
               FROM "WINE-HARMONIZATION" AS h2
               WHERE h2.WineID = w2.WineID
                 AND NOT EXISTS (
-                    SELECT ?
+                    SELECT 1
                     FROM "WINE-HARMONIZATION" AS h1
                     WHERE h1.WineID = w1.WineID
                       AND h1.Harmonize = h2.Harmonize
@@ -272,18 +260,12 @@ QUERIES = (
           )
         ORDER BY c1.Country, w1.WineName, w2.WineName;
         """,
-        (1, 1, 1, 1, 1, 1, 1, 1),
-        (
+        links=(
             ("PAIS", "Code", "get_country", "code"),
-            ("Code", "Code", "get_country", "code"),
             ("VINHO_1", "WineID_1", "get_wine", "wine_id"),
-            ("WineID_1", "WineID_1", "get_wine", "wine_id"),
             ("ADEGA_1", "WineryID_1", "get_winery", "winery_id"),
-            ("WineryID_1", "WineryID_1", "get_winery", "winery_id"),
             ("VINHO_2", "WineID_2", "get_wine", "wine_id"),
-            ("WineID_2", "WineID_2", "get_wine", "wine_id"),
             ("ADEGA_2", "WineryID_2", "get_winery", "winery_id"),
-            ("WineryID_2", "WineryID_2", "get_winery", "winery_id"),
         ),
     ),
 )
