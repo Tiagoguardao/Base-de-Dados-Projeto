@@ -6,7 +6,7 @@ import sqlite3
 from flask import g
 
 
-DB_FILE = Path(__file__).with_name("xwines.db")
+DB_FILE = Path(__file__).with_name("Wines.db")
 
 
 def connect():

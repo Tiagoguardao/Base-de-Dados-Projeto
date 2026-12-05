@@ -42,16 +42,17 @@ Treat these as build outputs unless a task explicitly requires committing them.
 - `data/Wines.db`: generated SQLite database.
 - `data/csv/`: generated normalized CSV files, one per relational table.
 - `queries/perguntas.md`: ten SQL exercises in increasing difficulty.
-- `queries/queries.sql`: the ten queries used by the web application.
-- `queries/consultas.sql`: complete reference solutions for those ten exercises.
+- `queries/consultas.sql`: the ten SQL queries used by the app and section 2.2.
+- `queries/queries.sql`: earlier SQL for the same questions.
 - `Modelos/Wines- modelo relacional.jpg.png`: original diagram used as the
   visual reference.
 - `Modelos/X-Wines-modelo-relacional.svg`: corrected, editable relational
   diagram.
 - `Modelos/X-Wines-modelo-relacional.png`: rendered corrected diagram.
 - `Bases de Dados.pdf`: assignment specification.
-- `site/app.py`, `site/server.py`, `site/static/style.css`, `site/README.md`, and `site/README.html`:
-  application/web scaffolding for a later project phase.
+- `app/`: final Flask application. See `app/README.md` for setup and verification.
+- `app/Wines.db`: byte-identical copy of `data/Wines.db`, beside `app.py`.
+- `historico/site-diogo/`: Diogo's earlier Flask application and documentation.
 
 Preserve all original datasets, notebooks, PDFs, and reference images. Do not
 edit or overwrite them unless the user explicitly requests it.
@@ -117,9 +118,9 @@ cascades are defined from `VINTAGE`, `"WINE-GRAPE"`, and
 10. Preserves valid four-digit vintages and `N.V.`.
 11. Converts an empty winery website to SQL `NULL`.
 12. Exports one UTF-8 CSV per table.
-13. Builds a temporary SQLite database from `data/schema.sql`, imports tables in
-    parent-before-child order, validates counts and foreign keys, and only then
-    replaces the requested output database.
+13. Builds a temporary SQLite database from `data/schema.sql`, populates tables
+    from the cleaned dataframes in parent-before-child order, validates counts
+    and foreign keys, and only then replaces the requested output database.
 
 Keep table identifiers and CSV column names synchronized across
 `data/schema.sql`, `TABLE_COLUMNS`, export order, import order, validation, SQL
@@ -244,6 +245,4 @@ selecting `data/Wines.db`. Queries can be run from a query console.
 - Document behavior for missing, duplicate, malformed, and non-vintage data.
 - Avoid committing `.DS_Store`, notebook checkpoints, virtual environments,
   temporary databases, or other machine-specific artifacts.
-- Treat the generic web-app README as scaffolding, not as authoritative
-  documentation for the data pipeline.
 - Report assumptions about ambiguous source data in the final handoff.
