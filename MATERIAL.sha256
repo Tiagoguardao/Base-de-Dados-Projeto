@@ -41,8 +41,8 @@ c5036ba056847e88b8787906a02db9eff842de6d12ca6bb75a97bb7cc21cc7af  app/templates/
 3ab88e93b046c3c8b73bfc99cd1ef561939b2d2a5e9d976dfe85a892c42d7545  app/templates/winery-list.html
 4030934332dda0ec54946c1286088057eb78e1e47ceb4a1cd4cd3c2f7fa93f8a  app/templates/winery.html
 dcb0fab38e31f104ac3cb3d18820a73f88726abcd423c01f529726deacc6f5f0  app/verify.py
-ebef99371b626158026da2985769b670bffba84fc5920b3799e70816fee34fe6  apresentacao/Apresentação - Grupo 48 (X-Wines).pdf
-14f8ce6b18ea79501e83826a5b409ccaf297caa3c1221766586eeda4d412e032  apresentacao/Apresentação - Grupo 48 (X-Wines).pptx
+fda1b641b0c322b7d937f43e62acf1f2bc5179a749d74ecb62c981282f4b0171  apresentacao/Apresentação - Grupo 48 (X-Wines).pdf
+1b6b5d234e341ea49039b5b8ef5290c246e953f2d7f82a865f2d4c28aeffd4b9  apresentacao/Apresentação - Grupo 48 (X-Wines).pptx
 8ff7674841711ca565201b0cee93c5fae74b20ace1251f79d0c8a8cabc5ed3d3  data/4-XWines/X-Wines.tsv
 8f3e4dd2c690a4e29f93db1a4d0e56195db0b03d3a6d88498e6f0fed48d81a66  data/4-XWines/X-Wines.txt
 4011d72a06e145eb0a7a4e01740b194735580283c38a7df0fd751c784b7a3ad9  data/4-XWines/X-Wines.xlsx
@@ -97,8 +97,8 @@ bea5e936ef2b9f005d62fd003dbfb3721bd233dbf7dd5324fd354934014f8b84  queries/pergun
 a4453e82c4bf4abfefa67ed491f6b0af6ade96adf6d0b8a718e5a1ea795547da  queries/perguntas.md
 8f904db7874b5e69376bf4cfd5bf1eecd350ca4f16a3501859ccb28c7b62f1e2  queries/queries.sql
 e32f2de5f79dd26e3c9d1eddd27ca239144460393c36bd33b7b6043a56a6f088  queries/rascunho.sql
-1368eca9825dd512fa2097712d1f99148264e2d265a42bc461fe91fd3c11ddc9  relatorio/Relatório - Grupo 48 (X-Wines).docx
-76fa76194673d7b36346d388a874f120856da2c71f26558ae36ee3b5d48087a1  relatorio/Relatório - Grupo 48 (X-Wines).pdf
+e75cc3b86367642a4b43f28fb058cdf8da3c0771bdff9ee51dae54367a8dcec1  relatorio/Relatório - Grupo 48 (X-Wines).docx
+e09ddd6f4fc4d6083cc6947f0a60d6f05112cfcab23a64cea85e24f230826d8b  relatorio/Relatório - Grupo 48 (X-Wines).pdf
 cba06a1021bc7725e0ecb2c624fe0c2accea26b10096e21908d70f312ffd393a  relatorio/seccoes/2.1 - Povoamento de tabelas (Daniel).rtf
 f52649079a761ba65927c8c5b6c8fa7d28346c4d8b0dfa1a61eaefafd6fbff2f  relatorio/seccoes/2.2 - Interrogações SQL (Diogo).md
 b9062001e3afb9e26ddfaccb6b88d48cd7198f1c9520b3022633964f3a39cbf7  relatorio/seccoes/2.3 - Aplicação Python (Tiago).docx
