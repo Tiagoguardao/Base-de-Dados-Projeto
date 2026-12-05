@@ -2,6 +2,7 @@ import warnings
 warnings.filterwarnings("ignore", category=FutureWarning)
 from flask import render_template, Flask, abort
 from pathlib import Path
+import json
 import sqlite3
 import logging
 import db
@@ -57,34 +58,23 @@ TABLES = {
     },
 }
 
-QUESTIONS = (
-    'Apresente o código e o nome de todos os países, '
-    'ordenados alfabeticamente pelo nome do país.',
-    'Quais são os vinhos tintos com ABV entre 14% e 15%, '
-    'inclusive? Apresente nome e ABV, ordenados por ABV decrescente e depois '
-    'por nome.',
-    'Quais são os vinhos produzidos em Portugal? Apresente vinho, '
-    'adega, região e ABV, ordenados por região e vinho.',
-    'Quais são os vinhos feitos com Cabernet '
-    'Sauvignon e recomendados para acompanhar Beef? Apresente, sem repetições, '
-    'vinho e adega.',
-    'Para cada país com pelo menos 20 vinhos, apresente o '
-    'país, o número de vinhos (NUM_VINHOS) e o ABV médio (ABV_MEDIO).',
-    'Quais são as castas utilizadas em pelo menos 20 '
-    'vinhos? Apresente a casta, o número de vinhos distintos e o respetivo ABV '
-    'médio.',
-    'Quais são os países que não têm nenhum vinho do tipo Sparkling?',
-    'Quais são as adegas cujo número de vinhos é '
-    'superior à média do número de vinhos por adega?',
-    'Quais são os vinhos recomendados para acompanhar '
-    'simultaneamente Beef, Lamb e Poultry? Apresente o vinho e a adega.',
-    'Encontre pares de vinhos diferentes, de '
-    'adegas diferentes mas do mesmo país, que tenham os mesmos atributos de '
-    'perfil, exatamente o mesmo conjunto de castas e exatamente o mesmo '
-    'conjunto de harmonizações. Cada par deve aparecer apenas uma vez.',
-)
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+QUERIES_DIRECTORY = PROJECT_ROOT / 'queries'
+QUERIES_FILE = QUERIES_DIRECTORY / 'queries.sql'
+QUESTIONS_FILE = QUERIES_DIRECTORY / 'perguntas.json'
 
-QUERIES_FILE = Path(__file__).with_name('queries')
+
+def load_questions():
+    """Lê as perguntas apresentadas nas páginas das dez queries."""
+    questions = json.loads(QUESTIONS_FILE.read_text(encoding='utf-8'))
+    if not isinstance(questions, list) or len(questions) != 10:
+        raise RuntimeError('O ficheiro perguntas.json deve conter dez perguntas.')
+    if not all(isinstance(question, str) for question in questions):
+        raise RuntimeError('Todas as perguntas devem ser texto.')
+    return tuple(questions)
+
+
+QUESTIONS = load_questions()
 
 
 def load_queries():
@@ -102,7 +92,7 @@ def load_queries():
         raise RuntimeError('A última query do ficheiro não termina com ponto e vírgula.')
     if len(queries) != len(QUESTIONS):
         raise RuntimeError(
-            f'O ficheiro queries deve conter {len(QUESTIONS)} queries; '
+            f'O ficheiro queries.sql deve conter {len(QUESTIONS)} queries; '
             f'foram encontradas {len(queries)}.'
         )
 

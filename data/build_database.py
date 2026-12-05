@@ -6,9 +6,9 @@ validates the source, exports one UTF-8 CSV per relational table, creates the
 SQLite schema, imports the cleaned tables and checks counts and foreign keys.
 
 Usage:
-    python3 build_database.py [input.tsv] [output.db] [schema.sql] [csv_folder]
+    python3 data/build_database.py [input.tsv] [output.db] [schema.sql] [csv_folder]
 
-Defaults:
+Defaults (inside the data directory):
     4-XWines/X-Wines.tsv  Wines.db  schema.sql  csv
 """
 
@@ -24,6 +24,9 @@ from pathlib import Path
 from typing import Callable, Iterable
 
 import pandas as pd
+
+
+BASE_DIR = Path(__file__).resolve().parent
 
 
 REQUIRED_COLUMNS = [
@@ -339,10 +342,21 @@ def create_database(
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("input", nargs="?", type=Path, default=Path("4-XWines/X-Wines.tsv"))
-    parser.add_argument("database", nargs="?", type=Path, default=Path("Wines.db"))
-    parser.add_argument("schema", nargs="?", type=Path, default=Path("schema.sql"))
-    parser.add_argument("csv_directory", nargs="?", type=Path, default=Path("csv"))
+    parser.add_argument(
+        "input",
+        nargs="?",
+        type=Path,
+        default=BASE_DIR / "4-XWines/X-Wines.tsv",
+    )
+    parser.add_argument(
+        "database", nargs="?", type=Path, default=BASE_DIR / "Wines.db"
+    )
+    parser.add_argument(
+        "schema", nargs="?", type=Path, default=BASE_DIR / "schema.sql"
+    )
+    parser.add_argument(
+        "csv_directory", nargs="?", type=Path, default=BASE_DIR / "csv"
+    )
     return parser
 
 

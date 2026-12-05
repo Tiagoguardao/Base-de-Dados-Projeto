@@ -6,17 +6,17 @@ This repository contains a database-course project based on the X-Wines
 dataset. The source is a tab-separated file that is normalized into nine
 relational tables, exported as CSV files, and loaded into SQLite.
 
-The canonical data pipeline is **`build_database.py`**. It uses pandas and
+The canonical data pipeline is **`data/build_database.py`**. It uses pandas and
 reads the source explicitly as TSV with `sep="\t"`.
 
-The current relational schema is defined in `schema.sql`, and the generated
-database is `Wines.db`.
+The current relational schema is defined in `data/schema.sql`, and the generated
+database is `data/Wines.db`.
 
 ## Current project state
 
 Snapshot verified on 2026-12-05:
 
-- `Wines.db` passes `PRAGMA integrity_check`.
+- `data/Wines.db` passes `PRAGMA integrity_check`.
 - `PRAGMA foreign_key_check` returns no rows.
 - Current table counts:
   - `COUNTRY`: 31
@@ -29,27 +29,28 @@ Snapshot verified on 2026-12-05:
   - `WINE_GRAPE`: 1584
   - `WINE_HARMONIZATION`: 4199
 
-Generated artifacts currently include `Wines.db` and the `csv/` directory.
+Generated artifacts currently include `data/Wines.db` and the `data/csv/` directory.
 Treat these as build outputs unless a task explicitly requires committing them.
 
 ## Authoritative files
 
-- `build_database.py`: canonical pandas-based TSV cleaning and database build.
-- `schema.sql`: authoritative SQLite relational schema.
-- `4-XWines/X-Wines.tsv`: source dataset used by the pipeline.
-- `4-XWines/X-Wines.xlsx`: original spreadsheet version of the dataset.
-- `requirements.txt`: Python dependency declaration; currently pandas 2.x.
-- `Wines.db`: generated SQLite database.
-- `csv/`: generated normalized CSV files, one per relational table.
-- `10_perguntas_sql.md`: ten SQL exercises in increasing difficulty.
-- `consultas.sql`: complete reference solutions for those ten exercises.
+- `data/build_database.py`: canonical pandas-based TSV cleaning and database build.
+- `data/schema.sql`: authoritative SQLite relational schema.
+- `data/4-XWines/X-Wines.tsv`: source dataset used by the pipeline.
+- `data/4-XWines/X-Wines.xlsx`: original spreadsheet version of the dataset.
+- `data/requirements.txt`: Python dependency declaration; currently pandas 2.x.
+- `data/Wines.db`: generated SQLite database.
+- `data/csv/`: generated normalized CSV files, one per relational table.
+- `queries/perguntas.md`: ten SQL exercises in increasing difficulty.
+- `queries/queries.sql`: the ten queries used by the web application.
+- `queries/consultas.sql`: complete reference solutions for those ten exercises.
 - `Modelos/Wines- modelo relacional.jpg.png`: original diagram used as the
   visual reference.
 - `Modelos/X-Wines-modelo-relacional.svg`: corrected, editable relational
   diagram.
 - `Modelos/X-Wines-modelo-relacional.png`: rendered corrected diagram.
 - `Bases de Dados.pdf`: assignment specification.
-- `app.py`, `server.py`, `style.css`, `README.md`, and `README.html`:
+- `site/app.py`, `site/server.py`, `site/static/style.css`, `site/README.md`, and `site/README.html`:
   application/web scaffolding for a later project phase.
 
 Preserve all original datasets, notebooks, PDFs, and reference images. Do not
@@ -57,21 +58,21 @@ edit or overwrite them unless the user explicitly requests it.
 
 ## Legacy script warning
 
-`clean_data.py` is a legacy implementation and is **not** the canonical
+`data/clean_data.py` is a legacy implementation and is **not** the canonical
 pipeline.
 
 Known problems in that file:
 
 - It uses `csv.DictReader` with the default comma delimiter, so it does not
-  correctly read `4-XWines/X-Wines.tsv`.
+  correctly read `data/4-XWines/X-Wines.tsv`.
 - Its default input is the nonexistent root-level `X-Wines.csv`.
 - Its `TABLES` mapping uses stale column names such as `Winery`, `Grapes`,
-  `Harmonizes`, and `Vintages`, which do not match `schema.sql`.
+  `Harmonizes`, and `Vintages`, which do not match `data/schema.sql`.
 - It discards `N.V.` values, whereas the current schema deliberately stores
   `N.V.` as a valid vintage.
 
-Do not use `clean_data.py` to rebuild `Wines.db` unless it is first brought
-into full agreement with `build_database.py` and `schema.sql`.
+Do not use `data/clean_data.py` to rebuild `data/Wines.db` unless it is first brought
+into full agreement with `data/build_database.py` and `data/schema.sql`.
 
 ## Relational schema
 
@@ -99,9 +100,9 @@ cascades are defined from `VINTAGE`, `WINE_GRAPE`, and
 
 ## Data cleaning and normalization rules
 
-`build_database.py` performs the following:
+`data/build_database.py` performs the following:
 
-1. Reads `4-XWines/X-Wines.tsv` with pandas using an explicit tab separator,
+1. Reads `data/4-XWines/X-Wines.tsv` with pandas using an explicit tab separator,
    UTF-8 BOM handling, and string-preserving options.
 2. Verifies all required source columns and mandatory values.
 3. Converts `WineID`, `RegionID`, and `WineryID` to integers.
@@ -115,12 +116,12 @@ cascades are defined from `VINTAGE`, `WINE_GRAPE`, and
 10. Preserves valid four-digit vintages and `N.V.`.
 11. Converts an empty winery website to SQL `NULL`.
 12. Exports one UTF-8 CSV per table.
-13. Builds a temporary SQLite database from `schema.sql`, imports tables in
+13. Builds a temporary SQLite database from `data/schema.sql`, imports tables in
     parent-before-child order, validates counts and foreign keys, and only then
     replaces the requested output database.
 
 Keep table identifiers and CSV column names synchronized across
-`schema.sql`, `TABLE_COLUMNS`, export order, import order, validation, SQL
+`data/schema.sql`, `TABLE_COLUMNS`, export order, import order, validation, SQL
 queries, and the relational diagram.
 
 ## Running the canonical pipeline
@@ -128,36 +129,36 @@ queries, and the relational diagram.
 Install dependencies:
 
 ```bash
-python3 -m pip install -r requirements.txt
+python3 -m pip install -r data/requirements.txt
 ```
 
 Run with the defaults:
 
 ```bash
-python3 build_database.py
+python3 data/build_database.py
 ```
 
 The defaults are:
 
 ```text
-input:       4-XWines/X-Wines.tsv
-database:    Wines.db
-schema:      schema.sql
-CSV folder:  csv
+input:       data/4-XWines/X-Wines.tsv
+database:    data/Wines.db
+schema:      data/schema.sql
+CSV folder:  data/csv
 ```
 
 The script also accepts explicit positional paths:
 
 ```bash
-python3 build_database.py <input.tsv> <output.db> <schema.sql> <csv_directory>
+python3 data/build_database.py <input.tsv> <output.db> <schema.sql> <csv_directory>
 ```
 
 ## Validation after data or schema changes
 
 After changing cleaning logic or the schema:
 
-1. Run `python3 -m py_compile build_database.py`.
-2. Run the complete pipeline on `4-XWines/X-Wines.tsv`.
+1. Run `python3 -m py_compile data/build_database.py`.
+2. Run the complete pipeline on `data/4-XWines/X-Wines.tsv`.
 3. Confirm the script completes without validation errors.
 4. Run `PRAGMA integrity_check`; it must return `ok`.
 5. Run `PRAGMA foreign_key_check`; it must return no rows.
@@ -170,9 +171,9 @@ After changing cleaning logic or the schema:
 Useful read-only checks:
 
 ```bash
-sqlite3 Wines.db "PRAGMA integrity_check;"
-sqlite3 Wines.db "PRAGMA foreign_key_check;"
-sqlite3 Wines.db ".schema"
+sqlite3 data/Wines.db "PRAGMA integrity_check;"
+sqlite3 data/Wines.db "PRAGMA foreign_key_check;"
+sqlite3 data/Wines.db ".schema"
 ```
 
 ## Relational diagram conventions
@@ -195,14 +196,14 @@ files are:
 - rendered image: `Modelos/X-Wines-modelo-relacional.png`
 
 The corrected names include `WINE_GRAPE`, `WINE_HARMONIZATION`, `Grape`,
-`Harmonization`, and `Vintage`, matching `schema.sql`.
+`Harmonization`, and `Vintage`, matching `data/schema.sql`.
 
 If the schema changes, update both diagram files and verify the PNG visually.
 
 ## SQL exercise work
 
-`10_perguntas_sql.md` contains ten questions ordered by increasing
-difficulty. `consultas.sql` contains executable reference solutions.
+`queries/perguntas.md` contains ten questions ordered by increasing
+difficulty. `queries/consultas.sql` contains executable reference solutions.
 
 The exercises cover:
 
@@ -229,7 +230,7 @@ For SQLite queries:
   `DISTINCT` is not always necessary.
 
 The database can be opened in DataGrip by creating a SQLite data source and
-selecting `Wines.db`. Queries can be run from a query console.
+selecting `data/Wines.db`. Queries can be run from a query console.
 
 ## Change discipline
 

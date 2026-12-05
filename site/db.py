@@ -1,11 +1,11 @@
 import logging
 import sqlite3
 import re
+from pathlib import Path
 
 global DB, DB_FILE
 
-# TODO change this to your database file
-DB_FILE = 'Wines.db'
+DB_FILE = Path(__file__).resolve().parent.parent / 'data' / 'Wines.db'
 
 DB = dict()
 

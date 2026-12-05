@@ -29,6 +29,13 @@
 <body>
 <h1 id="desenvolvimento-da-aplicação-python">Desenvolvimento da
 aplicação Python</h1>
+<h2 id="organização-do-projeto">Organização do projeto</h2>
+<ul>
+<li><code>site/</code>: aplicação Flask, templates HTML e CSS.</li>
+<li><code>queries/</code>: perguntas, queries utilizadas no site e soluções SQL de referência.</li>
+<li><code>data/</code>: dataset X-Wines, scripts de normalização, esquema, CSVs e base SQLite.</li>
+<li><code>Modelos/</code>: diagramas da base de dados.</li>
+</ul>
 <h2 id="instalação-de-software">Instalação de software</h2>
 <p>Precisa de ter o Python 3 e o gestor de pacotes pip instalados.
 Experimente executar <code>python3 --version</code> e
@@ -46,18 +53,16 @@ pip3 install Flask</code></pre>
 (<code>source venv/bin/activate</code>) deve ser executado em cada novo
 terminal para invocar o Python com Flask instalado.</p>
 <h2 id="configuração-de-acesso-à-bd">Configuração de acesso à BD</h2>
-<p>Edite o ficheiro <code>db.py</code> no que se refere à configuração
-da sua BD, modificando o parâmetro <code>DB_FILE</code>, que indica o
-ficheiro da base de dados. Esse ficheiro deve residir na mesma pasta que
-o ficheiro <code>app.py</code>.</p>
+<p>O ficheiro <code>site/db.py</code> está configurado para utilizar a
+base de dados <code>data/Wines.db</code>.</p>
 <p>Configurado o parâmetro <code>DB_FILE</code>, teste o acesso
 executando:</p>
-<pre><code>python3 test_db_connection.py NOME_DE_UMA_TABELA</code></pre>
+<pre><code>python3 site/test_db_connection.py NOME_DE_UMA_TABELA</code></pre>
 <p>Se a configuração do acesso à BD estiver correta, deverá ser listado
 o conteúdo da tabela <code>NOME_DE_UMA_TABELA</code>. Por exemplo, se a
 BD configurada fosse a da bilheteira (Ficha 5) e quiséssemos listar a
 tabela <code>artistas</code>:</p>
-<pre><code>$ python3 test_db_connection.py artistas
+<pre><code>$ python3 site/test_db_connection.py artistas
 10 results ...
 [(&#39;NIF&#39;, 203304125), (&#39;NOME&#39;, &#39;Pedro Burmester&#39;), (&#39;D_NASCE&#39;, &#39;1968-02-23&#39;), (&#39;TIPO&#39;, &#39;pianista&#39;)]
 [(&#39;NIF&#39;, 203608991), (&#39;NOME&#39;, &#39;Jorge Palma&#39;), (&#39;D_NASCE&#39;, &#39;1960-01-11&#39;), (&#39;TIPO&#39;, &#39;pianista&#39;)]
@@ -72,8 +77,8 @@ tabela <code>artistas</code>:</p>
 <h2 id="execução-do-servidor-da-aplicação">Execução do servidor da
 aplicação</h2>
 <p>Depois de configurar a BD como descrito acima, pode agora iniciar o
-servidor da aplicação executando <code>python3 server.py</code>:</p>
-<pre><code>$ python3 server.py
+servidor da aplicação executando <code>python3 site/server.py</code>:</p>
+<pre><code>$ python3 site/server.py
  * Serving Flask app &#39;app&#39;
  * Debug mode: off
 2026-10-28 18:03:59 - INFO - WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
@@ -92,11 +97,11 @@ seguir.</p>
 abordada nas aulas teóricas. Pode consultar a propósito <a
 href="https://github.com/edrdo/MovieStreamApp">slides e código no
 GitHub</a>.</p>
-<p>Deve editar o código Python da aplicação em <code>app.py</code>. Cada
+<p>Deve editar o código Python da aplicação em <code>site/app.py</code>. Cada
 “endpoint” da aplicação deve efetuar uma ou mais interrogações à base de
 dados e utilizar os dados obtidos para gerar HTML usando templates
 Jinja. Deve colocar os templates de geração de HTML (um por “endpoint”)
-na pasta <code>templates</code>. Por exemplo, para a informação de um
+na pasta <code>site/templates</code>. Por exemplo, para a informação de um
 filme via “endpoint” <code>/movies/&lt;int:id&gt;</code> consulte:</p>
 <ul>
 <li><a
