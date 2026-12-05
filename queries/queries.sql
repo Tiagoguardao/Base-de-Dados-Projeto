@@ -6,8 +6,8 @@ select winename, wineryname, regionname, abv from wine a join winery b join regi
 order by regionname, winename
 ;
 
-with table1 as (select wineid from wine_grape where grape like "Cabernet Sauvignon"),
-table2 as (select wineid from wine_harmonization where harmonization like "Beef")
+with table1 as (select wineid from "WINE-GRAPE" where Grapes like "Cabernet Sauvignon"),
+table2 as (select wineid from "WINE-HARMONIZATION" where Harmonize like "Beef")
 select a.winename, b.WineryName from wine a join winery b on a.WineryID=b.WineryID where a.wineid in table1 and a.WineID in table2
 order by a.winename, b.wineryname
 
@@ -17,7 +17,7 @@ order by a.winename, b.wineryname
 select c.country, count(a.WineID) as NUM_VINHOS, avg(a.ABV) as ABV_MEDIO from wine a join region b join country c on a.RegionID=b.RegionID and b.code=c.code group by c.code, c.Country
 having NUM_VINHOS >= 20;
 
-select b.grape, count(a.WineID) as NUM_VINHOS, avg(a.ABV) as AVG_ABV from wine a join wine_grape b on a.wineid = b.WineID group by b.Grape 
+select b.Grapes, count(a.WineID) as NUM_VINHOS, avg(a.ABV) as AVG_ABV from wine a join "WINE-GRAPE" b on a.wineid = b.WineID group by b.Grapes
 having NUM_VINHOS >= 20
 ;
 
@@ -32,11 +32,11 @@ select wineryid, wineryname, NUM_VINHOS from table1 join table2 where NUM_VINHOS
 ;
 
 
-with table1 as (select wineid from wine_harmonization where harmonization like "Beef"),
+with table1 as (select wineid from "WINE-HARMONIZATION" where Harmonize like "Beef"),
 
-table2 as (select wineid from wine_harmonization where harmonization like "Lamb"),
+table2 as (select wineid from "WINE-HARMONIZATION" where Harmonize like "Lamb"),
 
-table3 as (select wineid from wine_harmonization where harmonization like "Poultry")
+table3 as (select wineid from "WINE-HARMONIZATION" where Harmonize like "Poultry")
 
 select a.winename, b.wineryname from wine a join winery b on a.WineryID = b.WineryID where a.wineid in table1 and a.wineid in table2 and a.wineid in table3;
 
@@ -44,15 +44,15 @@ select a.winename, b.wineryname from wine a join winery b on a.WineryID = b.Wine
 with table1 as (select a.wineid, a.wineryid, b.code from wine a join region b on a.regionid = b.regionid),
 table2 as (select a.wineid as WINE1, b.wineid as WINE2 from table1 a cross join table1 b where a.wineid <> b.wineid and a.wineryid <> b.wineryid and a.code = b.code),
 table3 as (select a.WineID as WINE1, b.wineid as WINE2, count(*) as NUM from 
-wine_harmonization a cross join wine_harmonization b where a.Harmonization = b.Harmonization group by a.WineID, b.WineID
+"WINE-HARMONIZATION" a cross join "WINE-HARMONIZATION" b where a.Harmonize = b.Harmonize group by a.WineID, b.WineID
 ),
-table4 as (select a.wineid, count(*) as CONTADOR from wine  a join wine_harmonization b on a.wineid=b.wineid group by a.wineid),
+table4 as (select a.wineid, count(*) as CONTADOR from wine  a join "WINE-HARMONIZATION" b on a.wineid=b.wineid group by a.wineid),
 table5 as (select WINE1, WINE2 from table3 a join table4 b join table4 c on a.wine1 = b.wineid and a.wine2 = c.wineid where a.NUM = b.CONTADOR and a.NUM=c.CONTADOR )
 ,
 table6 as (select a.WineID as WINE1, b.wineid as WINE2, count(*) as NUM from 
-wine_grape a cross join wine_grape b where a.grape = b.grape group by a.WineID, b.WineID
+"WINE-GRAPE" a cross join "WINE-GRAPE" b where a.Grapes = b.Grapes group by a.WineID, b.WineID
 ),
-table7 as (select a.wineid, count(*) as CONTADOR from wine  a join wine_grape b on a.wineid=b.wineid group by a.wineid),
+table7 as (select a.wineid, count(*) as CONTADOR from wine  a join "WINE-GRAPE" b on a.wineid=b.wineid group by a.wineid),
 table8 as (select WINE1, WINE2 from table6 a join table7 b join table7 c on a.wine1 = b.wineid and a.wine2 = c.wineid where a.NUM = b.CONTADOR and a.NUM=c.CONTADOR )
 
 

@@ -27,7 +27,7 @@
     <td>{{ w.Type }}</td>
     <td>{{ (w.ABV|string ~ '%') if w.ABV is not none else '—' }}</td>
     <td>{% if w.RegionID is not none %}<a href="{{ url_for('get_region', region_id=w.RegionID) }}">{{ w.RegionName }}</a>{% else %}—{% endif %}</td>
-    <td>{% if w.Winery is not none %}<a href="{{ url_for('get_winery', winery_id=w.Winery) }}">{{ w.WineryName }}</a>{% else %}—{% endif %}</td>
+    <td>{% if w.WineryID is not none %}<a href="{{ url_for('get_winery', winery_id=w.WineryID) }}">{{ w.WineryName }}</a>{% else %}—{% endif %}</td>
   </tr>
   {% endfor %}
 </table>

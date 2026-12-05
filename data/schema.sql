@@ -1,7 +1,7 @@
 PRAGMA foreign_keys = ON;
 
 CREATE TABLE COUNTRY (
-    Code TEXT PRIMARY KEY,
+    Code TEXT PRIMARY KEY NOT NULL,
     Country TEXT NOT NULL
 );
 
@@ -33,46 +33,46 @@ CREATE TABLE WINE (
 );
 
 CREATE TABLE GRAPE (
-    Grape TEXT PRIMARY KEY
+    Grapes TEXT PRIMARY KEY NOT NULL
 );
 
 CREATE TABLE HARMONIZATION (
-    Harmonization TEXT PRIMARY KEY
+    Harmonizes TEXT PRIMARY KEY NOT NULL
 );
 
--- Vintage is TEXT because the source domain contains both years and "N.V.".
+-- Vintages is TEXT because the source domain contains both years and "N.V.".
 CREATE TABLE VINTAGE (
     WineID INTEGER NOT NULL,
-    Vintage TEXT NOT NULL
+    Vintages TEXT NOT NULL
         CHECK (
-            Vintage = 'N.V.'
-            OR Vintage GLOB '[0-9][0-9][0-9][0-9]'
+            Vintages = 'N.V.'
+            OR Vintages GLOB '[0-9][0-9][0-9][0-9]'
         ),
-    PRIMARY KEY (WineID, Vintage),
+    PRIMARY KEY (WineID, Vintages),
     FOREIGN KEY (WineID) REFERENCES WINE (WineID) ON DELETE CASCADE
 );
 
-CREATE TABLE WINE_GRAPE (
+CREATE TABLE "WINE-GRAPE" (
     WineID INTEGER NOT NULL,
-    Grape TEXT NOT NULL,
-    PRIMARY KEY (WineID, Grape),
+    Grapes TEXT NOT NULL,
+    PRIMARY KEY (WineID, Grapes),
     FOREIGN KEY (WineID) REFERENCES WINE (WineID) ON DELETE CASCADE,
-    FOREIGN KEY (Grape) REFERENCES GRAPE (Grape)
+    FOREIGN KEY (Grapes) REFERENCES GRAPE (Grapes)
 );
 
-CREATE TABLE WINE_HARMONIZATION (
+CREATE TABLE "WINE-HARMONIZATION" (
     WineID INTEGER NOT NULL,
-    Harmonization TEXT NOT NULL,
-    PRIMARY KEY (WineID, Harmonization),
+    Harmonize TEXT NOT NULL,
+    PRIMARY KEY (WineID, Harmonize),
     FOREIGN KEY (WineID) REFERENCES WINE (WineID) ON DELETE CASCADE,
-    FOREIGN KEY (Harmonization)
-        REFERENCES HARMONIZATION (Harmonization)
+    FOREIGN KEY (Harmonize)
+        REFERENCES HARMONIZATION (Harmonizes)
 );
 
 CREATE INDEX idx_region_code ON REGION (Code);
 CREATE INDEX idx_wine_region ON WINE (RegionID);
 CREATE INDEX idx_wine_winery ON WINE (WineryID);
-CREATE INDEX idx_vintage_value ON VINTAGE (Vintage);
-CREATE INDEX idx_wine_grape_grape ON WINE_GRAPE (Grape);
+CREATE INDEX idx_vintage_value ON VINTAGE (Vintages);
+CREATE INDEX idx_wine_grape_grape ON "WINE-GRAPE" (Grapes);
 CREATE INDEX idx_wine_harmonization_value
-    ON WINE_HARMONIZATION (Harmonization);
+    ON "WINE-HARMONIZATION" (Harmonize);

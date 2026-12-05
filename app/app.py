@@ -18,8 +18,11 @@ def index():
 @APP.route("/wines")
 def list_wines():
     wines = db.execute("""
-        SELECT WineID, WineName, Type, ABV
+        SELECT WineID, WineName, Type, ABV,
+               WINE.WineryID, WineryName, WINE.RegionID, RegionName
         FROM WINE
+        JOIN WINERY ON WINERY.WineryID = WINE.WineryID
+        JOIN REGION ON REGION.RegionID = WINE.RegionID
         ORDER BY WineName COLLATE NOCASE, WineID
     """).fetchall()
     return render_template("wine-list.html", wines=wines)
@@ -30,7 +33,7 @@ def get_wine(wine_id):
     wine = db.execute("""
         SELECT WINE.*, WineryName, RegionName
         FROM WINE
-        LEFT JOIN WINERY ON WINERY.Winery = WINE.WineryID
+        LEFT JOIN WINERY ON WINERY.WineryID = WINE.WineryID
         LEFT JOIN REGION ON REGION.RegionID = WINE.RegionID
         WHERE WineID = ?
     """, (wine_id,)).fetchone()
@@ -38,11 +41,11 @@ def get_wine(wine_id):
         abort(404)
 
     grapes = db.execute("""
-        SELECT Grapes FROM WINE_GRAPE WHERE WineID = ? ORDER BY Grapes
+        SELECT Grapes FROM "WINE-GRAPE" WHERE WineID = ? ORDER BY Grapes
     """, (wine_id,)).fetchall()
     dishes = db.execute("""
-        SELECT Harmonizes FROM WINE_HARMONIZATION
-        WHERE WineID = ? ORDER BY Harmonizes
+        SELECT Harmonize FROM "WINE-HARMONIZATION"
+        WHERE WineID = ? ORDER BY Harmonize
     """, (wine_id,)).fetchall()
     vintages = db.execute("""
         SELECT Vintages FROM VINTAGE WHERE WineID = ? ORDER BY Vintages DESC
@@ -55,7 +58,7 @@ def get_wine(wine_id):
 @APP.route("/wineries")
 def list_wineries():
     wineries = db.execute("""
-        SELECT Winery, WineryName FROM WINERY ORDER BY WineryName COLLATE NOCASE, Winery
+        SELECT WineryID, WineryName FROM WINERY ORDER BY WineryName COLLATE NOCASE, WineryID
     """).fetchall()
     return render_template("winery-list.html", wineries=wineries)
 
@@ -63,7 +66,7 @@ def list_wineries():
 @APP.route(f"/wineries/<int(max={SQLITE_MAX_INTEGER}):winery_id>")
 def get_winery(winery_id):
     winery = db.execute("""
-        SELECT Winery, WineryName, Website FROM WINERY WHERE Winery = ?
+        SELECT WineryID, WineryName, Website FROM WINERY WHERE WineryID = ?
     """, (winery_id,)).fetchone()
     if winery is None:
         abort(404)
@@ -149,7 +152,7 @@ def list_vintages():
     )
 
 
-@APP.route(f"/vintages/<int(max={SQLITE_MAX_INTEGER}):wine_id>/<int(max={SQLITE_MAX_INTEGER}):year>")
+@APP.route(f"/vintages/<int(max={SQLITE_MAX_INTEGER}):wine_id>/<year>")
 def get_vintage(wine_id, year):
     vintage = db.execute("""
         SELECT VINTAGE.WineID, Vintages, WineName
@@ -170,12 +173,12 @@ def show_query(number):
     result = db.execute(query.sql, query.parameters)
     headings = [column[0] for column in result.description]
     links = {
-        column: (endpoint, parameter)
-        for column, endpoint, parameter in query.links
+        column: (key_column, endpoint, parameter)
+        for column, key_column, endpoint, parameter in query.links
     }
     rows = [
         [
-            (row[column], query_link(links[column], row[column]))
+            (row[column], query_link(links[column], row))
             if column in links and row[column] is not None
             else (row[column], None)
             for column in headings
@@ -187,9 +190,9 @@ def show_query(number):
     )
 
 
-def query_link(target, value):
-    endpoint, parameter = target
-    return url_for(endpoint, **{parameter: value})
+def query_link(target, row):
+    key_column, endpoint, parameter = target
+    return url_for(endpoint, **{parameter: row[key_column]})
 
 
 @APP.errorhandler(404)
@@ -206,8 +209,8 @@ def not_found(_error):
 def list_grapes():
     grapes = db.execute(
         '''
-        SELECT GRAPE.Grapes, COUNT(WINE_GRAPE.WineID) AS n
-        FROM GRAPE LEFT JOIN WINE_GRAPE ON GRAPE.Grapes = WINE_GRAPE.Grapes
+        SELECT GRAPE.Grapes, COUNT("WINE-GRAPE".WineID) AS n
+        FROM GRAPE LEFT JOIN "WINE-GRAPE" ON GRAPE.Grapes = "WINE-GRAPE".Grapes
         GROUP BY GRAPE.Grapes
         ORDER BY GRAPE.Grapes
         ''').fetchall()
@@ -227,22 +230,22 @@ def get_grape(name):
         '''
         SELECT WINE.WineID, WINE.WineName, WINE.Type, WINE.ABV,
                REGION.RegionID, REGION.RegionName,
-               WINERY.Winery, WINERY.WineryName
-        FROM WINE_GRAPE
-          JOIN WINE ON WINE.WineID = WINE_GRAPE.WineID
+               WINERY.WineryID, WINERY.WineryName
+        FROM "WINE-GRAPE"
+          JOIN WINE ON WINE.WineID = "WINE-GRAPE".WineID
           LEFT JOIN REGION ON REGION.RegionID = WINE.RegionID
-          LEFT JOIN WINERY ON WINERY.Winery = WINE.WineryID
-        WHERE WINE_GRAPE.Grapes = ?
+          LEFT JOIN WINERY ON WINERY.WineryID = WINE.WineryID
+        WHERE "WINE-GRAPE".Grapes = ?
         ORDER BY WINE.WineName, WINE.WineID
         ''', (name,)).fetchall()
 
     dishes = db.execute(
         '''
-        SELECT DISTINCT WINE_HARMONIZATION.Harmonizes
-        FROM WINE_GRAPE
-          JOIN WINE_HARMONIZATION ON WINE_HARMONIZATION.WineID = WINE_GRAPE.WineID
-        WHERE WINE_GRAPE.Grapes = ?
-        ORDER BY WINE_HARMONIZATION.Harmonizes
+        SELECT DISTINCT "WINE-HARMONIZATION".Harmonize
+        FROM "WINE-GRAPE"
+          JOIN "WINE-HARMONIZATION" ON "WINE-HARMONIZATION".WineID = "WINE-GRAPE".WineID
+        WHERE "WINE-GRAPE".Grapes = ?
+        ORDER BY "WINE-HARMONIZATION".Harmonize
         ''', (name,)).fetchall()
 
     return render_template('grape.html', grape=grape, wines=wines, dishes=dishes)
@@ -256,10 +259,10 @@ def get_grape(name):
 def list_dishes():
     dishes = db.execute(
         '''
-        SELECT HARMONIZATION.Harmonizes, COUNT(WINE_HARMONIZATION.WineID) AS n
+        SELECT HARMONIZATION.Harmonizes, COUNT("WINE-HARMONIZATION".WineID) AS n
         FROM HARMONIZATION
-          LEFT JOIN WINE_HARMONIZATION
-            ON HARMONIZATION.Harmonizes = WINE_HARMONIZATION.Harmonizes
+          LEFT JOIN "WINE-HARMONIZATION"
+            ON HARMONIZATION.Harmonizes = "WINE-HARMONIZATION".Harmonize
         GROUP BY HARMONIZATION.Harmonizes
         ORDER BY HARMONIZATION.Harmonizes
         ''').fetchall()
@@ -280,22 +283,22 @@ def get_dish(name):
         '''
         SELECT WINE.WineID, WINE.WineName, WINE.Type, WINE.ABV,
                REGION.RegionID, REGION.RegionName,
-               WINERY.Winery, WINERY.WineryName
-        FROM WINE_HARMONIZATION
-          JOIN WINE ON WINE.WineID = WINE_HARMONIZATION.WineID
+               WINERY.WineryID, WINERY.WineryName
+        FROM "WINE-HARMONIZATION"
+          JOIN WINE ON WINE.WineID = "WINE-HARMONIZATION".WineID
           LEFT JOIN REGION ON REGION.RegionID = WINE.RegionID
-          LEFT JOIN WINERY ON WINERY.Winery = WINE.WineryID
-        WHERE WINE_HARMONIZATION.Harmonizes = ?
+          LEFT JOIN WINERY ON WINERY.WineryID = WINE.WineryID
+        WHERE "WINE-HARMONIZATION".Harmonize = ?
         ORDER BY WINE.WineName, WINE.WineID
         ''', (name,)).fetchall()
 
     grapes = db.execute(
         '''
-        SELECT DISTINCT WINE_GRAPE.Grapes
-        FROM WINE_HARMONIZATION
-          JOIN WINE_GRAPE ON WINE_GRAPE.WineID = WINE_HARMONIZATION.WineID
-        WHERE WINE_HARMONIZATION.Harmonizes = ?
-        ORDER BY WINE_GRAPE.Grapes
+        SELECT DISTINCT "WINE-GRAPE".Grapes
+        FROM "WINE-HARMONIZATION"
+          JOIN "WINE-GRAPE" ON "WINE-GRAPE".WineID = "WINE-HARMONIZATION".WineID
+        WHERE "WINE-HARMONIZATION".Harmonize = ?
+        ORDER BY "WINE-GRAPE".Grapes
         ''', (name,)).fetchall()
 
     return render_template('harmonization.html', dish=dish, wines=wines, grapes=grapes)

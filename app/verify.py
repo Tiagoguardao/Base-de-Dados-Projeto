@@ -90,12 +90,12 @@ def main():
 
     for path in ("/wines/0", "/wines/invalid", "/wineries/0", "/regions/0",
                  "/countries/ZZZ", "/grapes/nonexistent", "/dishes/nonexistent",
-                 "/vintages/0/2000", "/vintages?page=invalid", "/vintages?page=0",
-                 "/vintages?page=999999", "/queries/0", "/queries/11",
+                 "/vintages/0/2000", "/vintages/100001/invalid", "/vintages?page=invalid",
+                 "/vintages?page=0", "/vintages?page=999999", "/queries/0", "/queries/11",
                  "/wines/9223372036854775808"):
         assert client.get(path).status_code == 404, path
     for path in ("/GRAPE", "/GRAPE/Syrah/Shiraz", "/HARMONIZATION",
-                 "/HARMONIZATION/Beef", "/static/style.css"):
+                 "/HARMONIZATION/Beef", "/vintages/100001/N.V.", "/static/style.css"):
         assert client.get(path).status_code == 200, path
 
     print(f"HTTP 200 on {len(visited):,} distinct linked pages and URLs.")

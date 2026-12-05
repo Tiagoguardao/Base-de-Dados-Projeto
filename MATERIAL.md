@@ -47,7 +47,7 @@ As somas SHA-256 completas estão em [`MATERIAL.sha256`](MATERIAL.sha256).
 | `historico/app-daniel/app.py`, `db.py`, `templates/` | Páginas de castas e pratos (versão do Drive) | 2026-11-26 |
 
 A base de dados gerada pelo `clean_data.py` está em
-`historico/app-tiago/xwines.db` (é byte a byte igual ao `Wines.db` do Drive).
+`historico/app-daniel/Wines.db` (é byte a byte igual ao `Wines.db` do Drive).
 
 ## Aplicação (Tiago)
 

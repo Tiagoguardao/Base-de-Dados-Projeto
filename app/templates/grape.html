@@ -7,7 +7,7 @@
 <h2>Pratos que combinam</h2>
 <ul>
   {% for d in dishes %}
-  <li><a href="{{ url_for('get_dish', name=d.Harmonizes) }}">{{ d.Harmonizes }}</a></li>
+  <li><a href="{{ url_for('get_dish', name=d.Harmonize) }}">{{ d.Harmonize }}</a></li>
   {% endfor %}
 </ul>
 
@@ -27,7 +27,7 @@
     <td>{{ w.Type }}</td>
     <td>{{ (w.ABV|string ~ '%') if w.ABV is not none else '—' }}</td>
     <td>{% if w.RegionID is not none %}<a href="{{ url_for('get_region', region_id=w.RegionID) }}">{{ w.RegionName }}</a>{% else %}—{% endif %}</td>
-    <td>{% if w.Winery is not none %}<a href="{{ url_for('get_winery', winery_id=w.Winery) }}">{{ w.WineryName }}</a>{% else %}—{% endif %}</td>
+    <td>{% if w.WineryID is not none %}<a href="{{ url_for('get_winery', winery_id=w.WineryID) }}">{{ w.WineryName }}</a>{% else %}—{% endif %}</td>
   </tr>
   {% endfor %}
 </table>

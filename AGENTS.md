@@ -26,8 +26,8 @@ Snapshot verified on 2026-12-05:
   - `GRAPE`: 188
   - `HARMONIZATION`: 46
   - `VINTAGE`: 30251
-  - `WINE_GRAPE`: 1584
-  - `WINE_HARMONIZATION`: 4199
+  - `"WINE-GRAPE"`: 1584
+  - `"WINE-HARMONIZATION"`: 4199
 
 Generated artifacts currently include `data/Wines.db` and the `data/csv/` directory.
 Treat these as build outputs unless a task explicitly requires committing them.
@@ -42,16 +42,17 @@ Treat these as build outputs unless a task explicitly requires committing them.
 - `data/Wines.db`: generated SQLite database.
 - `data/csv/`: generated normalized CSV files, one per relational table.
 - `queries/perguntas.md`: ten SQL exercises in increasing difficulty.
-- `queries/queries.sql`: the ten queries used by the web application.
-- `queries/consultas.sql`: complete reference solutions for those ten exercises.
+- `queries/consultas.sql`: the ten SQL queries used by the app and section 2.2.
+- `queries/queries.sql`: earlier SQL for the same questions.
 - `Modelos/Wines- modelo relacional.jpg.png`: original diagram used as the
   visual reference.
 - `Modelos/X-Wines-modelo-relacional.svg`: corrected, editable relational
   diagram.
 - `Modelos/X-Wines-modelo-relacional.png`: rendered corrected diagram.
 - `Bases de Dados.pdf`: assignment specification.
-- `site/app.py`, `site/server.py`, `site/static/style.css`, `site/README.md`, and `site/README.html`:
-  application/web scaffolding for a later project phase.
+- `app/`: final Flask application. See `app/README.md` for setup and verification.
+- `app/Wines.db`: byte-identical copy of `data/Wines.db`, beside `app.py`.
+- `historico/site-diogo/`: Diogo's earlier Flask application and documentation.
 
 Preserve all original datasets, notebooks, PDFs, and reference images. Do not
 edit or overwrite them unless the user explicitly requests it.
@@ -66,8 +67,8 @@ Known problems in that file:
 - It uses `csv.DictReader` with the default comma delimiter, so it does not
   correctly read `data/4-XWines/X-Wines.tsv`.
 - Its default input is the nonexistent root-level `X-Wines.csv`.
-- Its `TABLES` mapping uses stale column names such as `Winery`, `Grapes`,
-  `Harmonizes`, and `Vintages`, which do not match `data/schema.sql`.
+- Its `TABLES` mapping uses legacy link table names and legacy identifiers
+  for the winery key and the harmonization link column.
 - It discards `N.V.` values, whereas the current schema deliberately stores
   `N.V.` as a valid vintage.
 
@@ -78,25 +79,26 @@ into full agreement with `data/build_database.py` and `data/schema.sql`.
 
 The database contains these tables and relationships:
 
-- `COUNTRY(Code PK, Country)`
+- `COUNTRY(Code PK NOT NULL, Country)`
 - `REGION(RegionID PK, Code FK -> COUNTRY.Code, RegionName)`
 - `WINERY(WineryID PK, Website NULL, WineryName)`
 - `WINE(WineID PK, RegionID FK -> REGION.RegionID, WineryID FK ->
   WINERY.WineryID, ABV, Body, Type, Elaborate, WineName, Acidity)`
-- `GRAPE(Grape PK)`
-- `HARMONIZATION(Harmonization PK)`
-- `VINTAGE(WineID PK/FK -> WINE.WineID, Vintage PK)`
-- `WINE_GRAPE(WineID PK/FK -> WINE.WineID, Grape PK/FK -> GRAPE.Grape)`
-- `WINE_HARMONIZATION(WineID PK/FK -> WINE.WineID, Harmonization PK/FK ->
-  HARMONIZATION.Harmonization)`
+- `GRAPE(Grapes PK NOT NULL)`
+- `HARMONIZATION(Harmonizes PK NOT NULL)`
+- `VINTAGE(WineID PK/FK -> WINE.WineID, Vintages PK)`
+- `"WINE-GRAPE"(WineID PK/FK -> WINE.WineID, Grapes PK/FK -> GRAPE.Grapes)`
+- `"WINE-HARMONIZATION"(WineID PK/FK -> WINE.WineID, Harmonize PK/FK ->
+  HARMONIZATION.Harmonizes)`
 
-The link tables implement the many-to-many relationships. `Website` is
-nullable. `ABV` is constrained to 0 through 100. `Vintage` is text because
+The link tables implement the many-to-many relationships; SQL must quote
+`"WINE-GRAPE"` and `"WINE-HARMONIZATION"` with double quotes. `Website` is
+nullable. `ABV` is constrained to 0 through 100. `Vintages` is text because
 the source domain contains four-digit years and the special value `N.V.`.
 
 Indexes exist for foreign-key and commonly searched columns. Foreign-key
-cascades are defined from `VINTAGE`, `WINE_GRAPE`, and
-`WINE_HARMONIZATION` to `WINE`.
+cascades are defined from `VINTAGE`, `"WINE-GRAPE"`, and
+`"WINE-HARMONIZATION"` to `WINE`.
 
 ## Data cleaning and normalization rules
 
@@ -116,9 +118,9 @@ cascades are defined from `VINTAGE`, `WINE_GRAPE`, and
 10. Preserves valid four-digit vintages and `N.V.`.
 11. Converts an empty winery website to SQL `NULL`.
 12. Exports one UTF-8 CSV per table.
-13. Builds a temporary SQLite database from `data/schema.sql`, imports tables in
-    parent-before-child order, validates counts and foreign keys, and only then
-    replaces the requested output database.
+13. Builds a temporary SQLite database from `data/schema.sql`, populates tables
+    from the cleaned dataframes in parent-before-child order, validates counts
+    and foreign keys, and only then replaces the requested output database.
 
 Keep table identifiers and CSV column names synchronized across
 `data/schema.sql`, `TABLE_COLUMNS`, export order, import order, validation, SQL
@@ -136,6 +138,7 @@ Run with the defaults:
 
 ```bash
 python3 data/build_database.py
+cp data/Wines.db app/Wines.db
 ```
 
 The defaults are:
@@ -195,8 +198,8 @@ files are:
 - editable source: `Modelos/X-Wines-modelo-relacional.svg`
 - rendered image: `Modelos/X-Wines-modelo-relacional.png`
 
-The corrected names include `WINE_GRAPE`, `WINE_HARMONIZATION`, `Grape`,
-`Harmonization`, and `Vintage`, matching `data/schema.sql`.
+The diagram identifiers include `WINE-GRAPE`, `WINE-HARMONIZATION`, `Grapes`,
+`Harmonize`, `Harmonizes`, and `Vintages`, matching `data/schema.sql`.
 
 If the schema changes, update both diagram files and verify the PNG visually.
 
@@ -243,6 +246,4 @@ selecting `data/Wines.db`. Queries can be run from a query console.
 - Document behavior for missing, duplicate, malformed, and non-vintage data.
 - Avoid committing `.DS_Store`, notebook checkpoints, virtual environments,
   temporary databases, or other machine-specific artifacts.
-- Treat the generic web-app README as scaffolding, not as authoritative
-  documentation for the data pipeline.
 - Report assumptions about ambiguous source data in the final handoff.

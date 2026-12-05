@@ -26,7 +26,7 @@
 {% if dishes %}
 <ul class="links">
   {% for dish in dishes %}
-  <li><a href="{{ url_for('get_dish', name=dish.Harmonizes) }}">{{ dish.Harmonizes }}</a></li>
+  <li><a href="{{ url_for('get_dish', name=dish.Harmonize) }}">{{ dish.Harmonize }}</a></li>
   {% endfor %}
 </ul>
 {% else %}<p>Sem pratos registados.</p>{% endif %}
