@@ -204,7 +204,6 @@ def not_found(_error):
 # Castas (tabela GRAPE)
 
 # Lista de todas as castas, com o número de vinhos de cada uma
-@APP.route("/GRAPE")
 @APP.route("/grapes")
 def list_grapes():
     grapes = db.execute(
@@ -218,7 +217,6 @@ def list_grapes():
 
 
 # Página de uma casta: os vinhos feitos com ela e os pratos que combinam
-@APP.route("/GRAPE/<path:name>")
 @APP.route("/grapes/<path:name>")
 def get_grape(name):
     grape = db.execute(
@@ -254,7 +252,6 @@ def get_grape(name):
 # Pratos (tabela HARMONIZATION)
 
 # Lista de todos os pratos, com o número de vinhos de cada um
-@APP.route("/HARMONIZATION")
 @APP.route("/dishes")
 def list_dishes():
     dishes = db.execute(
@@ -270,7 +267,6 @@ def list_dishes():
 
 
 # Página de um prato: os vinhos que combinam e as castas desses vinhos
-@APP.route("/HARMONIZATION/<path:name>")
 @APP.route("/dishes/<path:name>")
 def get_dish(name):
     dish = db.execute(

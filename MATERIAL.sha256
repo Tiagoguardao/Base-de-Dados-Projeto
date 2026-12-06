@@ -1,7 +1,7 @@
 6dcd271d5f42a04d0e9beffe3cf0e489a462fcd974a2892b542ed18b565ae519  .gitignore
 74c6718cbfc6d82db7715d7778bfb19f02e2974afa1d7d03d9c1e1cb01a412d9  AGENTS.md
 8b87733d47a029368c7841ba23b013bdaa60ee7b652c92438cbc53d73e7052fc  Bases de Dados.pdf
-989a589de05027edba903f0f0bc8c40493f27db8de85d7a9edb8815c75ff027c  ESTADO.md
+ce3b9c46c71f191aa407004c5ccc563637bacc203fbbfa610ec5e816fd3ff7b7  ESTADO.md
 1f5740d55bb0eb5b401325fee2d2da0a4a0ac72353fe7e48b8b153e62bc60f79  MATERIAL.md
 bb70bd019f59272651e76060ea9379096908017177fd5da43bf7e06df75d19ca  Modelos/WhatsApp Image 2026-11-12 at 18.49.54.jpeg
 d25b53a5970a8f250d31afcca479d6fc635b90b8067e3c682f511a7bd9abd928  Modelos/Wines- modelo relacional.jpg.png
@@ -16,7 +16,7 @@ b107cfe8f85b3b67d025198bd24b1d759296634f41835d3a2fd7b606da232b3a  Modelos/histor
 880e01e0957bcfbae9c4cacc9586c25be49e1f1e39843c7703a58e2e6ecb0b2a  README.md
 8266a6db4d21edcee4b75297c44dd5bddeda4e85c8e86f9ced2fa22d81300ec3  app/README.md
 53872ff971aba27aa04dd67936d33b2b5c4e07b05227edcff15304e8814bc52a  app/Wines.db
-af707d0b44f4f266603059bb9c58321dafada3225655ec107691a2a3ac62590c  app/app.py
+112f16b570ce7b245e694269f906d86fe909e4b357caece2cdb597ac0bae6e89  app/app.py
 bfb80051f5478979fc060e4e2b1bec4d1fafb2fa7d038d7eeff220419038ca55  app/db.py
 014893f97f96e262d3ef0f0d31ea5b621a8c5fa1bccb49617ce7eb85407ec9b6  app/queries.py
 35fde835d2cdf4ccbfb67738c7e5d2f8829fd441d3cbcb34b1f4c948a0a11cd4  app/requirements.txt
@@ -40,9 +40,9 @@ c5036ba056847e88b8787906a02db9eff842de6d12ca6bb75a97bb7cc21cc7af  app/templates/
 246de1d54af561912e4a1c351a7d1785498bd116a7f4a2fb32747764cf6aae9a  app/templates/wine.html
 3ab88e93b046c3c8b73bfc99cd1ef561939b2d2a5e9d976dfe85a892c42d7545  app/templates/winery-list.html
 4030934332dda0ec54946c1286088057eb78e1e47ceb4a1cd4cd3c2f7fa93f8a  app/templates/winery.html
-dcb0fab38e31f104ac3cb3d18820a73f88726abcd423c01f529726deacc6f5f0  app/verify.py
-18d2a9b6aad507f60e20785ee67aa78781603ba3f5c9b310a6adde25ff17f168  apresentacao/Apresentação - Grupo 48 (X-Wines).pdf
-7d8a498cfc67362b15ecd7017ade24ede1b5d97d71330bf66f3d2a33c648b720  apresentacao/Apresentação - Grupo 48 (X-Wines).pptx
+7e5fe8e2541c0a605f7d44704c1d2c3f0183cdeb35ac41ffb68c58184f52de4a  app/verify.py
+88eb78ea343ef8cd1e17bc9671897061a36ac099febb6d62a3c0e53a3ebb8e20  apresentacao/Apresentação - Grupo 48 (X-Wines).pdf
+26a27ea5d299fcce705e25cf65a5f33cd8673b3dc8e4ed45b3c35ff389aebd68  apresentacao/Apresentação - Grupo 48 (X-Wines).pptx
 8ff7674841711ca565201b0cee93c5fae74b20ace1251f79d0c8a8cabc5ed3d3  data/4-XWines/X-Wines.tsv
 8f3e4dd2c690a4e29f93db1a4d0e56195db0b03d3a6d88498e6f0fed48d81a66  data/4-XWines/X-Wines.txt
 4011d72a06e145eb0a7a4e01740b194735580283c38a7df0fd751c784b7a3ad9  data/4-XWines/X-Wines.xlsx
@@ -97,8 +97,8 @@ a35537212e1e485952d5817b9f25ec74cd527264c74f4d329c26db5325b87c9c  queries/consul
 77178c35ae39be684f34fac6c6948685f98a95260817c3d7c4a52df373ef3de2  queries/perguntas.md
 8f904db7874b5e69376bf4cfd5bf1eecd350ca4f16a3501859ccb28c7b62f1e2  queries/queries.sql
 e32f2de5f79dd26e3c9d1eddd27ca239144460393c36bd33b7b6043a56a6f088  queries/rascunho.sql
-f9ceda421cfc6d035fdeb8214a8278446efcd46697f6884153a86d95323922b7  relatorio/Relatório - Grupo 48 (X-Wines).docx
-f1d474e96e87a6b70c89fdc4c0ac6b9af49d727dcac692e1d90b3a5309c9c847  relatorio/Relatório - Grupo 48 (X-Wines).pdf
+5f5802464801e84e0f4e69483fbfc4d1b588f1ec84857c0350ff4e98992b8fe9  relatorio/Relatório - Grupo 48 (X-Wines).docx
+69abc1811b8f45ea6392f1baa42caf171490aa3f9d84c3eb2fe8ec5c0c532d10  relatorio/Relatório - Grupo 48 (X-Wines).pdf
 cba06a1021bc7725e0ecb2c624fe0c2accea26b10096e21908d70f312ffd393a  relatorio/seccoes/2.1 - Povoamento de tabelas (Daniel).rtf
 f52649079a761ba65927c8c5b6c8fa7d28346c4d8b0dfa1a61eaefafd6fbff2f  relatorio/seccoes/2.2 - Interrogações SQL (Diogo).md
 b9062001e3afb9e26ddfaccb6b88d48cd7198f1c9520b3022633964f3a39cbf7  relatorio/seccoes/2.3 - Aplicação Python (Tiago).docx

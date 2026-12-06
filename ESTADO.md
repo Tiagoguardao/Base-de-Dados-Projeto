@@ -11,7 +11,7 @@ Apresentação: semana de 14 a 18 de dezembro.
   `data/Wines.db`. O relatório inclui o SQL, as cinco primeiras linhas e o
   total de cada resultado.
 - O verificador da aplicação confirmou HTTP 200 em 32 859 URLs alcançáveis e
-  testou as ligações de compatibilidade e os casos de erro 404.
+  testou os casos de erro 404.
 
 ## Requisitos do enunciado
 

@@ -94,15 +94,14 @@ def main():
                  "/vintages?page=0", "/vintages?page=999999", "/queries/0", "/queries/11",
                  "/wines/9223372036854775808"):
         assert client.get(path).status_code == 404, path
-    for path in ("/GRAPE", "/GRAPE/Syrah/Shiraz", "/HARMONIZATION",
-                 "/HARMONIZATION/Beef", "/vintages/100001/N.V.", "/static/style.css"):
+    for path in ("/vintages/100001/N.V.", "/static/style.css"):
         assert client.get(path).status_code == 200, path
 
     print(f"HTTP 200 on {len(visited):,} distinct linked pages and URLs.")
     print("Detail pages per route:", expected)
     print("Results per query:", query_counts)
     print(f"Checked {dynamic_sql} parameterized app SQL calls and all query bindings.")
-    print("Database integrity, foreign keys, compatibility URLs and 404 cases passed.")
+    print("Database integrity, foreign keys and 404 cases passed.")
 
 
 if __name__ == "__main__":
