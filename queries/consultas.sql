@@ -9,7 +9,7 @@ ORDER BY Country;
 
 
 -- 2. Seleção, intervalo e ordenação por vários critérios
--- Quais são os vinhos tintos com teor alcoólico entre 14% e 15%, inclusive?
+-- Quais são os vinhos do tipo Red com ABV entre 14% e 15%, inclusive?
 -- Apresente o nome e o ABV, ordenados primeiro por ABV de forma decrescente
 -- e depois pelo nome do vinho.
 -- Ligação: WineID (VINHO) -> /wines/<id>
@@ -24,12 +24,12 @@ ORDER BY ABV DESC, WineName;
 
 -- 3. Junção de quatro tabelas
 -- Quais são os vinhos produzidos em Portugal? Apresente o nome do vinho,
--- a adega, a região e o ABV. Ordene por região e depois pelo nome do vinho.
+-- o produtor, a região e o ABV. Ordene por região e depois pelo nome do vinho.
 -- Ligações: WineID (VINHO) -> /wines/<id>,
--- WineryID (ADEGA) -> /wineries/<id>,
+-- WineryID (PRODUTOR) -> /wineries/<id>,
 -- RegionID (REGIAO) -> /regions/<id>
 SELECT w.WineName AS VINHO,
-       wy.WineryName AS ADEGA,
+       wy.WineryName AS PRODUTOR,
        r.RegionName AS REGIAO,
        w.ABV,
        w.WineID,
@@ -45,12 +45,12 @@ ORDER BY r.RegionName, w.WineName;
 
 -- 4. Relações muitos-para-muitos
 -- Quais são os vinhos feitos com Cabernet Sauvignon e recomendados para
--- acompanhar Beef? Apresente, sem repetições, o vinho e a respetiva adega,
--- ordenados pelo nome do vinho e da adega.
+-- acompanhar Beef? Apresente, sem repetições, o vinho e o respetivo produtor,
+-- ordenados pelo nome do vinho e do produtor.
 -- Ligações: WineID (VINHO) -> /wines/<id>,
--- WineryID (ADEGA) -> /wineries/<id>
+-- WineryID (PRODUTOR) -> /wineries/<id>
 SELECT DISTINCT w.WineName AS VINHO,
-                wy.WineryName AS ADEGA,
+                wy.WineryName AS PRODUTOR,
                 w.WineID,
                 wy.WineryID
 FROM WINE AS w
@@ -113,62 +113,62 @@ ORDER BY c.Country;
 
 
 -- 8. Comparação com uma média calculada
--- Quais são as adegas cujo número de vinhos é superior à média do número de
--- vinhos por adega? Apresente a adega e o número de vinhos (NUM_VINHOS),
--- ordenados por número decrescente e depois pelo nome da adega.
--- Ligação: WineryID (ADEGA) -> /wineries/<id>
-WITH VINHOS_POR_ADEGA AS (
+-- Quais são os produtores cujo número de vinhos é superior à média do número de
+-- vinhos por produtor? Apresente o produtor e o número de vinhos (NUM_VINHOS),
+-- ordenados por número decrescente e depois pelo nome do produtor.
+-- Ligação: WineryID (PRODUTOR) -> /wineries/<id>
+WITH VINHOS_POR_PRODUTOR AS (
     SELECT WineryID,
            COUNT(*) AS NUM_VINHOS
     FROM WINE
     GROUP BY WineryID
 )
-SELECT wy.WineryName AS ADEGA,
+SELECT wy.WineryName AS PRODUTOR,
        v.NUM_VINHOS,
        wy.WineryID
-FROM VINHOS_POR_ADEGA AS v
+FROM VINHOS_POR_PRODUTOR AS v
 JOIN WINERY AS wy ON wy.WineryID = v.WineryID
 WHERE v.NUM_VINHOS > (
     SELECT AVG(NUM_VINHOS)
-    FROM VINHOS_POR_ADEGA
+    FROM VINHOS_POR_PRODUTOR
 )
 ORDER BY v.NUM_VINHOS DESC, wy.WineryName;
 
 
 -- 9. Quantificação universal sobre um conjunto de valores
 -- Quais são os vinhos recomendados para acompanhar simultaneamente Beef,
--- Lamb e Poultry? Apresente o vinho e a adega, ordenados pelo vinho e adega.
+-- Lamb e Poultry? Apresente o vinho e o produtor, ordenados pelo vinho e produtor.
 -- Ligações: WineID (VINHO) -> /wines/<id>,
--- WineryID (ADEGA) -> /wineries/<id>
+-- WineryID (PRODUTOR) -> /wineries/<id>
 SELECT w.WineName AS VINHO,
-       wy.WineryName AS ADEGA,
+       wy.WineryName AS PRODUTOR,
        w.WineID,
        wy.WineryID
 FROM WINE AS w
 JOIN WINERY AS wy ON wy.WineryID = w.WineryID
 JOIN "WINE-HARMONIZATION" AS wh ON wh.WineID = w.WineID
 WHERE wh.Harmonize IN ('Beef', 'Lamb', 'Poultry')
-GROUP BY w.WineID, w.WineName, wy.WineryName
+GROUP BY w.WineID, w.WineName, wy.WineryID, wy.WineryName
 HAVING COUNT(DISTINCT wh.Harmonize) = 3
 ORDER BY w.WineName, wy.WineryName;
 
 
 -- 10. Igualdade exata de conjuntos com exclusão de pares simétricos
--- Encontre pares de vinhos diferentes, de adegas diferentes mas do mesmo
+-- Encontre pares de vinhos diferentes, de produtores diferentes mas do mesmo
 -- país, que tenham o mesmo Type, Elaborate, Body, Acidity e ABV, exatamente o
--- mesmo conjunto de castas e exatamente o mesmo conjunto de harmonizações.
--- Cada par deve aparecer apenas uma vez. Apresente país, vinhos e adegas,
+-- mesmo conjunto de castas e exatamente o mesmo conjunto de pratos.
+-- Cada par deve aparecer apenas uma vez. Apresente país, vinhos e produtores,
 -- ordenados pelo país e pelos nomes dos vinhos.
 -- Ligações: Code (PAIS) -> /countries/<code>,
 -- WineID_1 (VINHO_1) -> /wines/<id>,
--- WineryID_1 (ADEGA_1) -> /wineries/<id>,
+-- WineryID_1 (PRODUTOR_1) -> /wineries/<id>,
 -- WineID_2 (VINHO_2) -> /wines/<id>,
--- WineryID_2 (ADEGA_2) -> /wineries/<id>
+-- WineryID_2 (PRODUTOR_2) -> /wineries/<id>
 SELECT c1.Country AS PAIS,
        w1.WineName AS VINHO_1,
-       wy1.WineryName AS ADEGA_1,
+       wy1.WineryName AS PRODUTOR_1,
        w2.WineName AS VINHO_2,
-       wy2.WineryName AS ADEGA_2,
+       wy2.WineryName AS PRODUTOR_2,
        c1.Code,
        w1.WineID AS WineID_1,
        wy1.WineryID AS WineryID_1,
