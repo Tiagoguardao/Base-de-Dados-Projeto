@@ -10,7 +10,7 @@ Apresentação: semana de 14 a 18 de dezembro.
 - As dez interrogações de `queries/queries.sql` foram executadas em
   `data/Wines.db`. O relatório inclui o SQL, as cinco primeiras linhas e o
   total de cada resultado.
-- Um teste que segue todas as ligações a partir de `/` deu HTTP 200 em 32 658
+- Um teste que segue todas as ligações a partir de `/` deu HTTP 200 em 32 860
   páginas (8 de dezembro de 2026), também a partir do zip de entrega.
 
 ## Requisitos do enunciado
@@ -26,7 +26,7 @@ Apresentação: semana de 14 a 18 de dezembro.
 | 4d / F1 | Página inicial com acesso aos dados | Feito |
 | F2 | Listas e detalhes das entidades | Feito, incluindo colheitas |
 | F3 | Endpoints das 10 interrogações | Feito (`/querie1` a `/querie10`) |
-| F4 | Ligações HTML entre registos relacionados | Feito pelas chaves externas; nos resultados, só as queries 1, 6, 8 e 10 devolvem colunas de chave e têm ligações |
+| F4 | Ligações HTML entre registos relacionados | Feito pelas chaves externas e nos resultados das dez queries |
 | F5 | SQL parametrizado | Feito, com parâmetros para os valores recebidos nos pedidos |
 | 5a | Relatório no modelo do professor | Feito, em DOCX e PDF. Falta preencher a capa da cópia de entrega |
 | 5b | Apresentação | Slides feitos, em PPTX e PDF. Falta o ensaio |

@@ -5,6 +5,16 @@
 
 <p>Tabela VINTAGE</p>
 
+<p>Página {{ page }} de {{ last_page }} ({{ total }} colheitas).</p>
+<p>
+  {% if page > 1 %}
+  <a href="{{ url_for('list_vintages', page=page-1) }}">Anterior</a>
+  {% endif %}
+  {% if page < last_page %}
+  <a href="{{ url_for('list_vintages', page=page+1) }}">Seguinte</a>
+  {% endif %}
+</p>
+
 <table>
   <tr>
     <th>WineID</th>

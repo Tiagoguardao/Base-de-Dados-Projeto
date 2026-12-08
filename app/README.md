@@ -35,6 +35,14 @@ Nota: o comando acima de ativação (`source venv/bin/activate`) deve ser execut
 
 O ficheiro `app/db.py` está configurado para utilizar a base de dados `data/Wines.db`.
 
+As dez queries têm ligações para os registos. A aplicação acrescenta apenas as
+colunas de chave necessárias, sem alterar `queries/queries.sql`. A lista de
+colheitas mostra 150 registos por página. Para verificar ambos:
+
+```sh
+python3 app/test_navigation.py
+```
+
 Configurado o parâmetro `DB_FILE`,  teste o acesso executando:
 
 ```

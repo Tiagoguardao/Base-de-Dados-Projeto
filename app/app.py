@@ -1,6 +1,6 @@
 import warnings
 warnings.filterwarnings("ignore", category=FutureWarning)
-from flask import render_template, Flask, abort
+from flask import render_template, Flask, abort, request
 from pathlib import Path
 import json
 import sqlite3
@@ -68,6 +68,18 @@ QUERY_KEYS = {
     'wine2id': 'wine',
     'wineryid': 'winery',
 }
+
+# Chaves acrescentadas aos resultados, sem alterar o ficheiro SQL do Diogo
+QUERY_LINK_COLUMNS = {
+    2: 'wineid',
+    3: 'a.wineid, b.wineryid, c.regionid',
+    4: 'a.wineid, b.wineryid',
+    5: 'c.code',
+    7: 'code',
+    9: 'a.wineid, b.wineryid',
+}
+
+VINTAGES_PER_PAGE = 150
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 QUERIES_DIRECTORY = PROJECT_ROOT / 'queries'
@@ -224,6 +236,9 @@ def get_query(number):
         abort(404)
 
     query = load_queries()[number - 1]
+    if number in QUERY_LINK_COLUMNS:
+        before, columns = query.rsplit('select ', 1)
+        query = before + 'select ' + QUERY_LINK_COLUMNS[number] + ', ' + columns
     cursor = db.execute(query)
     columns = [column[0] for column in cursor.description]
     targets = [QUERY_KEYS.get(column.lower()) for column in columns]
@@ -361,13 +376,27 @@ def get_dish(name):
 # Lista de todas as colheitas; a chave primária é (WineID, Vintages)
 @APP.route('/vintage')
 def list_vintages():
+    try:
+        page = int(request.args.get('page', '1'))
+    except ValueError:
+        abort(404)
+
+    total = db.execute('SELECT COUNT(*) FROM VINTAGE').fetchone()[0]
+    last_page = max(1, (total + VINTAGES_PER_PAGE - 1) // VINTAGES_PER_PAGE)
+    if not 1 <= page <= last_page:
+        abort(404)
+
     vintages = db.execute(
         '''
         SELECT WineID, Vintages
         FROM VINTAGE
         ORDER BY WineID, Vintages
-        ''').fetchall()
-    return render_template('vintage-list.html', vintages=vintages)
+        LIMIT ? OFFSET ?
+        ''', (VINTAGES_PER_PAGE, (page - 1) * VINTAGES_PER_PAGE)).fetchall()
+    return render_template(
+        'vintage-list.html', vintages=vintages,
+        page=page, last_page=last_page, total=total,
+    )
 
 
 # Página de uma colheita, com ligação para o vinho
