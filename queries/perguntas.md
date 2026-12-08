@@ -1,7 +1,7 @@
 # Dez interrogações SQL para a base de dados X-Wines
 
-As perguntas estão ordenadas por dificuldade crescente. As soluções completas
-e executáveis encontram-se em `consultas.sql`.
+As perguntas estão ordenadas por dificuldade crescente. As soluções do Diogo
+encontram-se em `queries.sql`.
 
 1. **Listagem simples:** apresente o código e o nome de todos os países,
    ordenados alfabeticamente pelo nome do país.
@@ -31,6 +31,6 @@ e executáveis encontram-se em `consultas.sql`.
 
 ## Técnicas cobertas
 
-`SELECT`, `WHERE`, `BETWEEN`, `ORDER BY`, `DISTINCT`, junções, relações
-muitos-para-muitos, `COUNT`, `AVG`, `ROUND`, `GROUP BY`, `HAVING`, CTEs,
-subconsultas correlacionadas, `NOT EXISTS` e quantificação universal.
+`SELECT`, `WHERE`, `LIKE`, `ORDER BY`, junções, `CROSS JOIN`, relações
+muitos-para-muitos, `COUNT`, `AVG`, `GROUP BY`, `HAVING`, CTEs (`WITH`),
+`IN`, `NOT IN` e quantificação universal.

@@ -1,21 +1,14 @@
 {% extends 'base.html' %}
+
 {% block content %}
-<h1>X-Wines</h1>
-<p>Explore os vinhos, as suas origens, as castas e os pratos com que combinam.</p>
-<h2>Explorar a base de dados</h2>
-<ul class="links">
-  <li><a href="{{ url_for('list_wines') }}">Vinhos</a></li>
-  <li><a href="{{ url_for('list_wineries') }}">Produtores</a></li>
-  <li><a href="{{ url_for('list_regions') }}">Regiões</a></li>
-  <li><a href="{{ url_for('list_countries') }}">Países</a></li>
-  <li><a href="{{ url_for('list_grapes') }}">Castas</a></li>
-  <li><a href="{{ url_for('list_dishes') }}">Pratos</a></li>
-  <li><a href="{{ url_for('list_vintages') }}">Colheitas</a></li>
-</ul>
-<h2 id="interrogacoes">Interrogações SQL</h2>
-<ol>
-  {% for number, query in queries %}
-  <li><a href="{{ url_for('show_query', number=number) }}">{{ query.title }}</a></li>
+<h1>Wines</h1>
+
+<p>Escolhe o que queres ver:</p>
+<ul>
+  {% for table_name, table in tables.items() %}
+  <li><a href="/{{ table_name }}">{{ table.title }}</a></li>
   {% endfor %}
-</ol>
+  <li><a href="/vintage">Colheitas</a></li>
+  <li><a href="/10queries">10 Queries</a></li>
+</ul>
 {% endblock %}

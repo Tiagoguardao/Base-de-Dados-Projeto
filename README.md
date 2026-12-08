@@ -5,9 +5,10 @@ base de dados SQLite e disponibiliza os dados através de uma aplicação Flask.
 
 ## Organização
 
-- [`app/`](app/): aplicação Flask final, desenvolvida pelo Tiago.
+- [`app/`](app/): aplicação Flask final (o site do Diogo, com as páginas das
+  colheitas e as ligações nos resultados das queries).
 - [`queries/`](queries/): perguntas e interrogações finais do Diogo em
-  [`consultas.sql`](queries/consultas.sql).
+  [`queries.sql`](queries/queries.sql).
 - [`data/`](data/): dataset original, pipeline de normalização, esquema SQL,
   CSVs normalizados e base de dados SQLite.
 - [`Modelos/`](Modelos/): diagramas ER e relacional, fontes draw.io
@@ -16,29 +17,27 @@ base de dados SQLite e disponibiliza os dados através de uma aplicação Flask.
   da app) e plano de trabalho do grupo.
 - [`relatorio/`](relatorio/): secções do relatório já escritas.
 - [`historico/`](historico/): versões anteriores da app e do esquema. O site
-  anterior do Diogo está em [`historico/site-diogo/`](historico/site-diogo/).
+  do Diogo, como estava a 5 de dezembro, está em [`historico/site-diogo/`](historico/site-diogo/).
 - [`MATERIAL.md`](MATERIAL.md): origem de cada ficheiro;
   [`ESTADO.md`](ESTADO.md): estado face ao enunciado e tarefas em falta.
 
 ## Executar a aplicação
 
 ```bash
-cd app
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install -r requirements.txt
-python3 server.py
+python -m pip install flask
+python3 app/server.py
 ```
 
-Depois, abra <http://localhost:9000>. A aplicação usa `Wines.db` na mesma
-pasta de `app.py`.
+Depois, abra <http://localhost:9000>. A aplicação usa `data/Wines.db` e lê as
+queries de `queries/queries.sql` e as perguntas de `queries/perguntas.json`.
 
 ## Reconstruir a base de dados
 
 ```bash
 python3 -m pip install -r data/requirements.txt
 python3 data/build_database.py
-cp data/Wines.db app/Wines.db
 ```
 
 Os caminhos predefinidos do pipeline apontam para os ficheiros dentro de

@@ -1,214 +1,266 @@
-from flask import Flask, abort, render_template, request, url_for
-
+import warnings
+warnings.filterwarnings("ignore", category=FutureWarning)
+from flask import render_template, Flask, abort
+from pathlib import Path
+import json
+import sqlite3
+import logging
 import db
-from queries import QUERIES
-
 
 APP = Flask(__name__)
-APP.teardown_appcontext(db.close)
-VINTAGES_PER_PAGE = 150
-SQLITE_MAX_INTEGER = 2**63 - 1
+
+TABLES = {
+    'country': {
+        'name': 'COUNTRY',
+        'title': 'Países',
+        'columns': ('Code', 'Country'),
+        'primary_key': 'Code',
+    },
+    'grape': {
+        'name': 'GRAPE',
+        'title': 'Castas',
+        'columns': ('Grapes',),
+        'primary_key': 'Grapes',
+    },
+    'harmonization': {
+        'name': 'HARMONIZATION',
+        'title': 'Pratos',
+        'columns': ('Harmonizes',),
+        'primary_key': 'Harmonizes',
+    },
+    'region': {
+        'name': 'REGION',
+        'title': 'Regiões',
+        'columns': ('RegionID', 'Code', 'RegionName'),
+        'primary_key': 'RegionID',
+        'foreign_keys': {
+            'Code': 'country',
+        },
+    },
+    'wine': {
+        'name': 'WINE',
+        'title': 'Vinhos',
+        'columns': (
+            'WineID', 'RegionID', 'WineryID', 'ABV', 'Body', 'Type',
+            'Elaborate', 'WineName', 'Acidity',
+        ),
+        'primary_key': 'WineID',
+        'foreign_keys': {
+            'RegionID': 'region',
+            'WineryID': 'winery',
+        },
+    },
+    'winery': {
+        'name': 'WINERY',
+        'title': 'Produtores',
+        'columns': ('WineryID', 'Website', 'WineryName'),
+        'primary_key': 'WineryID',
+    },
+}
+
+# Colunas de chave nos resultados das queries e a tabela para onde ligam
+QUERY_KEYS = {
+    'code': 'country',
+    'grapes': 'grape',
+    'regionid': 'region',
+    'wineid': 'wine',
+    'wine1id': 'wine',
+    'wine2id': 'wine',
+    'wineryid': 'winery',
+}
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+QUERIES_DIRECTORY = PROJECT_ROOT / 'queries'
+QUERIES_FILE = QUERIES_DIRECTORY / 'queries.sql'
+QUESTIONS_FILE = QUERIES_DIRECTORY / 'perguntas.json'
 
 
-@APP.route("/")
+def load_questions():
+    """Lê as perguntas apresentadas nas páginas das dez queries."""
+    questions = json.loads(QUESTIONS_FILE.read_text(encoding='utf-8'))
+    if not isinstance(questions, list) or len(questions) != 10:
+        raise RuntimeError('O ficheiro perguntas.json deve conter dez perguntas.')
+    if not all(isinstance(question, str) for question in questions):
+        raise RuntimeError('Todas as perguntas devem ser texto.')
+    return tuple(questions)
+
+
+QUESTIONS = load_questions()
+
+
+def load_queries():
+    """Lê as dez queries do ficheiro criado para o projeto."""
+    queries = []
+    statement = ''
+
+    for line in QUERIES_FILE.read_text(encoding='utf-8').splitlines(keepends=True):
+        statement += line
+        if sqlite3.complete_statement(statement):
+            queries.append(statement.strip().removesuffix(';').strip())
+            statement = ''
+
+    if statement.strip():
+        raise RuntimeError('A última query do ficheiro não termina com ponto e vírgula.')
+    if len(queries) != len(QUESTIONS):
+        raise RuntimeError(
+            f'O ficheiro queries.sql deve conter {len(QUESTIONS)} queries; '
+            f'foram encontradas {len(queries)}.'
+        )
+
+    return queries
+
+# Start page
+@APP.route('/')
 def index():
-    return render_template("index.html", queries=enumerate(QUERIES, start=1))
+    return render_template('index.html', tables=TABLES)
 
 
-@APP.route("/wines")
-def list_wines():
-    wines = db.execute("""
-        SELECT WineID, WineName, Type, ABV,
-               WINE.WineryID, WineryName, WINE.RegionID, RegionName
-        FROM WINE
-        JOIN WINERY ON WINERY.WineryID = WINE.WineryID
-        JOIN REGION ON REGION.RegionID = WINE.RegionID
-        ORDER BY WineName COLLATE NOCASE, WineID
-    """).fetchall()
-    return render_template("wine-list.html", wines=wines)
+def get_url_key(table_name, key):
+    """Formata uma chave para o URL da respetiva tabela."""
+    if table_name == 'country':
+        return str(key).lower()
+    return key
 
 
-@APP.route(f"/wines/<int(max={SQLITE_MAX_INTEGER}):wine_id>")
-def get_wine(wine_id):
-    wine = db.execute("""
-        SELECT WINE.*, WineryName, RegionName
-        FROM WINE
-        LEFT JOIN WINERY ON WINERY.WineryID = WINE.WineryID
-        LEFT JOIN REGION ON REGION.RegionID = WINE.RegionID
-        WHERE WineID = ?
-    """, (wine_id,)).fetchone()
-    if wine is None:
+def get_table_cells(record, table_name, table, link_primary_key=False):
+    """Prepara os valores e os links das chaves de uma linha."""
+    cells = []
+    foreign_keys = table.get('foreign_keys', {})
+
+    for column in table['columns']:
+        value = record[column]
+        target_table = foreign_keys.get(column)
+
+        if link_primary_key and column == table['primary_key']:
+            target_table = table_name
+
+        cells.append({
+            'value': value,
+            'target_table': target_table,
+            'target_key': (
+                get_url_key(target_table, value)
+                if target_table is not None else None
+            ),
+        })
+
+    return cells
+
+
+# ---------------------------------------------------------------
+# Conteúdo das tabelas e detalhe por chave primária
+# ---------------------------------------------------------------
+
+@APP.route('/<table_name>')
+def list_table(table_name):
+    table = TABLES.get(table_name)
+    if table is None:
         abort(404)
 
-    grapes = db.execute("""
-        SELECT Grapes FROM "WINE-GRAPE" WHERE WineID = ? ORDER BY Grapes
-    """, (wine_id,)).fetchall()
-    dishes = db.execute("""
-        SELECT Harmonize FROM "WINE-HARMONIZATION"
-        WHERE WineID = ? ORDER BY Harmonize
-    """, (wine_id,)).fetchall()
-    vintages = db.execute("""
-        SELECT Vintages FROM VINTAGE WHERE WineID = ? ORDER BY Vintages DESC
-    """, (wine_id,)).fetchall()
+    columns = table['columns']
+    primary_key = table['primary_key']
+    sql = (
+        f"SELECT {', '.join(columns)} "
+        f"FROM {table['name']} "
+        f"ORDER BY {primary_key}"
+    )
+    records = db.execute(sql).fetchall()
+    rows = [
+        get_table_cells(record, table_name, table, link_primary_key=True)
+        for record in records
+    ]
+
     return render_template(
-        "wine.html", wine=wine, grapes=grapes, dishes=dishes, vintages=vintages
+        'table-list.html',
+        table_name=table_name,
+        database_table=table['name'],
+        title=table['title'],
+        columns=columns,
+        rows=rows,
     )
 
 
-@APP.route("/wineries")
-def list_wineries():
-    wineries = db.execute("""
-        SELECT WineryID, WineryName FROM WINERY ORDER BY WineryName COLLATE NOCASE, WineryID
-    """).fetchall()
-    return render_template("winery-list.html", wineries=wineries)
-
-
-@APP.route(f"/wineries/<int(max={SQLITE_MAX_INTEGER}):winery_id>")
-def get_winery(winery_id):
-    winery = db.execute("""
-        SELECT WineryID, WineryName, Website FROM WINERY WHERE WineryID = ?
-    """, (winery_id,)).fetchone()
-    if winery is None:
+@APP.route('/<table_name>/<path:primary_key>')
+def get_table_row(table_name, primary_key):
+    table = TABLES.get(table_name)
+    if table is None:
         abort(404)
 
-    wines = db.execute("""
-        SELECT WineID, WineName FROM WINE
-        WHERE WineryID = ? ORDER BY WineName COLLATE NOCASE, WineID
-    """, (winery_id,)).fetchall()
-    return render_template("winery.html", winery=winery, wines=wines)
+    if table_name == 'country':
+        primary_key = primary_key.upper()
 
-
-@APP.route("/regions")
-def list_regions():
-    regions = db.execute("""
-        SELECT RegionID, RegionName, COUNTRY.Code, Country
-        FROM REGION JOIN COUNTRY ON COUNTRY.Code = REGION.Code
-        ORDER BY RegionName COLLATE NOCASE, RegionID
-    """).fetchall()
-    return render_template("region-list.html", regions=regions)
-
-
-@APP.route(f"/regions/<int(max={SQLITE_MAX_INTEGER}):region_id>")
-def get_region(region_id):
-    region = db.execute("""
-        SELECT RegionID, RegionName, COUNTRY.Code, Country
-        FROM REGION JOIN COUNTRY ON COUNTRY.Code = REGION.Code
-        WHERE RegionID = ?
-    """, (region_id,)).fetchone()
-    if region is None:
+    columns = table['columns']
+    sql = (
+        f"SELECT {', '.join(columns)} "
+        f"FROM {table['name']} "
+        f"WHERE {table['primary_key']} = ?"
+    )
+    record = db.execute(sql, (primary_key,)).fetchone()
+    if record is None:
         abort(404)
 
-    wines = db.execute("""
-        SELECT WineID, WineName FROM WINE
-        WHERE RegionID = ? ORDER BY WineName COLLATE NOCASE, WineID
-    """, (region_id,)).fetchall()
-    return render_template("region.html", region=region, wines=wines)
-
-
-@APP.route("/countries")
-def list_countries():
-    countries = db.execute("""
-        SELECT Code, Country FROM COUNTRY ORDER BY Country COLLATE NOCASE, Code
-    """).fetchall()
-    return render_template("country-list.html", countries=countries)
-
-
-@APP.route("/countries/<code>")
-def get_country(code):
-    country = db.execute("""
-        SELECT Code, Country FROM COUNTRY WHERE Code = ?
-    """, (code,)).fetchone()
-    if country is None:
-        abort(404)
-
-    regions = db.execute("""
-        SELECT RegionID, RegionName FROM REGION
-        WHERE Code = ? ORDER BY RegionName COLLATE NOCASE, RegionID
-    """, (code,)).fetchall()
-    return render_template("country.html", country=country, regions=regions)
-
-
-@APP.route("/vintages")
-def list_vintages():
-    page_value = request.args.get("page", "1")
-    try:
-        page = int(page_value)
-    except ValueError:
-        abort(404)
-
-    total = db.execute("SELECT COUNT(*) FROM VINTAGE").fetchone()[0]
-    last_page = max(1, (total + VINTAGES_PER_PAGE - 1) // VINTAGES_PER_PAGE)
-    if not 1 <= page <= last_page:
-        abort(404)
-
-    vintages = db.execute("""
-        SELECT VINTAGE.WineID, Vintages, WineName
-        FROM VINTAGE JOIN WINE USING (WineID)
-        ORDER BY VINTAGE.WineID, Vintages DESC
-        LIMIT ? OFFSET ?
-    """, (VINTAGES_PER_PAGE, (page - 1) * VINTAGES_PER_PAGE)).fetchall()
     return render_template(
-        "vintage-list.html", vintages=vintages, page=page, last_page=last_page, total=total
+        'table-row.html',
+        table_name=table_name,
+        database_table=table['name'],
+        title=table['title'],
+        primary_key=record[table['primary_key']],
+        columns=columns,
+        row=get_table_cells(record, table_name, table),
     )
 
 
-@APP.route(f"/vintages/<int(max={SQLITE_MAX_INTEGER}):wine_id>/<year>")
-def get_vintage(wine_id, year):
-    vintage = db.execute("""
-        SELECT VINTAGE.WineID, Vintages, WineName
-        FROM VINTAGE JOIN WINE USING (WineID)
-        WHERE VINTAGE.WineID = ? AND Vintages = ?
-    """, (wine_id, year)).fetchone()
-    if vintage is None:
-        abort(404)
-    return render_template("vintage.html", vintage=vintage)
+# ---------------------------------------------------------------
+# Dez queries do projeto
+# ---------------------------------------------------------------
+
+@APP.route('/10queries')
+def list_queries():
+    return render_template('query-list.html', questions=QUESTIONS)
 
 
-@APP.route("/queries/<int:number>")
-def show_query(number):
-    if not 1 <= number <= len(QUERIES):
+@APP.route('/querie<int:number>')
+def get_query(number):
+    if number < 1 or number > len(QUESTIONS):
         abort(404)
 
-    query = QUERIES[number - 1]
-    result = db.execute(query.sql, query.parameters)
-    headings = [column[0] for column in result.description]
-    links = {
-        column: (key_column, endpoint, parameter)
-        for column, key_column, endpoint, parameter in query.links
-    }
+    query = load_queries()[number - 1]
+    cursor = db.execute(query)
+    columns = [column[0] for column in cursor.description]
+    targets = [QUERY_KEYS.get(column.lower()) for column in columns]
     rows = [
         [
-            (row[column], query_link(links[column], row))
-            if column in links and row[column] is not None
-            else (row[column], None)
-            for column in headings
+            {
+                'value': value,
+                'target_table': target,
+                'target_key': (
+                    get_url_key(target, value) if target is not None else None
+                ),
+            }
+            for value, target in zip(record, targets)
         ]
-        for row in result.fetchall()
+        for record in cursor.fetchall()
     ]
+
     return render_template(
-        "query.html", number=number, query=query, headings=headings, rows=rows
+        'query.html',
+        number=number,
+        question=QUESTIONS[number - 1],
+        query=query,
+        columns=columns,
+        rows=rows,
     )
 
 
-def query_link(target, row):
-    key_column, endpoint, parameter = target
-    return url_for(endpoint, **{parameter: row[key_column]})
-
-
-@APP.errorhandler(404)
-def not_found(_error):
-    return render_template("404.html"), 404
-
-
-# Daniel’s grape and dish views, integrated with the shared layout and URLs.
+# ---------------------------------------------------------------
 # Castas (tabela GRAPE)
+# ---------------------------------------------------------------
 
 # Lista de todas as castas, com o número de vinhos de cada uma
-@APP.route("/grapes")
+@APP.route('/GRAPE')
 def list_grapes():
     grapes = db.execute(
         '''
-        SELECT GRAPE.Grapes, COUNT("WINE-GRAPE".WineID) AS n
+        SELECT GRAPE.Grapes AS Grape, COUNT("WINE-GRAPE".WineID) AS n
         FROM GRAPE LEFT JOIN "WINE-GRAPE" ON GRAPE.Grapes = "WINE-GRAPE".Grapes
         GROUP BY GRAPE.Grapes
         ORDER BY GRAPE.Grapes
@@ -217,10 +269,10 @@ def list_grapes():
 
 
 # Página de uma casta: os vinhos feitos com ela e os pratos que combinam
-@APP.route("/grapes/<path:name>")
+@APP.route('/GRAPE/<path:name>')
 def get_grape(name):
     grape = db.execute(
-        'SELECT Grapes FROM GRAPE WHERE Grapes = ?', (name,)).fetchone()
+        'SELECT Grapes AS Grape FROM GRAPE WHERE Grapes = ?', (name,)).fetchone()
     if grape is None:
         abort(404)
 
@@ -231,15 +283,15 @@ def get_grape(name):
                WINERY.WineryID, WINERY.WineryName
         FROM "WINE-GRAPE"
           JOIN WINE ON WINE.WineID = "WINE-GRAPE".WineID
-          LEFT JOIN REGION ON REGION.RegionID = WINE.RegionID
-          LEFT JOIN WINERY ON WINERY.WineryID = WINE.WineryID
+          JOIN REGION ON REGION.RegionID = WINE.RegionID
+          JOIN WINERY ON WINERY.WineryID = WINE.WineryID
         WHERE "WINE-GRAPE".Grapes = ?
-        ORDER BY WINE.WineName, WINE.WineID
+        ORDER BY WINE.WineName
         ''', (name,)).fetchall()
 
     dishes = db.execute(
         '''
-        SELECT DISTINCT "WINE-HARMONIZATION".Harmonize
+        SELECT DISTINCT "WINE-HARMONIZATION".Harmonize AS Harmonization
         FROM "WINE-GRAPE"
           JOIN "WINE-HARMONIZATION" ON "WINE-HARMONIZATION".WineID = "WINE-GRAPE".WineID
         WHERE "WINE-GRAPE".Grapes = ?
@@ -249,14 +301,16 @@ def get_grape(name):
     return render_template('grape.html', grape=grape, wines=wines, dishes=dishes)
 
 
+# ---------------------------------------------------------------
 # Pratos (tabela HARMONIZATION)
+# ---------------------------------------------------------------
 
 # Lista de todos os pratos, com o número de vinhos de cada um
-@APP.route("/dishes")
+@APP.route('/HARMONIZATION')
 def list_dishes():
     dishes = db.execute(
         '''
-        SELECT HARMONIZATION.Harmonizes, COUNT("WINE-HARMONIZATION".WineID) AS n
+        SELECT HARMONIZATION.Harmonizes AS Harmonization, COUNT("WINE-HARMONIZATION".WineID) AS n
         FROM HARMONIZATION
           LEFT JOIN "WINE-HARMONIZATION"
             ON HARMONIZATION.Harmonizes = "WINE-HARMONIZATION".Harmonize
@@ -267,10 +321,10 @@ def list_dishes():
 
 
 # Página de um prato: os vinhos que combinam e as castas desses vinhos
-@APP.route("/dishes/<path:name>")
+@APP.route('/HARMONIZATION/<path:name>')
 def get_dish(name):
     dish = db.execute(
-        'SELECT Harmonizes FROM HARMONIZATION WHERE Harmonizes = ?',
+        'SELECT Harmonizes AS Harmonization FROM HARMONIZATION WHERE Harmonizes = ?',
         (name,)).fetchone()
     if dish is None:
         abort(404)
@@ -282,15 +336,15 @@ def get_dish(name):
                WINERY.WineryID, WINERY.WineryName
         FROM "WINE-HARMONIZATION"
           JOIN WINE ON WINE.WineID = "WINE-HARMONIZATION".WineID
-          LEFT JOIN REGION ON REGION.RegionID = WINE.RegionID
-          LEFT JOIN WINERY ON WINERY.WineryID = WINE.WineryID
+          JOIN REGION ON REGION.RegionID = WINE.RegionID
+          JOIN WINERY ON WINERY.WineryID = WINE.WineryID
         WHERE "WINE-HARMONIZATION".Harmonize = ?
-        ORDER BY WINE.WineName, WINE.WineID
+        ORDER BY WINE.WineName
         ''', (name,)).fetchall()
 
     grapes = db.execute(
         '''
-        SELECT DISTINCT "WINE-GRAPE".Grapes
+        SELECT DISTINCT "WINE-GRAPE".Grapes AS Grape
         FROM "WINE-HARMONIZATION"
           JOIN "WINE-GRAPE" ON "WINE-GRAPE".WineID = "WINE-HARMONIZATION".WineID
         WHERE "WINE-HARMONIZATION".Harmonize = ?
@@ -298,3 +352,34 @@ def get_dish(name):
         ''', (name,)).fetchall()
 
     return render_template('harmonization.html', dish=dish, wines=wines, grapes=grapes)
+
+
+# ---------------------------------------------------------------
+# Colheitas (tabela VINTAGE)
+# ---------------------------------------------------------------
+
+# Lista de todas as colheitas; a chave primária é (WineID, Vintages)
+@APP.route('/vintage')
+def list_vintages():
+    vintages = db.execute(
+        '''
+        SELECT WineID, Vintages
+        FROM VINTAGE
+        ORDER BY WineID, Vintages
+        ''').fetchall()
+    return render_template('vintage-list.html', vintages=vintages)
+
+
+# Página de uma colheita, com ligação para o vinho
+@APP.route('/vintage/<int:wine_id>/<vintage>')
+def get_vintage(wine_id, vintage):
+    row = db.execute(
+        '''
+        SELECT WineID, Vintages
+        FROM VINTAGE
+        WHERE WineID = ? AND Vintages = ?
+        ''', (wine_id, vintage)).fetchone()
+    if row is None:
+        abort(404)
+
+    return render_template('vintage.html', vintage=row)

@@ -34,7 +34,6 @@ As somas SHA-256 completas estão em [`MATERIAL.sha256`](MATERIAL.sha256).
 | `Modelos/WhatsApp Image 2026-11-12 at 18.49.54.jpeg` | Cópia recomprimida do ER "após" (já existia no repositório) | 2026-11-12 |
 | `Modelos/Wines- modelo relacional.jpg.png` | Relacional com 9 tabelas usado como referência visual | — |
 | `Modelos/X-Wines-modelo-relacional.svg` / `.png` | Relacional de 9 tabelas com os nomes de `data/schema.sql` | 2026-12-05 |
-| `relatorio/seccoes/Modelação ER e Modelação Relacional.docx` | Secção 1 da Salomé, corrigida | 2026-12-05 |
 
 ## Base de dados e povoamento (Daniel)
 
@@ -49,25 +48,24 @@ As somas SHA-256 completas estão em [`MATERIAL.sha256`](MATERIAL.sha256).
 A base de dados gerada pelo `clean_data.py` está em
 `historico/app-daniel/Wines.db` (é byte a byte igual ao `Wines.db` do Drive).
 
-## Aplicação (Tiago)
+## Aplicação
 
 | Ficheiro | Conteúdo | Data |
 | --- | --- | --- |
-| `app/` | Aplicação Flask final do Tiago, com `verify.py` e a cópia da base de dados em `app/Wines.db` | 2026-12-05 |
-| `relatorio/seccoes/2.3 - Aplicação Python (Tiago).docx` | Secção 2.3 corrigida para a aplicação final, com novas capturas | 2026-12-05 |
+| `app/` | Aplicação Flask final: site do Diogo, com as páginas de VINTAGE e as ligações nos resultados das queries | 2026-12-08 |
 
 ## Pipeline e interrogações (Diogo)
 
 | Ficheiro | Conteúdo | Data |
 | --- | --- | --- |
 | `data/build_database.py`, `data/schema.sql`, `data/Wines.db` e `data/csv/` | Pipeline e base de dados finais | 2026-12-05 |
-| `queries/consultas.sql` | Dez interrogações finais | 2026-12-05 |
+| `queries/queries.sql` | Dez interrogações finais do Diogo | 2026-12-08 |
 | `relatorio/seccoes/2.2 - Interrogações SQL (Diogo).md` | Objetivos, SQL e resultados das dez interrogações | 2026-12-05 |
-| `historico/site-diogo/` | Versão anterior do site do Diogo | — |
+| `historico/site-diogo/` | Site do Diogo como estava a 5 de dezembro | 2026-12-05 |
 
 ## Relatório e apresentação
 
 | Ficheiro | Conteúdo | Data |
 | --- | --- | --- |
 | `relatorio/Relatório - Grupo 48 (X-Wines).docx` e `relatorio/Relatório - Grupo 48 (X-Wines).pdf` | Relatório no modelo do professor, com a capa pública | 2026-12-05 |
-| `apresentacao/Apresentação - Grupo 48 (X-Wines).pptx` e `apresentacao/Apresentação - Grupo 48 (X-Wines).pdf` | Slides da apresentação e plano da demonstração | 2026-12-05 |
+| `apresentacao/Apresentação - Grupo 48 (X-Wines).pptx` e `apresentacao/Apresentação - Grupo 48 (X-Wines).pdf` | Slides da apresentação (versão editada pelo Tiago) | 2026-12-08 |

@@ -1,18 +1,16 @@
 {% extends 'base.html' %}
 
-{% block title %}Casta · X-Wines{% endblock %}
 {% block content %}
-<h1>Casta: {{ grape.Grapes }}</h1>
+<h1>Casta: {{ grape.Grape }}</h1>
 
 <h2>Pratos que combinam</h2>
 <ul>
   {% for d in dishes %}
-  <li><a href="{{ url_for('get_dish', name=d.Harmonize) }}">{{ d.Harmonize }}</a></li>
+  <li><a href="/HARMONIZATION/{{ d.Harmonization|urlencode }}">{{ d.Harmonization }}</a></li>
   {% endfor %}
 </ul>
 
 <h2>Vinhos ({{ wines|length }})</h2>
-<div class="table-wrap">
 <table>
   <tr>
     <th>Vinho</th>
@@ -23,13 +21,12 @@
   </tr>
   {% for w in wines %}
   <tr>
-    <td><a href="{{ url_for('get_wine', wine_id=w.WineID) }}">{{ w.WineName }}</a></td>
+    <td><a href="/wine/{{ w.WineID }}">{{ w.WineName }}</a></td>
     <td>{{ w.Type }}</td>
-    <td>{{ (w.ABV|string ~ '%') if w.ABV is not none else '—' }}</td>
-    <td>{% if w.RegionID is not none %}<a href="{{ url_for('get_region', region_id=w.RegionID) }}">{{ w.RegionName }}</a>{% else %}—{% endif %}</td>
-    <td>{% if w.WineryID is not none %}<a href="{{ url_for('get_winery', winery_id=w.WineryID) }}">{{ w.WineryName }}</a>{% else %}—{% endif %}</td>
+    <td>{{ w.ABV }}%</td>
+    <td><a href="/region/{{ w.RegionID }}">{{ w.RegionName }}</a></td>
+    <td><a href="/winery/{{ w.WineryID }}">{{ w.WineryName }}</a></td>
   </tr>
   {% endfor %}
 </table>
-</div>
 {% endblock %}

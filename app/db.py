@@ -1,26 +1,30 @@
-"""SQLite access for the Flask request that is currently running."""
-
-from pathlib import Path
+import logging
 import sqlite3
+import re
+from pathlib import Path
 
-from flask import g
+global DB, DB_FILE
 
+DB_FILE = Path(__file__).resolve().parent.parent / 'data' / 'Wines.db'
 
-DB_FILE = Path(__file__).with_name("Wines.db")
-
+DB = dict()
 
 def connect():
-    if "db" not in g:
-        g.db = sqlite3.connect(DB_FILE.as_uri() + "?mode=ro", uri=True)
-        g.db.row_factory = sqlite3.Row
-    return g.db
+  global DB, DB_FILE
+  c = sqlite3.connect(DB_FILE, check_same_thread=False)
+  # print("connected", c)
+  c.row_factory = sqlite3.Row
+  DB['conn'] = c
+  DB['cursor'] = c.cursor()
+  logging.info('Connected to database')
 
+def execute(sql,args=None):
+  global DB
+  sql = re.sub(r'\s+',' ', sql)
+  logging.info('SQL: {} Args: {}'.format(sql,args))
+  return DB['cursor'].execute(sql, args) \
+      if args != None else DB['cursor'].execute(sql)
 
-def execute(sql, parameters=()):
-    return connect().execute(sql, parameters)
-
-
-def close(_error=None):
-    connection = g.pop("db", None)
-    if connection is not None:
-        connection.close()
+def close():
+  global DB
+  DB['conn'].close()

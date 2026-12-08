@@ -1,21 +1,20 @@
 {% extends 'base.html' %}
-{% block title %}Colheitas · X-Wines{% endblock %}
+
 {% block content %}
 <h1>Colheitas</h1>
-<p>{{ total }} registos · Página {{ page }} de {{ last_page }}</p>
-<nav class="pager" aria-label="Páginas de colheitas">
-  {% if page > 1 %}<a href="{{ url_for('list_vintages', page=page-1) }}">Anterior</a>{% endif %}
-  {% if page < last_page %}<a href="{{ url_for('list_vintages', page=page+1) }}">Seguinte</a>{% endif %}
-</nav>
+
+<p>Tabela VINTAGE</p>
+
 <table>
-  <thead><tr><th scope="col">Vinho</th><th scope="col">Ano</th></tr></thead>
-  <tbody>
-    {% for vintage in vintages %}
-    <tr>
-      <th scope="row"><a href="{{ url_for('get_wine', wine_id=vintage.WineID) }}">{{ vintage.WineName }}</a></th>
-      <td><a href="{{ url_for('get_vintage', wine_id=vintage.WineID, year=vintage.Vintages) }}">{{ vintage.Vintages }}</a></td>
-    </tr>
-    {% endfor %}
-  </tbody>
+  <tr>
+    <th>WineID</th>
+    <th>Vintages</th>
+  </tr>
+  {% for v in vintages %}
+  <tr>
+    <td><a href="{{ url_for('get_table_row', table_name='wine', primary_key=v.WineID) }}">{{ v.WineID }}</a></td>
+    <td><a href="{{ url_for('get_vintage', wine_id=v.WineID, vintage=v.Vintages) }}">{{ v.Vintages }}</a></td>
+  </tr>
+  {% endfor %}
 </table>
 {% endblock %}

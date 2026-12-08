@@ -1,6 +1,20 @@
 {% extends 'base.html' %}
-{% block title %}Colheita {{ vintage.Vintages }} · X-Wines{% endblock %}
+
 {% block content %}
-<h1>Colheita de {{ vintage.Vintages }}</h1>
-<p>Vinho: <a href="{{ url_for('get_wine', wine_id=vintage.WineID) }}">{{ vintage.WineName }}</a></p>
+<h1>Colheitas: {{ vintage.WineID }}, {{ vintage.Vintages }}</h1>
+
+<p>Tabela VINTAGE</p>
+
+<table>
+  <tr>
+    <th>WineID</th>
+    <th>Vintages</th>
+  </tr>
+  <tr>
+    <td><a href="{{ url_for('get_table_row', table_name='wine', primary_key=vintage.WineID) }}">{{ vintage.WineID }}</a></td>
+    <td>{{ vintage.Vintages }}</td>
+  </tr>
+</table>
+
+<p><a href="{{ url_for('list_vintages') }}">Voltar à tabela VINTAGE</a></p>
 {% endblock %}

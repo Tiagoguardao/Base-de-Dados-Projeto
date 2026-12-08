@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>10 Queries</h1>
+
+<p>Seleciona uma pergunta para consultar a query e o respetivo resultado:</p>
+
+<ol>
+  {% for question in questions %}
+  <li><a href="{{ url_for('get_query', number=loop.index) }}">{{ question }}</a></li>
+  {% endfor %}
+</ol>
+{% endblock %}

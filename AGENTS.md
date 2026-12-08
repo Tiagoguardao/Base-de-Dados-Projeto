@@ -42,17 +42,20 @@ Treat these as build outputs unless a task explicitly requires committing them.
 - `data/Wines.db`: generated SQLite database.
 - `data/csv/`: generated normalized CSV files, one per relational table.
 - `queries/perguntas.md`: ten SQL exercises in increasing difficulty.
-- `queries/consultas.sql`: the ten SQL queries used by the app and section 2.2.
-- `queries/queries.sql`: earlier SQL for the same questions.
+- `queries/queries.sql`: Diogo's ten SQL queries, used by the app (with the key
+  columns for links added) and by section 2.2.
+- `queries/consultas.sql`: other SQL for the same questions, used by Diogo only
+  to check his results. Do not use it in the app, report or slides.
 - `Modelos/Wines- modelo relacional.jpg.png`: original diagram used as the
   visual reference.
 - `Modelos/X-Wines-modelo-relacional.svg`: corrected, editable relational
   diagram.
 - `Modelos/X-Wines-modelo-relacional.png`: rendered corrected diagram.
 - `Bases de Dados.pdf`: assignment specification.
-- `app/`: final Flask application. See `app/README.md` for setup and verification.
-- `app/Wines.db`: byte-identical copy of `data/Wines.db`, beside `app.py`.
-- `historico/site-diogo/`: Diogo's earlier Flask application and documentation.
+- `app/`: final Flask application: Diogo's site with the VINTAGE pages and the
+  links in the query results added. It reads `data/Wines.db`,
+  `queries/queries.sql` and `queries/perguntas.json`.
+- `historico/site-diogo/`: Diogo's site as it was on 5 December 2026 (reference).
 
 Preserve all original datasets, notebooks, PDFs, and reference images. Do not
 edit or overwrite them unless the user explicitly requests it.
@@ -138,7 +141,6 @@ Run with the defaults:
 
 ```bash
 python3 data/build_database.py
-cp data/Wines.db app/Wines.db
 ```
 
 The defaults are:
@@ -206,7 +208,7 @@ If the schema changes, update both diagram files and verify the PNG visually.
 ## SQL exercise work
 
 `queries/perguntas.md` contains ten questions ordered by increasing
-difficulty. `queries/consultas.sql` contains executable reference solutions.
+difficulty. `queries/queries.sql` contains Diogo's solutions.
 
 The exercises cover:
 
